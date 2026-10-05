@@ -1,0 +1,14 @@
+{
+  "icons": [
+    { "drawable": "ic_phone",     "label": "Phone",     "glyph": "phone",     "tile": "#C9EF8F", "accent": "#FFFDF6" },
+    { "drawable": "ic_messages",  "label": "Messages",  "glyph": "messages",  "tile": "#A9B8FF", "accent": "#5A6FE0" },
+    { "drawable": "ic_camera",    "label": "Camera",    "glyph": "camera",    "tile": "#D6D3E0", "accent": "#6E8FD8" },
+    { "drawable": "ic_photos",    "label": "Photos",    "glyph": "photos",    "tile": "#FFD9A0", "accent": "#FFB13D", "extra": "#9ADB7A" },
+    { "drawable": "ic_chrome",    "label": "Chrome",    "glyph": "chrome",    "tile": "#FFE27A", "accent": "#FFFDF6" },
+    { "drawable": "ic_whatsapp",  "label": "WhatsApp",  "glyph": "whatsapp",  "tile": "#6FE38F", "accent": "#FFFDF6" },
+    { "drawable": "ic_instagram", "label": "Instagram", "glyph": "instagram", "tile": "#E9A6F0", "accent": "#FFB877" },
+    { "drawable": "ic_youtube",   "label": "YouTube",   "glyph": "youtube",   "tile": "#FF8A80", "accent": "#FF4F45" },
+    { "drawable": "ic_spotify",   "label": "Spotify",   "glyph": "spotify",   "tile": "#3A3150", "accent": "#6FE3A0" },
+    { "drawable": "ic_mail",      "label": "Gmail",     "glyph": "mail",      "tile": "#FBF4E2", "accent": "#FF9A8F" }
+  ]
+}
