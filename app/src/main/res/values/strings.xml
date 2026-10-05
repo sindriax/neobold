@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">neobrutal</string>
+    <string name="tagline">Pastel tiles, thick ink, hard shadows.</string>
+    <string name="icon_count">%1$d icons</string>
+    <string name="ready_title">%1$s is your home screen</string>
+    <string name="ready_text">Tap apply and the icons go on.</string>
+    <string name="apply">Apply icons</string>
+    <string name="not_home_title">Almost there</string>
+    <string name="not_home_text">You have a launcher that supports icon packs, but it isn\'t your home screen yet. Make it the default home app, or apply now and switch later.</string>
+    <string name="apply_in">Apply in %1$s</string>
+    <string name="home_settings">Choose home app</string>
+    <string name="unsupported_title">Your home screen can\'t use icon packs</string>
+    <string name="unsupported_text">The stock Pixel and Samsung launchers don\'t support them. Install a free one like Lawnchair, then come back.</string>
+    <string name="get_launcher">Get %1$s</string>
+    <string name="pick_pack">In %1$s\'s settings, pick neobrutal as the icon pack.</string>
+    <string name="applied">Applied in %1$s</string>
+</resources>
