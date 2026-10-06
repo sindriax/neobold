@@ -2,8 +2,15 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <!-- Package visibility (Android 11+): the status card needs to see which
-         supported launchers are installed and which one is the home app. -->
+         supported launchers are installed and which one is the home app, and
+         the request screen lists apps without the heavyweight
+         QUERY_ALL_PACKAGES permission. -->
     <queries>
+        <!-- Which launchable apps the pack themes, and which it doesn't. -->
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
         <intent>
             <action android:name="android.intent.action.MAIN" />
             <category android:name="android.intent.category.HOME" />
