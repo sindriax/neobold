@@ -5,13 +5,28 @@ hard shadows. Work in progress.
 
 ## Making icons
 
-Icons are drawn as SVG glyphs in `art/glyphs` and listed with their colours in
-`art/catalogue.json`. `scripts/brutify.py` puts each glyph on the shared tile
-and renders the PNGs (needs `resvg` and, for the contact sheet, Pillow):
+Icons are drawn as SVG glyphs in `art/glyphs` and listed with their colours
+and the apps they theme in `art/catalogue.json`. `scripts/brutify.py` puts
+each glyph on the shared tile, renders the PNGs into the app and writes
+`appfilter.xml` and `drawable.xml` from the same catalogue (needs `resvg`
+and, for the contact sheet, Pillow):
 
 ```bash
 brew install resvg
 python3 -m venv .venv && .venv/bin/pip install Pillow
-.venv/bin/python scripts/brutify.py render -o build/png
+.venv/bin/python scripts/brutify.py render
 .venv/bin/python scripts/brutify.py sheet
 ```
+
+Never edit the generated files by hand; change the catalogue and render again.
+
+## Building
+
+JDK 17 and the Android SDK:
+
+```bash
+./gradlew assembleDebug testDebugUnitTest
+```
+
+Works on Android 7 and up, with launchers that support icon packs (Nova,
+Lawnchair, Smart Launcher, Action, Apex).

@@ -5,3 +5,7 @@ build/
 *.keystore
 *.jks
 local.properties
+.gradle/
+.kotlin/
+.idea/
+app/build/
