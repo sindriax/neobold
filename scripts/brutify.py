@@ -5,7 +5,7 @@ Every icon is the same tile, outline and hard shadow; only the glyph and its
 colours change. Glyphs are SVG fragments drawn in a 100x100 box that maps onto
 the tile, and use @ink, @paper, @tile, @accent and @extra as colours.
 
-  brutify.py render     PNGs into drawable-nodpi, appfilter.xml and drawable.xml
+  brutify.py render     icon and wallpaper PNGs, appfilter.xml and drawable.xml
   brutify.py sheet      every icon at 192 and 48 px, for review
 """
 
@@ -22,6 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CATALOGUE = ROOT / "art" / "catalogue.json"
 RES = ROOT / "app" / "src" / "main" / "res"
 GLYPHS = ROOT / "art" / "glyphs"
+WALLPAPERS = ROOT / "art" / "wallpapers"
 
 INK = "#241C31"
 PAPER = "#FFFDF6"
@@ -73,11 +74,11 @@ def icon_svg(icon):
 """
 
 
-def rasterize(svg, out, size):
+def rasterize(svg, out, size, height=None):
     with tempfile.NamedTemporaryFile("w", suffix=".svg", delete=False) as f:
         f.write(svg)
     try:
-        subprocess.run(["resvg", "-w", str(size), "-h", str(size), f.name, str(out)], check=True)
+        subprocess.run(["resvg", "-w", str(size), "-h", str(height or size), f.name, str(out)], check=True)
     finally:
         Path(f.name).unlink()
 
@@ -119,10 +120,13 @@ def render(args):
     for icon in icons:
         rasterize(icon_svg(icon), pngs / f"{icon['drawable']}.png", CANVAS)
     rasterize(fallback_back_svg(), pngs / f"{FALLBACK_BACK}.png", CANVAS)
+    walls = sorted(WALLPAPERS.glob("*.svg"))
+    for wall in walls:
+        rasterize(wall.read_text(), pngs / f"wall_{wall.stem}.png", 1440, 3200)
     (res / "xml" / "appfilter.xml").write_text(appfilter(icons))
     (res / "xml" / "drawable.xml").write_text(drawable_list(icons))
     apps = sum(len(i["components"]) for i in icons)
-    print(f"{len(icons)} icons, {apps} components, into {res}")
+    print(f"{len(icons)} icons, {apps} components, {len(walls)} wallpapers, into {res}")
 
 
 def sheet(args):

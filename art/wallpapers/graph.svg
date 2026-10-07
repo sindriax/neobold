@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="3200" viewBox="0 0 1440 3200">
+<defs><pattern id="g" width="160" height="160" patternUnits="userSpaceOnUse"><path d="M160 0H0V160" fill="none" stroke="#241C31" stroke-opacity="0.2" stroke-width="5"/></pattern></defs>
+<rect width="1440" height="3200" fill="#B8DD6A"/>
+<rect width="1440" height="3200" fill="url(#g)"/>
+</svg>
