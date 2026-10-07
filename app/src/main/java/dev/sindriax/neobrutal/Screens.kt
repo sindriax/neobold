@@ -1,5 +1,6 @@
 package dev.sindriax.neobrutal
 
+import android.app.WallpaperManager
 import android.content.Context
 import android.widget.Toast
 import androidx.compose.foundation.Image
@@ -28,17 +29,24 @@ import androidx.compose.foundation.text.BasicText
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 
 @Composable
 fun ScreenHeader(title: String, onBack: () -> Unit) {
@@ -65,6 +73,7 @@ fun HomeScreen(
     state: LauncherState?,
     catalog: Catalog?,
     openIcons: () -> Unit,
+    openWallpapers: () -> Unit,
     openRequest: () -> Unit,
 ) {
     LazyColumn(
@@ -89,6 +98,7 @@ fun HomeScreen(
                             style = Brutal.body,
                         )
                         BrutalButton(stringResource(R.string.browse_icons, it.icons.size), openIcons, color = Brutal.Green)
+                        BrutalButton(stringResource(R.string.wallpapers), openWallpapers, color = Brutal.Orange)
                         if (it.unthemed.isNotEmpty()) {
                             BrutalButton(
                                 pluralStringResource(R.plurals.request_others, it.unthemed.size, it.unthemed.size),
@@ -275,6 +285,64 @@ fun RequestScreen(catalog: Catalog?, preselect: Set<String>, onBack: () -> Unit)
             }
             BrutalButton(stringResource(R.string.request_github, chosen.size), { send { Requests.openGithub(context, it) } })
             BrutalButton(stringResource(R.string.request_email), { send { Requests.sendEmail(context, it) } }, color = Brutal.Raised)
+        }
+    }
+}
+
+@Composable
+fun WallpapersScreen(onBack: () -> Unit) {
+    val context = LocalContext.current
+    var picked by remember { mutableStateOf<Wallpaper?>(null) }
+    var busy by remember { mutableStateOf(false) }
+    Column(Modifier.fillMaxSize().padding(horizontal = 20.dp).padding(top = 20.dp)) {
+        ScreenHeader(stringResource(R.string.wallpapers_title), onBack)
+        LazyVerticalGrid(
+            columns = GridCells.Fixed(3),
+            modifier = Modifier.weight(1f),
+            contentPadding = PaddingValues(bottom = 16.dp, end = 6.dp),
+            verticalArrangement = Arrangement.spacedBy(16.dp),
+            horizontalArrangement = Arrangement.spacedBy(14.dp),
+        ) {
+            items(Wallpapers.all, key = { it.key }) { wall ->
+                val thumb by produceState<androidx.compose.ui.graphics.ImageBitmap?>(null, wall) {
+                    value = withContext(Dispatchers.Default) { Wallpapers.thumbnail(context, wall.resId, 360).asImageBitmap() }
+                }
+                val shape = RoundedCornerShape(16.dp)
+                Column(Modifier.clickable { picked = wall }, verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Box(
+                        Modifier
+                            .fillMaxWidth()
+                            .aspectRatio(9f / 20f)
+                            .hardShadow(4.dp, 16.dp)
+                            .background(Brutal.Paper, shape)
+                            .clip(shape)
+                            .border(if (picked == wall) 5.dp else 2.5.dp, if (picked == wall) Brutal.Orange else Brutal.Ink, shape),
+                    ) {
+                        thumb?.let { Image(it, stringResource(wall.label), Modifier.fillMaxSize(), contentScale = ContentScale.Crop) }
+                    }
+                    BasicText(stringResource(wall.label), style = Brutal.label.copy(fontSize = 14.sp))
+                }
+            }
+        }
+        picked?.let { wall ->
+            BrutalCard(Modifier.fillMaxWidth().padding(bottom = 12.dp), color = Brutal.Raised) {
+                Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                    BasicText(stringResource(R.string.set_wallpaper, stringResource(wall.label)), style = Brutal.heading)
+                    fun set(flags: Int) {
+                        if (busy) return
+                        busy = true
+                        Wallpapers.apply(context, wall, flags) { ok ->
+                            busy = false
+                            Toast.makeText(context, context.getString(if (ok) R.string.wallpaper_set else R.string.wallpaper_failed), Toast.LENGTH_SHORT).show()
+                        }
+                    }
+                    Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                        BrutalButton(stringResource(R.string.wp_home), { set(WallpaperManager.FLAG_SYSTEM) }, Modifier.weight(1f), Brutal.Green)
+                        BrutalButton(stringResource(R.string.wp_lock), { set(WallpaperManager.FLAG_LOCK) }, Modifier.weight(1f), Brutal.Pink)
+                    }
+                    BrutalButton(stringResource(R.string.wp_both), { set(WallpaperManager.FLAG_SYSTEM or WallpaperManager.FLAG_LOCK) })
+                }
+            }
         }
     }
 }
