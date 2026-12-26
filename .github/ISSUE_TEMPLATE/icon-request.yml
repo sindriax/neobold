@@ -1,0 +1,36 @@
+name: Icon request
+description: Ask for an app to get a neobrutal icon
+title: "[icon] "
+labels: [icon-request]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping grow the pack! One app per issue keeps things easy to track. The in-app Request Icons screen can send a whole list at once.
+  - type: input
+    id: app-name
+    attributes:
+      label: App name
+      placeholder: e.g. Duolingo
+    validations:
+      required: true
+  - type: input
+    id: store-link
+    attributes:
+      label: Play Store (or F-Droid) link
+      placeholder: https://play.google.com/store/apps/details?id=...
+    validations:
+      required: true
+  - type: input
+    id: component
+    attributes:
+      label: Component name (optional)
+      description: >
+        If you know it, paste the `package/activity` pair. The Play Store link is enough otherwise.
+      placeholder: com.duolingo/com.duolingo.app.LoginActivity
+  - type: textarea
+    id: idea
+    attributes:
+      label: Glyph idea (optional)
+      description: Each icon is one chunky object in the app's brand colour, never its logo. Got an idea for what this app should be?
+      placeholder: e.g. a green owl

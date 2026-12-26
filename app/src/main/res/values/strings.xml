@@ -2,7 +2,6 @@
 <resources>
     <string name="app_name">neobrutal</string>
     <string name="tagline">Pastel tiles, thick ink, hard shadows.</string>
-    <string name="icon_count">%1$d icons</string>
     <string name="ready_title">%1$s is your home screen</string>
     <string name="ready_text">Tap apply and the icons go on.</string>
     <string name="apply">Apply icons</string>
@@ -15,4 +14,27 @@
     <string name="get_launcher">Get %1$s</string>
     <string name="pick_pack">In %1$s\'s settings, pick neobrutal as the icon pack.</string>
     <string name="applied">Applied in %1$s</string>
+    <string name="back">Back</string>
+    <string name="your_phone">Your phone</string>
+    <string name="coverage">%1$d of your %2$d apps have an icon.</string>
+    <string name="browse_icons">Browse %1$d icons</string>
+    <plurals name="request_others">
+        <item quantity="one">Request an icon for the other app</item>
+        <item quantity="other">Request icons for the other %1$d apps</item>
+    </plurals>
+    <string name="icons_title">Icons</string>
+    <string name="search_hint">Search icons and apps</string>
+    <string name="on_this_phone">On your phone</string>
+    <string name="all_icons">More icons</string>
+    <string name="not_themed_yet">No icon yet</string>
+    <string name="section_count">%1$s (%2$d)</string>
+    <string name="search_none">Nothing called \"%1$s\".</string>
+    <string name="request">Request</string>
+    <string name="request_title">Request icons</string>
+    <string name="request_text">Pick the apps you want drawn. They go to the maker as a GitHub issue, or by email if you don\'t have an account.</string>
+    <string name="request_all_themed">Every app on your phone already has an icon.</string>
+    <string name="select_all">Select all</string>
+    <string name="request_none_selected">Pick at least one app first.</string>
+    <string name="request_github">Open on GitHub (%1$d)</string>
+    <string name="request_email">Send by email</string>
 </resources>

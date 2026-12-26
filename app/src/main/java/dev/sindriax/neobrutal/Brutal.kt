@@ -8,10 +8,13 @@ import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxScope
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.text.BasicText
+import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
@@ -21,7 +24,12 @@ import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.Shape
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.StrokeJoin
+import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
@@ -106,6 +114,54 @@ fun BrutalButton(
             contentAlignment = Alignment.Center,
         ) {
             BasicText(text, style = Brutal.label)
+        }
+    }
+}
+
+@Composable
+fun BrutalField(value: String, onChange: (String) -> Unit, hint: String, modifier: Modifier = Modifier) {
+    val shape: Shape = RoundedCornerShape(percent = 50)
+    Box(modifier.fillMaxWidth().padding(end = 4.dp, bottom = 4.dp)) {
+        Box(
+            Modifier
+                .fillMaxWidth()
+                .hardShadow(4.dp, 999.dp)
+                .background(Brutal.Raised, shape)
+                .border(2.5.dp, Brutal.Ink, shape)
+                .padding(horizontal = 20.dp, vertical = 12.dp),
+        ) {
+            if (value.isEmpty()) BasicText(hint, style = Brutal.body.copy(color = Brutal.InkSoft))
+            BasicTextField(
+                value = value,
+                onValueChange = onChange,
+                singleLine = true,
+                textStyle = Brutal.body,
+                cursorBrush = SolidColor(Brutal.Ink),
+                modifier = Modifier.fillMaxWidth(),
+            )
+        }
+    }
+}
+
+@Composable
+fun BrutalCheck(checked: Boolean, modifier: Modifier = Modifier) {
+    val shape = RoundedCornerShape(8.dp)
+    Box(
+        modifier
+            .size(28.dp)
+            .background(if (checked) Brutal.Orange else Brutal.Raised, shape)
+            .border(2.5.dp, Brutal.Ink, shape),
+        contentAlignment = Alignment.Center,
+    ) {
+        if (checked) {
+            Canvas(Modifier.size(16.dp)) {
+                val path = Path().apply {
+                    moveTo(size.width * 0.08f, size.height * 0.55f)
+                    lineTo(size.width * 0.4f, size.height * 0.88f)
+                    lineTo(size.width * 0.95f, size.height * 0.12f)
+                }
+                drawPath(path, Brutal.Ink, style = Stroke(3.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round))
+            }
         }
     }
 }
