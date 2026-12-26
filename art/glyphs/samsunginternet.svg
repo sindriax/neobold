@@ -1,0 +1,5 @@
+<g transform="rotate(-20 50 50)">
+<ellipse cx="50" cy="50" rx="38" ry="11" fill="none"/>
+<circle cx="50" cy="50" r="22" fill="@paper"/>
+<path d="M12 50a38 11 0 0 0 76 0" fill="none"/>
+</g>
