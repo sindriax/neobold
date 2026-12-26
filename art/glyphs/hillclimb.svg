@@ -1,0 +1,6 @@
+<path d="M8 82q22-46 46-24t38-16v40z" fill="@accent"/>
+<g transform="rotate(-24 46 42)">
+<rect x="30" y="34" width="32" height="13" rx="4" fill="@extra"/>
+<circle cx="37" cy="50" r="7" fill="@ink" stroke="none"/>
+<circle cx="56" cy="50" r="7" fill="@ink" stroke="none"/>
+</g>

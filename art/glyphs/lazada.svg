@@ -1,0 +1,3 @@
+<rect x="19" y="28" width="62" height="54" rx="8" fill="@paper"/>
+<path d="M19 42h62" fill="none"/>
+<path transform="translate(29 34) scale(.42)" d="M50 81C28 65 17 53 17 40a16 16 0 0 1 33-5 16 16 0 0 1 33 5c0 13-11 25-33 41z" fill="@accent" stroke-width="10"/>

@@ -1,0 +1,2 @@
+<circle cx="50" cy="50" r="30" fill="@paper"/>
+<path transform="translate(20 21.500) scale(.6)" d="M50 81C28 65 17 53 17 40a16 16 0 0 1 33-5 16 16 0 0 1 33 5c0 13-11 25-33 41z" fill="@accent" stroke-width="8"/>

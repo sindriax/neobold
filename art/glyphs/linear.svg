@@ -1,0 +1,2 @@
+<circle cx="50" cy="50" r="32" fill="@accent"/>
+<path d="M30 62L62 30M26 47l21-21M44 71l27-27" fill="none" stroke="@paper" stroke-width="5.500"/>

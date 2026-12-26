@@ -1,0 +1,4 @@
+<circle cx="46" cy="54" r="30" fill="@paper"/>
+<circle cx="46" cy="54" r="20" fill="@accent"/>
+<circle cx="46" cy="54" r="9" fill="@paper"/>
+<path d="M46 54l34-34M70 18l12 2-2 12" fill="none"/>

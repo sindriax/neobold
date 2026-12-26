@@ -1,0 +1,4 @@
+<path d="M42 32L30 14M56 32l14-18" fill="none"/>
+<rect x="15" y="30" width="70" height="52" rx="11" fill="@accent"/>
+<rect x="23" y="38" width="40" height="36" rx="7" fill="@paper" stroke-width="4"/>
+<g fill="@paper" stroke="none"><circle cx="74" cy="46" r="3.800"/><circle cx="74" cy="58" r="3.800"/></g>

@@ -195,4 +195,144 @@
     <item drawable="ic_googlefit" name="Google Fit" />
     <item drawable="ic_acrobat" name="Acrobat" />
     <item drawable="ic_nordvpn" name="NordVPN" />
+    <item drawable="ic_win95mode" name="Win95 Mode" />
+    <item drawable="ic_tft" name="Teamfight Tactics" />
+    <item drawable="ic_santander" name="Santander" />
+    <item drawable="ic_miuisecurity" name="Security" />
+    <item drawable="ic_deliveroo" name="Deliveroo" />
+    <item drawable="ic_wallapop" name="Wallapop" />
+    <item drawable="ic_vinted" name="Vinted" />
+    <item drawable="ic_citymapper" name="Citymapper" />
+    <item drawable="ic_n26" name="N26" />
+    <item drawable="ic_fitbit" name="Fitbit" />
+    <item drawable="ic_myfitnesspal" name="MyFitnessPal" />
+    <item drawable="ic_calm" name="Calm" />
+    <item drawable="ic_obsidian" name="Obsidian" />
+    <item drawable="ic_onenote" name="OneNote" />
+    <item drawable="ic_evernote" name="Evernote" />
+    <item drawable="ic_camscanner" name="CamScanner" />
+    <item drawable="ic_googletasks" name="Google Tasks" />
+    <item drawable="ic_googlebooks" name="Play Books" />
+    <item drawable="ic_slides" name="Slides" />
+    <item drawable="ic_classroom" name="Classroom" />
+    <item drawable="ic_msauthenticator" name="Microsoft Authenticator" />
+    <item drawable="ic_protonmail" name="Proton Mail" />
+    <item drawable="ic_pocketcasts" name="Pocket Casts" />
+    <item drawable="ic_picsart" name="Picsart" />
+    <item drawable="ic_protonvpn" name="Proton VPN" />
+    <item drawable="ic_bitwarden" name="Bitwarden" />
+    <item drawable="ic_grindr" name="Grindr" />
+    <item drawable="ic_zara" name="Zara" />
+    <item drawable="ic_justeat" name="Just Eat" />
+    <item drawable="ic_tgtg" name="Too Good To Go" />
+    <item drawable="ic_babbel" name="Babbel" />
+    <item drawable="ic_quizlet" name="Quizlet" />
+    <item drawable="ic_clashofclans" name="Clash of Clans" />
+    <item drawable="ic_monopolygo" name="Monopoly GO!" />
+    <item drawable="ic_headspace" name="Headspace" />
+    <item drawable="ic_flo" name="Flo" />
+    <item drawable="ic_garmin" name="Garmin Connect" />
+    <item drawable="ic_lightroom" name="Lightroom" />
+    <item drawable="ic_vsco" name="VSCO" />
+    <item drawable="ic_tidal" name="TIDAL" />
+    <item drawable="ic_movistarplus" name="Movistar Plus+" />
+    <item drawable="ic_youtubekids" name="YouTube Kids" />
+    <item drawable="ic_googletv" name="Google TV" />
+    <item drawable="ic_ytstudio" name="YouTube Studio" />
+    <item drawable="ic_doordash" name="DoorDash" />
+    <item drawable="ic_telepizza" name="Telepizza" />
+    <item drawable="ic_moovit" name="Moovit" />
+    <item drawable="ic_trainline" name="Trainline" />
+    <item drawable="ic_blablacar" name="BlaBlaCar" />
+    <item drawable="ic_iberia" name="Iberia" />
+    <item drawable="ic_expedia" name="Expedia" />
+    <item drawable="ic_coinbase" name="Coinbase" />
+    <item drawable="ic_klarna" name="Klarna" />
+    <item drawable="ic_openbank" name="Openbank" />
+    <item drawable="ic_sabadell" name="Sabadell" />
+    <item drawable="ic_wattpad" name="Wattpad" />
+    <item drawable="ic_webtoon" name="WEBTOON" />
+    <item drawable="ic_medium" name="Medium" />
+    <item drawable="ic_substack" name="Substack" />
+    <item drawable="ic_patreon" name="Patreon" />
+    <item drawable="ic_badoo" name="Badoo" />
+    <item drawable="ic_truecaller" name="Truecaller" />
+    <item drawable="ic_subwaysurfers" name="Subway Surfers" />
+    <item drawable="ic_chess" name="Chess" />
+    <item drawable="ic_genshin" name="Genshin Impact" />
+    <item drawable="ic_pubg" name="PUBG Mobile" />
+    <item drawable="ic_nytgames" name="NYT Games" />
+    <item drawable="ic_royalmatch" name="Royal Match" />
+    <item drawable="ic_pokemontcg" name="Pokémon TCG Pocket" />
+    <item drawable="ic_kahoot" name="Kahoot!" />
+    <item drawable="ic_photomath" name="Photomath" />
+    <item drawable="ic_busuu" name="Busuu" />
+    <item drawable="ic_googleone" name="Google One" />
+    <item drawable="ic_googlenews" name="Google News" />
+    <item drawable="ic_alexa" name="Alexa" />
+    <item drawable="ic_mihome" name="Mi Home" />
+    <item drawable="ic_onepassword" name="1Password" />
+    <item drawable="ic_bankinter" name="Bankinter" />
+    <item drawable="ic_linear" name="Linear" />
+    <item drawable="ic_splitwise" name="Splitwise" />
+    <item drawable="ic_tricount" name="Tricount" />
+    <item drawable="ic_groupon" name="Groupon" />
+    <item drawable="ic_psexpress" name="Photoshop Express" />
+    <item drawable="ic_facetune" name="Facetune" />
+    <item drawable="ic_safety" name="Personal Safety" />
+    <item drawable="ic_nowplaying" name="Now Playing" />
+    <item drawable="ic_pixeltips" name="Pixel Tips" />
+    <item drawable="ic_chollometro" name="Chollometro" />
+    <item drawable="ic_clave" name="Cl@ve" />
+    <item drawable="ic_prequel" name="Prequel" />
+    <item drawable="ic_luminar" name="Luminar" />
+    <item drawable="ic_oldroll" name="OldRoll" />
+    <item drawable="ic_olauncher" name="Olauncher" />
+    <item drawable="ic_grab" name="Grab" />
+    <item drawable="ic_vk" name="VK" />
+    <item drawable="ic_ticktick" name="TickTick" />
+    <item drawable="ic_flipkart" name="Flipkart" />
+    <item drawable="ic_mercadolibre" name="Mercado Libre" />
+    <item drawable="ic_mercadopago" name="Mercado Pago" />
+    <item drawable="ic_accuweather" name="AccuWeather" />
+    <item drawable="ic_hillclimb" name="Hill Climb Racing" />
+    <item drawable="ic_mxplayer" name="MX Player" />
+    <item drawable="ic_expressvpn" name="ExpressVPN" />
+    <item drawable="ic_khanacademy" name="Khan Academy" />
+    <item drawable="ic_windy" name="Windy" />
+    <item drawable="ic_eightballpool" name="8 Ball Pool" />
+    <item drawable="ic_pvz" name="Plants vs. Zombies" />
+    <item drawable="ic_yelp" name="Yelp" />
+    <item drawable="ic_walmart" name="Walmart" />
+    <item drawable="ic_target" name="Target" />
+    <item drawable="ic_quora" name="Quora" />
+    <item drawable="ic_talkingtom" name="My Talking Tom" />
+    <item drawable="ic_geforcenow" name="GeForce NOW" />
+    <item drawable="ic_dominos" name="Domino's" />
+    <item drawable="ic_venmo" name="Venmo" />
+    <item drawable="ic_cashapp" name="Cash App" />
+    <item drawable="ic_mobilelegends" name="Mobile Legends" />
+    <item drawable="ic_templerun" name="Temple Run" />
+    <item drawable="ic_familylink" name="Family Link" />
+    <item drawable="ic_adidas" name="adidas" />
+    <item drawable="ic_callofduty" name="Call of Duty" />
+    <item drawable="ic_zillow" name="Zillow" />
+    <item drawable="ic_ted" name="TED" />
+    <item drawable="ic_subway" name="Subway" />
+    <item drawable="ic_shopee" name="Shopee" />
+    <item drawable="ic_peacock" name="Peacock" />
+    <item drawable="ic_nytimes" name="The New York Times" />
+    <item drawable="ic_nike" name="Nike" />
+    <item drawable="ic_office" name="Microsoft 365" />
+    <item drawable="ic_lazada" name="Lazada" />
+    <item drawable="ic_kayak" name="KAYAK" />
+    <item drawable="ic_paramount" name="Paramount+" />
+    <item drawable="ic_weatherchannel" name="The Weather Channel" />
+    <item drawable="ic_tubi" name="Tubi" />
+    <item drawable="ic_hayday" name="Hay Day" />
+    <item drawable="ic_samsungwallet" name="Samsung Wallet" />
+    <item drawable="ic_hulu" name="Hulu" />
+    <item drawable="ic_freefire" name="Free Fire" />
+    <item drawable="ic_coinmaster" name="Coin Master" />
+    <item drawable="ic_robinhood" name="Robinhood" />
 </resources>

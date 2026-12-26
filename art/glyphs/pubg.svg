@@ -1,0 +1,3 @@
+<path d="M22 60c0 14 12 23 28 23s28-9 28-23" fill="none"/>
+<path d="M20 60V48a30 30 0 0 1 60 0v12z" fill="@accent"/>
+<rect x="30" y="44" width="40" height="13" rx="4" fill="@extra" stroke-width="4"/>
