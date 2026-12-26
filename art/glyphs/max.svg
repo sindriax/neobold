@@ -1,0 +1,5 @@
+<circle cx="38" cy="34" r="10" fill="@extra"/>
+<circle cx="62" cy="34" r="10" fill="@extra"/>
+<circle cx="50" cy="27" r="10" fill="@extra"/>
+<path d="M30 42h40l-5 40H35z" fill="@paper"/>
+<path d="M43 42l1.500 40h11L57 42z" fill="@accent" stroke-width="4"/>

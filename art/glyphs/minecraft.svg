@@ -1,0 +1,2 @@
+<rect x="21" y="21" width="58" height="58" rx="4" fill="@extra"/>
+<path d="M21 23a2 2 0 0 1 2-2h54a2 2 0 0 1 2 2v20l-9 6-10-6-10 6-9-6-10 6-10-6z" fill="@accent"/>
