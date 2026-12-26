@@ -13,4 +13,24 @@
     <item drawable="ic_youtube" name="YouTube" />
     <item drawable="ic_spotify" name="Spotify" />
     <item drawable="ic_mail" name="Gmail" />
+    <item drawable="ic_settings" name="Settings" />
+    <item drawable="ic_playstore" name="Play Store" />
+    <item drawable="ic_contact" name="Contacts" />
+    <item drawable="ic_clock" name="Clock" />
+    <item drawable="ic_calendar" name="Calendar" />
+    <item drawable="ic_calculator" name="Calculator" />
+    <item drawable="ic_maps" name="Maps" />
+    <item drawable="ic_weather" name="Weather" />
+    <item drawable="ic_telegram" name="Telegram" />
+    <item drawable="ic_discord" name="Discord" />
+    <item drawable="ic_reddit" name="Reddit" />
+    <item drawable="ic_linkedin" name="LinkedIn" />
+    <item drawable="ic_x" name="X" />
+    <item drawable="ic_netflix" name="Netflix" />
+    <item drawable="ic_tiktok" name="TikTok" />
+    <item drawable="ic_slack" name="Slack" />
+    <item drawable="ic_duolingo" name="Duolingo" />
+    <item drawable="ic_firefox" name="Firefox" />
+    <item drawable="ic_atomica" name="Atomica" />
+    <item drawable="ic_wiz" name="WiZ" />
 </resources>
