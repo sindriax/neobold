@@ -1,0 +1,5 @@
+<path d="M15 64V54c0-4 3-6 7-7l8-2 9-14c1-2 3-3 6-3h16c3 0 5 1 7 3l8 14h2c4 0 7 3 7 7v12c0 2-2 4-4 4H19c-2 0-4-2-4-4z" fill="@paper"/>
+<path d="M39 45l6-10h9v10zM60 35h2l6 10h-8z" fill="@accent" stroke-width="3.5"/>
+<circle cx="33" cy="68" r="8.5" fill="@paper"/>
+<circle cx="67" cy="68" r="8.5" fill="@paper"/>
+<g fill="@ink" stroke="none"><circle cx="33" cy="68" r="2.8"/><circle cx="67" cy="68" r="2.8"/></g>
