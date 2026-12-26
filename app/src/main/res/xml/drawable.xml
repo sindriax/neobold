@@ -33,4 +33,24 @@
     <item drawable="ic_firefox" name="Firefox" />
     <item drawable="ic_atomica" name="Atomica" />
     <item drawable="ic_wiz" name="WiZ" />
+    <item drawable="ic_files" name="Files" />
+    <item drawable="ic_notes" name="Notes" />
+    <item drawable="ic_recorder" name="Recorder" />
+    <item drawable="ic_ytmusic" name="YouTube Music" />
+    <item drawable="ic_google" name="Google" />
+    <item drawable="ic_drive" name="Drive" />
+    <item drawable="ic_docs" name="Docs" />
+    <item drawable="ic_sheets" name="Sheets" />
+    <item drawable="ic_snapchat" name="Snapchat" />
+    <item drawable="ic_facebook" name="Facebook" />
+    <item drawable="ic_messenger" name="Messenger" />
+    <item drawable="ic_amazon" name="Amazon" />
+    <item drawable="ic_pinterest" name="Pinterest" />
+    <item drawable="ic_twitch" name="Twitch" />
+    <item drawable="ic_signal" name="Signal" />
+    <item drawable="ic_uber" name="Uber" />
+    <item drawable="ic_paypal" name="PayPal" />
+    <item drawable="ic_chatgpt" name="ChatGPT" />
+    <item drawable="ic_translate" name="Translate" />
+    <item drawable="ic_smartlauncher" name="Smart Launcher" />
 </resources>
