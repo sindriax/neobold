@@ -16,7 +16,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 
-enum class Screen { Home, Icons, Request }
+enum class Screen { Home, Icons, Wallpapers, Request }
 
 class MainActivity : ComponentActivity() {
 
@@ -49,6 +49,7 @@ private fun App(state: LauncherState?, catalog: Catalog?) {
             Screen.Home -> HomeScreen(
                 state, catalog,
                 openIcons = { screen = Screen.Icons },
+                openWallpapers = { screen = Screen.Wallpapers },
                 openRequest = { preselect = emptySet(); screen = Screen.Request },
             )
             Screen.Icons -> IconsScreen(
@@ -56,6 +57,7 @@ private fun App(state: LauncherState?, catalog: Catalog?) {
                 onBack = { screen = Screen.Home },
                 onRequest = { preselect = setOf(it.component); screen = Screen.Request },
             )
+            Screen.Wallpapers -> WallpapersScreen(onBack = { screen = Screen.Home })
             Screen.Request -> RequestScreen(catalog, preselect, onBack = { screen = Screen.Home })
         }
     }
