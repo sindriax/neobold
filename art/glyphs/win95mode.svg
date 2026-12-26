@@ -1,0 +1,3 @@
+<rect x="17" y="23" width="66" height="54" rx="4" fill="@accent"/>
+<path d="M17 27a4 4 0 0 1 4-4h58a4 4 0 0 1 4 4v11H17z" fill="@extra"/>
+<rect x="69" y="27" width="8" height="7" fill="@accent" stroke-width="3"/>

@@ -1,0 +1,4 @@
+<path d="M50 74c-7 4 7 7 0 12" fill="none"/>
+<path d="M45 68h10l-5 8z" fill="@accent"/>
+<ellipse cx="50" cy="42" rx="25" ry="29" fill="@accent"/>
+<path d="M38 34a13 15 0 0 1 9-10" fill="none" stroke="@paper" stroke-width="4.500"/>

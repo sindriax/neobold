@@ -1,0 +1,5 @@
+<path d="M25 26l12 9q13-4 26 0l12-9 2 26c0 17-11 26-27 26S23 69 23 52z" fill="@accent"/>
+<path d="M44 36v8M50 34v9M56 36v8" fill="none" stroke-width="3.500"/>
+<g fill="@paper" stroke-width="3.500"><ellipse cx="40" cy="54" rx="7" ry="8"/><ellipse cx="60" cy="54" rx="7" ry="8"/></g>
+<g fill="@extra" stroke="none"><circle cx="40" cy="55" r="3.800"/><circle cx="60" cy="55" r="3.800"/></g>
+<path d="M46.500 65h7l-3.500 4z" fill="@ink" stroke-width="2"/>

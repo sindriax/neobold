@@ -1,0 +1,5 @@
+<g transform="rotate(-45 50 50)">
+<path d="M48 45h36v10h-7v8h-9v-8H48z" fill="@paper"/>
+<circle cx="34" cy="50" r="18" fill="@accent"/>
+<circle cx="34" cy="50" r="6.500" fill="@tile" stroke-width="4.500"/>
+</g>

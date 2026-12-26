@@ -1,0 +1,2 @@
+<path d="M58 17a31 31 0 1 0 25 47 25 25 0 0 1-25-47z" fill="@paper"/>
+<path transform="translate(52 6) scale(.3)" d="M50 14q5 31 36 36-31 5-36 36-5-31-36-36 31-5 36-36z" fill="@accent" stroke-width="12"/>

@@ -1,0 +1,3 @@
+<rect x="19" y="17" width="62" height="66" rx="7" fill="@paper"/>
+<path d="M19 48h62M52 48v35" fill="none" stroke-width="4"/>
+<ellipse cx="55" cy="32" rx="15" ry="9" fill="@accent" stroke-width="4"/>

@@ -1,0 +1,7 @@
+<path d="M8 58l30-6" fill="none" stroke-width="10.0"/>
+<path d="M8 58l30-6" fill="none" stroke="@paper" stroke-width="4.5"/>
+<path d="M62 50l30-8" fill="none" stroke-width="10.0"/>
+<path d="M62 50l30-8" fill="none" stroke="@accent" stroke-width="4.5"/>
+<path d="M62 56l30 8" fill="none" stroke-width="10.0"/>
+<path d="M62 56l30 8" fill="none" stroke="@extra" stroke-width="4.5"/>
+<path d="M50 20l31 54H19z" fill="@paper"/>

@@ -1,0 +1,5 @@
+<rect x="17" y="24" width="44" height="54" rx="6" transform="rotate(-14 39 78)" fill="@accent"/>
+<rect x="39" y="24" width="44" height="54" rx="6" transform="rotate(14 61 78)" fill="@extra"/>
+<rect x="28" y="22" width="44" height="60" rx="6" fill="@paper"/>
+<rect x="35" y="31" width="30" height="9" fill="@ink" stroke="none"/>
+<path d="M35 51h30M35 61h30M35 71h16" fill="none" stroke-width="4"/>

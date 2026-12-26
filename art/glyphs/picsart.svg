@@ -1,0 +1,4 @@
+<path d="M22 80l38-38" fill="none" stroke-width="12"/>
+<path d="M22 80l38-38" fill="none" stroke="@paper" stroke-width="6.500"/>
+<path transform="translate(40 2) scale(.52)" d="M50 20L58.200 40.700 80.400 42.100 63.300 56.300 68.800 77.900 50 66 31.200 77.900 36.700 56.300 19.600 42.100 41.800 40.700z" fill="@extra" stroke-width="9"/>
+<circle cx="28" cy="34" r="4.500" fill="@accent" stroke-width="3.500"/>

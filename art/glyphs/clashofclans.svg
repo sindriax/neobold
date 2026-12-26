@@ -1,0 +1,4 @@
+<circle cx="50" cy="50" r="32" fill="@accent"/>
+<circle cx="50" cy="50" r="21" fill="none" stroke-width="4"/>
+<circle cx="50" cy="50" r="9" fill="@extra"/>
+<g fill="@ink" stroke="none"><circle cx="50" cy="23" r="2.800"/><circle cx="77" cy="50" r="2.800"/><circle cx="50" cy="77" r="2.800"/><circle cx="23" cy="50" r="2.800"/></g>
