@@ -1214,7 +1214,8 @@
       "tile": "#9DB4FF",
       "accent": "#5A6FE0",
       "components": [
-        "ComponentInfo{com.wizconnected.wiz2/com.wizconnected.wiz2.MainActivity}"
+        "ComponentInfo{com.wizconnected.wiz2/com.wizconnected.wiz2.MainActivity}",
+        "ComponentInfo{com.wizconnected.wiz2/com.wizconnected.wiz_v2.MainActivity}"
       ]
     },
     {
