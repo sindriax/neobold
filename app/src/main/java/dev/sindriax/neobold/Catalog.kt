@@ -1,4 +1,4 @@
-package dev.sindriax.neobrutal
+package dev.sindriax.neobold
 
 import android.annotation.SuppressLint
 import android.content.Context

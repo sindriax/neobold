@@ -1,4 +1,4 @@
-package dev.sindriax.neobrutal
+package dev.sindriax.neobold
 
 /** The appfilter mapping, as component string → drawable name. */
 class IconPack(private val mappings: Map<String, String>) {

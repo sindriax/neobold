@@ -1,13 +1,13 @@
 {
   "icons": [
     {
-      "drawable": "ic_neobrutal",
-      "label": "neobrutal",
-      "glyph": "neobrutal",
+      "drawable": "ic_neobold",
+      "label": "Neo Bold",
+      "glyph": "neobold",
       "tile": "#FBF4E2",
       "accent": "#F09A5E",
       "components": [
-        "ComponentInfo{dev.sindriax.neobrutal/dev.sindriax.neobrutal.MainActivity}"
+        "ComponentInfo{dev.sindriax.neobold/dev.sindriax.neobold.MainActivity}"
       ]
     },
     {

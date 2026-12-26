@@ -1,7 +1,7 @@
-# neobrutal
+# Neo Bold
 
-A neobrutalist icon pack for Android: pastel tiles, thick ink outlines and
-hard shadows. Work in progress.
+A bold pastel icon pack for Android, in the neobrutalist style: pastel tiles,
+thick ink outlines and hard shadows. Work in progress.
 
 ## Making icons
 

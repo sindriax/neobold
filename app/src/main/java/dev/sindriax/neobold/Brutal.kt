@@ -1,4 +1,4 @@
-package dev.sindriax.neobrutal
+package dev.sindriax.neobold
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
