@@ -1262,4 +1262,148 @@
     <item component="ComponentInfo{ginlemon.flowerfree/ginlemon.flower.HomeScreen}" drawable="ic_smartlauncher" />
     <item component="ComponentInfo{ginlemon.flowerfree/ginlemon.flower.locker.LockerActivity}" drawable="ic_smartlauncher" />
     <item component="ComponentInfo{ginlemon.flowerpro/ginlemon.flower.HomeScreen}" drawable="ic_smartlauncher" />
+
+    <item component="ComponentInfo{com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.GooglePayActivity}" drawable="ic_googlewallet" />
+    <item component="ComponentInfo{com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.WalletRootActivity}" drawable="ic_googlewallet" />
+    <item component="ComponentInfo{com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.entrypoint.WalletRootActivity}" drawable="ic_googlewallet" />
+    <item component="ComponentInfo{com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.cardlist.CardListActivity}" drawable="ic_googlewallet" />
+    <item component="ComponentInfo{com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.growth.migration.OldLauncherActivity}" drawable="ic_googlewallet" />
+    <item component="ComponentInfo{com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.home.HomeActivity}" drawable="ic_googlewallet" />
+    <item component="ComponentInfo{com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.wallet.WalletActivity}" drawable="ic_googlewallet" />
+
+    <item component="ComponentInfo{com.google.android.apps.tachyon/com.google.android.apps.tachyon.MainActivitySecondLauncher}" drawable="ic_meet" />
+    <item component="ComponentInfo{com.google.android.apps.tachyon/com.google.android.apps.tachyon.MainActivity}" drawable="ic_meet" />
+    <item component="ComponentInfo{com.google.android.apps.tachyon/com.google.android.archive.ReactivateActivity}" drawable="ic_meet" />
+
+    <item component="ComponentInfo{com.google.android.apps.bard/com.google.android.apps.bard.shellapp.BardEntryPointActivity}" drawable="ic_gemini" />
+
+    <item component="ComponentInfo{com.google.android.play.games/com.google.android.apps.play.games.app.EntryPoint}" drawable="ic_playgames" />
+    <item component="ComponentInfo{com.google.android.play.games/com.google.android.apps.play.games.features.gamefolder.appdrawer.GameFolderAppDrawerActivity}" drawable="ic_playgames" />
+    <item component="ComponentInfo{com.google.android.play.games/com.google.android.gms.games.ui.destination.main.MainActivity}" drawable="ic_playgames" />
+
+    <item component="ComponentInfo{com.waze/com.waze.FreeMapAppActivity}" drawable="ic_waze" />
+    <item component="ComponentInfo{com.waze/com.google.android.archive.ReactivateActivity}" drawable="ic_waze" />
+
+    <item component="ComponentInfo{com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity}" drawable="ic_claude" />
+
+    <item component="ComponentInfo{notion.id/notion.local.id.MainActivity}" drawable="ic_notion" />
+    <item component="ComponentInfo{notion.id/notion.id.MainActivity}" drawable="ic_notion" />
+
+    <item component="ComponentInfo{com.github.android/com.github.android.activities.MainActivity}" drawable="ic_github" />
+    <item component="ComponentInfo{com.github.android/com.github.android.main.MainActivity}" drawable="ic_github" />
+    <item component="ComponentInfo{com.github.android/com.google.android.archive.ReactivateActivity}" drawable="ic_github" />
+
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityMoonstone}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightRainbow}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityRaspberry}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityDefault}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityBlack}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityTodoist}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightSky}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityKale}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.activity.HomeActivity}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityAmethyst}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityBlueberry}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityClover}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityDark}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityNoir}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityGraphite}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightTodoist}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightAmethyst}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightBlueberry}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightClover}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightGold}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightGraphite}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightNoir}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightPink}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightRoyalBlue}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightTangerine}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityNeutral}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityPink}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityRoyalBlue}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivitySky}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivitySunflower}" drawable="ic_todoist" />
+    <item component="ComponentInfo{com.todoist/com.todoist.alias.HomeActivityTangerine}" drawable="ic_todoist" />
+
+    <item component="ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivityEdu}" drawable="ic_outlook" />
+    <item component="ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity}" drawable="ic_outlook" />
+    <item component="ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.MainCalendarActivity}" drawable="ic_outlook" />
+    <item component="ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.WearActivity}" drawable="ic_outlook" />
+    <item component="ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.activities.HubActivity}" drawable="ic_outlook" />
+    <item component="ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.ui.miit.MiitLauncherActivity}" drawable="ic_outlook" />
+
+    <item component="ComponentInfo{com.instagram.barcelona/com.instagram.barcelona.mainactivity.BarcelonaActivity}" drawable="ic_threads" />
+    <item component="ComponentInfo{com.instagram.barcelona/com.instagram.barcelona.InternalLauncher}" drawable="ic_threads" />
+
+    <item component="ComponentInfo{xyz.blueskyweb.app/xyz.blueskyweb.app.MainActivity}" drawable="ic_bluesky" />
+    <item component="ComponentInfo{xyz.blueskyweb.app/com.google.android.archive.ReactivateActivity}" drawable="ic_bluesky" />
+
+    <item component="ComponentInfo{com.tinder/com.tinder.activities.LauncherActivity}" drawable="ic_tinder" />
+    <item component="ComponentInfo{com.tinder/com.tinder.ui.launch.LaunchActivity}" drawable="ic_tinder" />
+    <item component="ComponentInfo{com.tinder/com.tinder.launch.internal.activities.LoginActivity}" drawable="ic_tinder" />
+    <item component="ComponentInfo{com.tinder/com.tinder.activities.ActivityLogin}" drawable="ic_tinder" />
+    <item component="ComponentInfo{com.tinder/com.tinder.activities.ActivitySplashLoading_}" drawable="ic_tinder" />
+    <item component="ComponentInfo{com.tinder/com.tinder.activities.ActivitySplashLoading}" drawable="ic_tinder" />
+    <item component="ComponentInfo{com.tinder/com.tinder.activities.ActivitySplash_}" drawable="ic_tinder" />
+    <item component="ComponentInfo{com.tinder/com.tinder.activities.ActivitySplash}" drawable="ic_tinder" />
+    <item component="ComponentInfo{com.tinder/com.tinder.activities.LoginActivity}" drawable="ic_tinder" />
+
+    <item component="ComponentInfo{com.shazam.android/com.shazam.android.activities.SplashActivity}" drawable="ic_shazam" />
+    <item component="ComponentInfo{com.shazam.android/com.shazam.android.activities.MainActivity}" drawable="ic_shazam" />
+    <item component="ComponentInfo{com.shazam.android/com.shazam.android.activities.Splash}" drawable="ic_shazam" />
+    <item component="ComponentInfo{com.shazam.android/com.shazam.android.Home}" drawable="ic_shazam" />
+    <item component="ComponentInfo{com.shazam.android/com.shazam.android.Splash}" drawable="ic_shazam" />
+    <item component="ComponentInfo{com.shazam.android/com.google.android.archive.ReactivateActivity}" drawable="ic_shazam" />
+    <item component="ComponentInfo{com.shazam.android/vn.adflex.sdk.AdFlexSDKActivity}" drawable="ic_shazam" />
+
+    <item component="ComponentInfo{org.videolan.vlc/org.videolan.vlc.gui.MainActivity}" drawable="ic_vlc" />
+    <item component="ComponentInfo{org.videolan.vlc/org.videolan.vlc.gui.tv.MainTvActivity}" drawable="ic_vlc" />
+    <item component="ComponentInfo{org.videolan.vlc/.StartActivity}" drawable="ic_vlc" />
+    <item component="ComponentInfo{org.videolan.vlc/org.videolan.vlc.StartActivity}" drawable="ic_vlc" />
+    <item component="ComponentInfo{org.videolan.vlc/com.google.android.archive.ReactivateActivity}" drawable="ic_vlc" />
+    <item component="ComponentInfo{org.videolan.vlc/com.google.android.youtube.app.honeycomb.Shell}" drawable="ic_vlc" />
+    <item component="ComponentInfo{org.videolan.vlc/org.videolan.vlc.gui.SendCrashActivity}" drawable="ic_vlc" />
+
+    <item component="ComponentInfo{com.amazon.kindle/com.amazon.kindle.UpgradePage}" drawable="ic_kindle" />
+    <item component="ComponentInfo{com.amazon.kindle/com.amazon.kindle.TabletStartActivity}" drawable="ic_kindle" />
+    <item component="ComponentInfo{com.amazon.kindle/com.amazon.kindle.NewsstandStartActivity}" drawable="ic_kindle" />
+    <item component="ComponentInfo{com.amazon.kindle/com.amazon.kcp.oob.MainActivity}" drawable="ic_kindle" />
+
+    <item component="ComponentInfo{com.soundcloud.android/com.google.android.archive.ReactivateActivity}" drawable="ic_soundcloud" />
+    <item component="ComponentInfo{com.soundcloud.android/com.soundcloud.android.activity.Dashboard}" drawable="ic_soundcloud" />
+    <item component="ComponentInfo{com.soundcloud.android/com.soundcloud.android.activity.Launch}" drawable="ic_soundcloud" />
+    <item component="ComponentInfo{com.soundcloud.android/com.soundcloud.android.activity.Main}" drawable="ic_soundcloud" />
+    <item component="ComponentInfo{com.soundcloud.android/com.soundcloud.android.launcher.LauncherActivityBlackIconAlias}" drawable="ic_soundcloud" />
+    <item component="ComponentInfo{com.soundcloud.android/com.soundcloud.android.launcher.LauncherActivityChromeIconAlias}" drawable="ic_soundcloud" />
+    <item component="ComponentInfo{com.soundcloud.android/com.soundcloud.android.launcher.LauncherActivityHotPinkIconAlias}" drawable="ic_soundcloud" />
+    <item component="ComponentInfo{com.soundcloud.android/com.soundcloud.android.launcher.LauncherActivityLeopardIconAlias}" drawable="ic_soundcloud" />
+    <item component="ComponentInfo{com.soundcloud.android/com.soundcloud.android.launcher.LauncherActivityOgIconAlias}" drawable="ic_soundcloud" />
+    <item component="ComponentInfo{com.soundcloud.android/com.soundcloud.android.launcher.LauncherActivitySilverIconAlias}" drawable="ic_soundcloud" />
+    <item component="ComponentInfo{com.soundcloud.android/com.soundcloud.android.launcher.LauncherActivity}" drawable="ic_soundcloud" />
+    <item component="ComponentInfo{com.soundcloud.android/com.soundcloud.android.main.LauncherActivity}" drawable="ic_soundcloud" />
+    <item component="ComponentInfo{com.soundcloud.android/com.soundcloud.android.main.MainActivity}" drawable="ic_soundcloud" />
+    <item component="ComponentInfo{com.soundcloud.android/com.soundcloud.android.morphe_original_1}" drawable="ic_soundcloud" />
+
+    <item component="ComponentInfo{com.airbnb.android/com.airbnb.android.activities.HomeActivityAlias}" drawable="ic_airbnb" />
+    <item component="ComponentInfo{com.airbnb.android/com.airbnb.android.activities.MainActivity}" drawable="ic_airbnb" />
+    <item component="ComponentInfo{com.airbnb.android/com.airbnb.android.activities.SplashActivity}" drawable="ic_airbnb" />
+    <item component="ComponentInfo{com.airbnb.android/com.airbnb.android.feat.chinahomescreen.activity.ChinaLauncherActivity}" drawable="ic_airbnb" />
+    <item component="ComponentInfo{com.airbnb.android/com.airbnb.android.feat.homescreen.HomeActivity}" drawable="ic_airbnb" />
+    <item component="ComponentInfo{com.airbnb.android/com.airbnb.android.feat.legacy.activities.HomeActivity}" drawable="ic_airbnb" />
+    <item component="ComponentInfo{com.airbnb.android/com.airbnb.android.feat.splashscreen.SplashScreenActivity}" drawable="ic_airbnb" />
+    <item component="ComponentInfo{com.airbnb.android/com.airbnb.android.feat.splashscreen.chinalauncher.ChinaLauncherActivity}" drawable="ic_airbnb" />
+    <item component="ComponentInfo{com.airbnb.android/com.airbnb.android.flavor.full.activities.HomeActivity}" drawable="ic_airbnb" />
+
+    <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.mobile.android.activity.DuckDuckGo}" drawable="ic_duckduckgo" />
+    <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LaunchActivity}" drawable="ic_duckduckgo" />
+    <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.onboarding.ui.OnboardingActivity}" drawable="ic_duckduckgo" />
+    <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.Launcher}" drawable="ic_duckduckgo" />
+    <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherSilhoutte}" drawable="ic_duckduckgo" />
+    <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherPurple}" drawable="ic_duckduckgo" />
+    <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherGreen}" drawable="ic_duckduckgo" />
+    <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherGold}" drawable="ic_duckduckgo" />
+    <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherBlack}" drawable="ic_duckduckgo" />
+    <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherBlue}" drawable="ic_duckduckgo" />
+
+    <item component="ComponentInfo{com.revolut.revolut/com.revolut.ui.login.pin.LoginActivity}" drawable="ic_revolut" />
 </resources>
