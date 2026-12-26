@@ -53,4 +53,24 @@
     <item drawable="ic_chatgpt" name="ChatGPT" />
     <item drawable="ic_translate" name="Translate" />
     <item drawable="ic_smartlauncher" name="Smart Launcher" />
+    <item drawable="ic_googlewallet" name="Google Wallet" />
+    <item drawable="ic_meet" name="Meet" />
+    <item drawable="ic_gemini" name="Gemini" />
+    <item drawable="ic_playgames" name="Play Games" />
+    <item drawable="ic_waze" name="Waze" />
+    <item drawable="ic_claude" name="Claude" />
+    <item drawable="ic_notion" name="Notion" />
+    <item drawable="ic_github" name="GitHub" />
+    <item drawable="ic_todoist" name="Todoist" />
+    <item drawable="ic_outlook" name="Outlook" />
+    <item drawable="ic_threads" name="Threads" />
+    <item drawable="ic_bluesky" name="Bluesky" />
+    <item drawable="ic_tinder" name="Tinder" />
+    <item drawable="ic_shazam" name="Shazam" />
+    <item drawable="ic_vlc" name="VLC" />
+    <item drawable="ic_kindle" name="Kindle" />
+    <item drawable="ic_soundcloud" name="SoundCloud" />
+    <item drawable="ic_airbnb" name="Airbnb" />
+    <item drawable="ic_duckduckgo" name="DuckDuckGo" />
+    <item drawable="ic_revolut" name="Revolut" />
 </resources>

@@ -1673,6 +1673,316 @@
         "ComponentInfo{ginlemon.flowerfree/ginlemon.flower.locker.LockerActivity}",
         "ComponentInfo{ginlemon.flowerpro/ginlemon.flower.HomeScreen}"
       ]
+    },
+    {
+      "drawable": "ic_googlewallet",
+      "label": "Google Wallet",
+      "glyph": "googlewallet",
+      "tile": "#FBF4E2",
+      "accent": "#6FA8FF",
+      "extra": "#FFCB47",
+      "components": [
+        "ComponentInfo{com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.GooglePayActivity}",
+        "ComponentInfo{com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.WalletRootActivity}",
+        "ComponentInfo{com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.entrypoint.WalletRootActivity}",
+        "ComponentInfo{com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.cardlist.CardListActivity}",
+        "ComponentInfo{com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.growth.migration.OldLauncherActivity}",
+        "ComponentInfo{com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.home.HomeActivity}",
+        "ComponentInfo{com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.wallet.WalletActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_meet",
+      "label": "Meet",
+      "glyph": "meet",
+      "tile": "#D9F2DF",
+      "accent": "#34B36A",
+      "extra": "#FFCB47",
+      "components": [
+        "ComponentInfo{com.google.android.apps.tachyon/com.google.android.apps.tachyon.MainActivitySecondLauncher}",
+        "ComponentInfo{com.google.android.apps.tachyon/com.google.android.apps.tachyon.MainActivity}",
+        "ComponentInfo{com.google.android.apps.tachyon/com.google.android.archive.ReactivateActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_gemini",
+      "label": "Gemini",
+      "glyph": "gemini",
+      "tile": "#D5DCFF",
+      "accent": "#6C8CFF",
+      "extra": "#F29AC2",
+      "components": [
+        "ComponentInfo{com.google.android.apps.bard/com.google.android.apps.bard.shellapp.BardEntryPointActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_playgames",
+      "label": "Play Games",
+      "glyph": "playgames",
+      "tile": "#BDEBC3",
+      "accent": "#3DBE6B",
+      "extra": "#FF6F61",
+      "components": [
+        "ComponentInfo{com.google.android.play.games/com.google.android.apps.play.games.app.EntryPoint}",
+        "ComponentInfo{com.google.android.play.games/com.google.android.apps.play.games.features.gamefolder.appdrawer.GameFolderAppDrawerActivity}",
+        "ComponentInfo{com.google.android.play.games/com.google.android.gms.games.ui.destination.main.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_waze",
+      "label": "Waze",
+      "glyph": "waze",
+      "tile": "#9ADFF5",
+      "accent": "#4A4560",
+      "components": [
+        "ComponentInfo{com.waze/com.waze.FreeMapAppActivity}",
+        "ComponentInfo{com.waze/com.google.android.archive.ReactivateActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_claude",
+      "label": "Claude",
+      "glyph": "claude",
+      "tile": "#FBF1E3",
+      "accent": "#E07A4F",
+      "components": [
+        "ComponentInfo{com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_notion",
+      "label": "Notion",
+      "glyph": "notion",
+      "tile": "#E6E1D6",
+      "accent": "#FFFDF6",
+      "components": [
+        "ComponentInfo{notion.id/notion.local.id.MainActivity}",
+        "ComponentInfo{notion.id/notion.id.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_github",
+      "label": "GitHub",
+      "glyph": "github",
+      "tile": "#413C55",
+      "accent": "#FFFDF6",
+      "components": [
+        "ComponentInfo{com.github.android/com.github.android.activities.MainActivity}",
+        "ComponentInfo{com.github.android/com.github.android.main.MainActivity}",
+        "ComponentInfo{com.github.android/com.google.android.archive.ReactivateActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_todoist",
+      "label": "Todoist",
+      "glyph": "todoist",
+      "tile": "#FFB3A6",
+      "accent": "#E8503F",
+      "components": [
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityMoonstone}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightRainbow}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityRaspberry}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityDefault}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityBlack}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityTodoist}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightSky}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityKale}",
+        "ComponentInfo{com.todoist/com.todoist.activity.HomeActivity}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityAmethyst}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityBlueberry}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityClover}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityDark}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityNoir}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityGraphite}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightTodoist}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightAmethyst}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightBlueberry}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightClover}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightGold}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightGraphite}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightNoir}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightPink}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightRoyalBlue}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityLightTangerine}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityNeutral}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityPink}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityRoyalBlue}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivitySky}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivitySunflower}",
+        "ComponentInfo{com.todoist/com.todoist.alias.HomeActivityTangerine}"
+      ]
+    },
+    {
+      "drawable": "ic_outlook",
+      "label": "Outlook",
+      "glyph": "outlook",
+      "tile": "#9CCBFA",
+      "accent": "#2F7FE0",
+      "components": [
+        "ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivityEdu}",
+        "ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity}",
+        "ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.MainCalendarActivity}",
+        "ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.WearActivity}",
+        "ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.activities.HubActivity}",
+        "ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.ui.miit.MiitLauncherActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_threads",
+      "label": "Threads",
+      "glyph": "threads",
+      "tile": "#3A3648",
+      "accent": "#FFFDF6",
+      "components": [
+        "ComponentInfo{com.instagram.barcelona/com.instagram.barcelona.mainactivity.BarcelonaActivity}",
+        "ComponentInfo{com.instagram.barcelona/com.instagram.barcelona.InternalLauncher}"
+      ]
+    },
+    {
+      "drawable": "ic_bluesky",
+      "label": "Bluesky",
+      "glyph": "bluesky",
+      "tile": "#B5DBFF",
+      "accent": "#3B9BFF",
+      "components": [
+        "ComponentInfo{xyz.blueskyweb.app/xyz.blueskyweb.app.MainActivity}",
+        "ComponentInfo{xyz.blueskyweb.app/com.google.android.archive.ReactivateActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_tinder",
+      "label": "Tinder",
+      "glyph": "tinder",
+      "tile": "#FFD0C2",
+      "accent": "#FF5A6E",
+      "extra": "#FFB13D",
+      "components": [
+        "ComponentInfo{com.tinder/com.tinder.activities.LauncherActivity}",
+        "ComponentInfo{com.tinder/com.tinder.ui.launch.LaunchActivity}",
+        "ComponentInfo{com.tinder/com.tinder.launch.internal.activities.LoginActivity}",
+        "ComponentInfo{com.tinder/com.tinder.activities.ActivityLogin}",
+        "ComponentInfo{com.tinder/com.tinder.activities.ActivitySplashLoading_}",
+        "ComponentInfo{com.tinder/com.tinder.activities.ActivitySplashLoading}",
+        "ComponentInfo{com.tinder/com.tinder.activities.ActivitySplash_}",
+        "ComponentInfo{com.tinder/com.tinder.activities.ActivitySplash}",
+        "ComponentInfo{com.tinder/com.tinder.activities.LoginActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_shazam",
+      "label": "Shazam",
+      "glyph": "shazam",
+      "tile": "#8FC7FF",
+      "accent": "#1F8BFF",
+      "components": [
+        "ComponentInfo{com.shazam.android/com.shazam.android.activities.SplashActivity}",
+        "ComponentInfo{com.shazam.android/com.shazam.android.activities.MainActivity}",
+        "ComponentInfo{com.shazam.android/com.shazam.android.activities.Splash}",
+        "ComponentInfo{com.shazam.android/com.shazam.android.Home}",
+        "ComponentInfo{com.shazam.android/com.shazam.android.Splash}",
+        "ComponentInfo{com.shazam.android/com.google.android.archive.ReactivateActivity}",
+        "ComponentInfo{com.shazam.android/vn.adflex.sdk.AdFlexSDKActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_vlc",
+      "label": "VLC",
+      "glyph": "vlc",
+      "tile": "#E6E2EC",
+      "accent": "#FF8A1F",
+      "components": [
+        "ComponentInfo{org.videolan.vlc/org.videolan.vlc.gui.MainActivity}",
+        "ComponentInfo{org.videolan.vlc/org.videolan.vlc.gui.tv.MainTvActivity}",
+        "ComponentInfo{org.videolan.vlc/.StartActivity}",
+        "ComponentInfo{org.videolan.vlc/org.videolan.vlc.StartActivity}",
+        "ComponentInfo{org.videolan.vlc/com.google.android.archive.ReactivateActivity}",
+        "ComponentInfo{org.videolan.vlc/com.google.android.youtube.app.honeycomb.Shell}",
+        "ComponentInfo{org.videolan.vlc/org.videolan.vlc.gui.SendCrashActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_kindle",
+      "label": "Kindle",
+      "glyph": "kindle",
+      "tile": "#BFE3F0",
+      "accent": "#FF9F45",
+      "components": [
+        "ComponentInfo{com.amazon.kindle/com.amazon.kindle.UpgradePage}",
+        "ComponentInfo{com.amazon.kindle/com.amazon.kindle.TabletStartActivity}",
+        "ComponentInfo{com.amazon.kindle/com.amazon.kindle.NewsstandStartActivity}",
+        "ComponentInfo{com.amazon.kindle/com.amazon.kcp.oob.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_soundcloud",
+      "label": "SoundCloud",
+      "glyph": "soundcloud",
+      "tile": "#FFC48F",
+      "accent": "#FFFDF6",
+      "components": [
+        "ComponentInfo{com.soundcloud.android/com.google.android.archive.ReactivateActivity}",
+        "ComponentInfo{com.soundcloud.android/com.soundcloud.android.activity.Dashboard}",
+        "ComponentInfo{com.soundcloud.android/com.soundcloud.android.activity.Launch}",
+        "ComponentInfo{com.soundcloud.android/com.soundcloud.android.activity.Main}",
+        "ComponentInfo{com.soundcloud.android/com.soundcloud.android.launcher.LauncherActivityBlackIconAlias}",
+        "ComponentInfo{com.soundcloud.android/com.soundcloud.android.launcher.LauncherActivityChromeIconAlias}",
+        "ComponentInfo{com.soundcloud.android/com.soundcloud.android.launcher.LauncherActivityHotPinkIconAlias}",
+        "ComponentInfo{com.soundcloud.android/com.soundcloud.android.launcher.LauncherActivityLeopardIconAlias}",
+        "ComponentInfo{com.soundcloud.android/com.soundcloud.android.launcher.LauncherActivityOgIconAlias}",
+        "ComponentInfo{com.soundcloud.android/com.soundcloud.android.launcher.LauncherActivitySilverIconAlias}",
+        "ComponentInfo{com.soundcloud.android/com.soundcloud.android.launcher.LauncherActivity}",
+        "ComponentInfo{com.soundcloud.android/com.soundcloud.android.main.LauncherActivity}",
+        "ComponentInfo{com.soundcloud.android/com.soundcloud.android.main.MainActivity}",
+        "ComponentInfo{com.soundcloud.android/com.soundcloud.android.morphe_original_1}"
+      ]
+    },
+    {
+      "drawable": "ic_airbnb",
+      "label": "Airbnb",
+      "glyph": "airbnb",
+      "tile": "#FFA3A8",
+      "accent": "#FF5A5F",
+      "components": [
+        "ComponentInfo{com.airbnb.android/com.airbnb.android.activities.HomeActivityAlias}",
+        "ComponentInfo{com.airbnb.android/com.airbnb.android.activities.MainActivity}",
+        "ComponentInfo{com.airbnb.android/com.airbnb.android.activities.SplashActivity}",
+        "ComponentInfo{com.airbnb.android/com.airbnb.android.feat.chinahomescreen.activity.ChinaLauncherActivity}",
+        "ComponentInfo{com.airbnb.android/com.airbnb.android.feat.homescreen.HomeActivity}",
+        "ComponentInfo{com.airbnb.android/com.airbnb.android.feat.legacy.activities.HomeActivity}",
+        "ComponentInfo{com.airbnb.android/com.airbnb.android.feat.splashscreen.SplashScreenActivity}",
+        "ComponentInfo{com.airbnb.android/com.airbnb.android.feat.splashscreen.chinalauncher.ChinaLauncherActivity}",
+        "ComponentInfo{com.airbnb.android/com.airbnb.android.flavor.full.activities.HomeActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_duckduckgo",
+      "label": "DuckDuckGo",
+      "glyph": "duckduckgo",
+      "tile": "#FF9E80",
+      "accent": "#FFC53D",
+      "extra": "#5BC97A",
+      "components": [
+        "ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.mobile.android.activity.DuckDuckGo}",
+        "ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LaunchActivity}",
+        "ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.onboarding.ui.OnboardingActivity}",
+        "ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.Launcher}",
+        "ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherSilhoutte}",
+        "ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherPurple}",
+        "ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherGreen}",
+        "ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherGold}",
+        "ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherBlack}",
+        "ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherBlue}"
+      ]
+    },
+    {
+      "drawable": "ic_revolut",
+      "label": "Revolut",
+      "glyph": "revolut",
+      "tile": "#3D3950",
+      "accent": "#FFFDF6",
+      "components": [
+        "ComponentInfo{com.revolut.revolut/com.revolut.ui.login.pin.LoginActivity}"
+      ]
     }
   ]
 }
