@@ -1,7 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Neo Bold</string>
+    <string name="app_name" translatable="false">Neo Bold</string>
     <string name="tagline">Pastel tiles, thick ink, hard shadows.</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_icons">Icons</string>
+    <string name="tab_wallpapers">Wallpapers</string>
+    <string name="tab_request">Request</string>
+    <string name="see_all">See all</string>
+    <string name="close">Close</string>
+    <string name="loading_apps">Looking at your apps…</string>
+
     <string name="ready_title">%1$s is your home screen</string>
     <string name="ready_text">Tap apply and the icons go on.</string>
     <string name="apply">Apply icons</string>
@@ -14,32 +22,49 @@
     <string name="get_launcher">Get %1$s</string>
     <string name="pick_pack">In %1$s\'s settings, pick Neo Bold as the icon pack.</string>
     <string name="applied">Applied in %1$s</string>
-    <string name="back">Back</string>
+
     <string name="your_phone">Your phone</string>
     <string name="coverage">%1$d of your %2$d apps have an icon.</string>
-    <string name="browse_icons">Browse %1$d icons</string>
     <plurals name="request_others">
         <item quantity="one">Request an icon for the other app</item>
         <item quantity="other">Request icons for the other %1$d apps</item>
     </plurals>
+    <string name="colophon">Neo Bold %1$s. Set in Baloo 2 and Karla, both under the SIL Open Font License.</string>
+    <string name="source">Source on GitHub</string>
+
     <string name="icons_title">Icons</string>
+    <string name="icons_subtitle">%1$d in the pack, %2$d on your phone.</string>
     <string name="search_hint">Search icons and apps</string>
+    <string name="clear_search">Clear search</string>
     <string name="on_this_phone">On your phone</string>
     <string name="all_icons">More icons</string>
     <string name="not_themed_yet">No icon yet</string>
     <string name="section_count">%1$s (%2$d)</string>
-    <string name="search_none">Nothing called \"%1$s\".</string>
+    <string name="search_none">Nothing called \"%1$s\"</string>
+    <string name="search_none_hint">Check the spelling, or search for an app on your phone to request its icon.</string>
     <string name="request">Request</string>
+    <string name="icon_themes">On your phone it themes %1$s.</string>
+    <string name="icon_not_installed">No app on your phone uses this one yet.</string>
+
     <string name="request_title">Request icons</string>
-    <string name="request_text">Pick the apps you want drawn. They go to the maker as a GitHub issue, or by email if you don\'t have an account.</string>
+    <string name="request_text">Pick the apps you want drawn. They reach the maker through GitHub or by email.</string>
+    <string name="request_all_themed_title">Nothing to request</string>
     <string name="request_all_themed">Every app on your phone already has an icon.</string>
     <string name="select_all">Select all</string>
-    <string name="request_none_selected">Pick at least one app first.</string>
-    <string name="request_github">Open on GitHub (%1$d)</string>
-    <string name="request_email">Send by email</string>
+    <string name="select_none">Clear all</string>
+    <string name="selected_count">%1$d of %2$d selected</string>
+    <string name="request_pick_first">Pick an app to request</string>
+    <plurals name="request_github">
+        <item quantity="one">Request %1$d icon on GitHub</item>
+        <item quantity="other">Request %1$d icons on GitHub</item>
+    </plurals>
+    <string name="request_email">Send by email instead</string>
+
     <string name="wallpapers">Wallpapers</string>
     <string name="wallpapers_title">Wallpapers</string>
-    <string name="set_wallpaper">Set %1$s</string>
+    <string name="wallpapers_subtitle">Six to go with the icons.</string>
+    <string name="wallpaper_where">Where should it go?</string>
+    <string name="wallpaper_setting">Setting it…</string>
     <string name="wp_home">Home screen</string>
     <string name="wp_lock">Lock screen</string>
     <string name="wp_both">Both</string>

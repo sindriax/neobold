@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tagline">Fichas pastel, tinta gruesa, sombras duras.</string>
+    <string name="tab_home">Inicio</string>
+    <string name="tab_icons">Iconos</string>
+    <string name="tab_wallpapers">Fondos</string>
+    <string name="tab_request">Pedir</string>
+    <string name="see_all">Ver todo</string>
+    <string name="close">Cerrar</string>
+    <string name="loading_apps">Mirando tus apps…</string>
+
+    <string name="ready_title">%1$s es tu pantalla de inicio</string>
+    <string name="ready_text">Pulsa aplicar y los iconos se ponen solos.</string>
+    <string name="apply">Aplicar iconos</string>
+    <string name="not_home_title">Ya casi está</string>
+    <string name="not_home_text">Tienes un launcher compatible con packs de iconos, pero todavía no es tu pantalla de inicio. Ponlo como app de inicio predeterminada, o aplica ahora y cambia después.</string>
+    <string name="apply_in">Aplicar en %1$s</string>
+    <string name="home_settings">Elegir app de inicio</string>
+    <string name="unsupported_title">Tu pantalla de inicio no admite packs de iconos</string>
+    <string name="unsupported_text">Los launchers de serie de Pixel y Samsung no los admiten. Instala uno gratuito como Lawnchair y vuelve.</string>
+    <string name="get_launcher">Instalar %1$s</string>
+    <string name="pick_pack">En los ajustes de %1$s, elige Neo Bold como pack de iconos.</string>
+    <string name="applied">Aplicado en %1$s</string>
+
+    <string name="your_phone">Tu móvil</string>
+    <string name="coverage">%1$d de tus %2$d apps tienen icono.</string>
+    <plurals name="request_others">
+        <item quantity="one">Pedir icono para la otra app</item>
+        <item quantity="many">Pedir iconos para las otras %1$d apps</item>
+        <item quantity="other">Pedir iconos para las otras %1$d apps</item>
+    </plurals>
+    <string name="colophon">Neo Bold %1$s. Compuesto en Baloo 2 y Karla, ambas con licencia SIL Open Font.</string>
+    <string name="source">Código en GitHub</string>
+
+    <string name="icons_title">Iconos</string>
+    <string name="icons_subtitle">%1$d en el pack, %2$d en tu móvil.</string>
+    <string name="search_hint">Buscar iconos y apps</string>
+    <string name="clear_search">Borrar búsqueda</string>
+    <string name="on_this_phone">En tu móvil</string>
+    <string name="all_icons">Más iconos</string>
+    <string name="not_themed_yet">Aún sin icono</string>
+    <string name="section_count">%1$s (%2$d)</string>
+    <string name="search_none">Nada que se llame «%1$s»</string>
+    <string name="search_none_hint">Revisa cómo está escrito, o busca una app de tu móvil para pedir su icono.</string>
+    <string name="request">Pedir</string>
+    <string name="icon_themes">En tu móvil se usa para %1$s.</string>
+    <string name="icon_not_installed">Ninguna app de tu móvil usa este todavía.</string>
+
+    <string name="request_title">Pedir iconos</string>
+    <string name="request_text">Elige las apps que quieres. Le llegan al autor por GitHub o por correo.</string>
+    <string name="request_all_themed_title">Nada que pedir</string>
+    <string name="request_all_themed">Todas las apps de tu móvil ya tienen icono.</string>
+    <string name="select_all">Seleccionar todo</string>
+    <string name="select_none">Quitar todo</string>
+    <string name="selected_count">%1$d de %2$d seleccionadas</string>
+    <string name="request_pick_first">Elige una app para pedir</string>
+    <plurals name="request_github">
+        <item quantity="one">Pedir %1$d icono en GitHub</item>
+        <item quantity="many">Pedir %1$d iconos en GitHub</item>
+        <item quantity="other">Pedir %1$d iconos en GitHub</item>
+    </plurals>
+    <string name="request_email">Mejor enviarlo por correo</string>
+
+    <string name="wallpapers">Fondos</string>
+    <string name="wallpapers_title">Fondos de pantalla</string>
+    <string name="wallpapers_subtitle">Seis que combinan con los iconos.</string>
+    <string name="wallpaper_where">¿Dónde lo ponemos?</string>
+    <string name="wallpaper_setting">Poniéndolo…</string>
+    <string name="wp_home">Inicio</string>
+    <string name="wp_lock">Bloqueo</string>
+    <string name="wp_both">Los dos</string>
+    <string name="wallpaper_set">Fondo puesto</string>
+    <string name="wallpaper_failed">No se ha podido poner el fondo</string>
+    <string name="wall_dots">Puntos</string>
+    <string name="wall_paper">Papel</string>
+    <string name="wall_candy">Caramelo</string>
+    <string name="wall_graph">Cuadrícula</string>
+    <string name="wall_stickers">Pegatinas</string>
+    <string name="wall_sunrise">Amanecer</string>
+</resources>
