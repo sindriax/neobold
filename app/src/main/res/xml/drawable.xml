@@ -73,4 +73,56 @@
     <item drawable="ic_airbnb" name="Airbnb" />
     <item drawable="ic_duckduckgo" name="DuckDuckGo" />
     <item drawable="ic_revolut" name="Revolut" />
+    <item drawable="ic_airbrush" name="AirBrush" />
+    <item drawable="ic_alan" name="Alan" />
+    <item drawable="ic_authenticator" name="Authenticator" />
+    <item drawable="ic_bixby" name="Bixby" />
+    <item drawable="ic_braintest" name="Brain Test" />
+    <item drawable="ic_bumble" name="Bumble" />
+    <item drawable="ic_cartera" name="Cartera electrònica" />
+    <item drawable="ic_coverflex" name="Coverflex" />
+    <item drawable="ic_cozyrepair" name="Cozy Repair" />
+    <item drawable="ic_creativestudio" name="Creative Studio" />
+    <item drawable="ic_dice" name="DICE" />
+    <item drawable="ic_doob" name="Doob Members" />
+    <item drawable="ic_evoto" name="Evoto" />
+    <item drawable="ic_faceapp" name="FaceApp" />
+    <item drawable="ic_samsungfind" name="Samsung Find" />
+    <item drawable="ic_freenow" name="FREENOW" />
+    <item drawable="ic_goodlock" name="Good Lock" />
+    <item drawable="ic_goodreads" name="Goodreads" />
+    <item drawable="ic_samsunghealth" name="Samsung Health" />
+    <item drawable="ic_hinge" name="Hinge" />
+    <item drawable="ic_hotellegacy" name="Hotel Legacy" />
+    <item drawable="ic_huaweihealth" name="Huawei Health" />
+    <item drawable="ic_incidentio" name="incident.io" />
+    <item drawable="ic_ing" name="ING" />
+    <item drawable="ic_lidl" name="Lidl Plus" />
+    <item drawable="ic_samsungmembers" name="Samsung Members" />
+    <item drawable="ic_mergerestyle" name="Merge Restyle" />
+    <item drawable="ic_mitelcel" name="Mi Telcel" />
+    <item drawable="ic_neuronation" name="NeuroNation" />
+    <item drawable="ic_penup" name="PENUP" />
+    <item drawable="ic_planoly" name="Planoly" />
+    <item drawable="ic_plato" name="Plato" />
+    <item drawable="ic_primevideo" name="Prime Video" />
+    <item drawable="ic_qonto" name="Qonto" />
+    <item drawable="ic_readera" name="ReadEra" />
+    <item drawable="ic_screwdom" name="Screwdom 3D" />
+    <item drawable="ic_simyo" name="simyo" />
+    <item drawable="ic_smartswitch" name="Smart Switch" />
+    <item drawable="ic_smartthings" name="SmartThings" />
+    <item drawable="ic_smou" name="smou" />
+    <item drawable="ic_snapseed" name="Snapseed" />
+    <item drawable="ic_galaxystore" name="Galaxy Store" />
+    <item drawable="ic_tmobilitat" name="T-mobilitat" />
+    <item drawable="ic_tastytravels" name="Tasty Travels" />
+    <item drawable="ic_telcel" name="Telcel" />
+    <item drawable="ic_themepark" name="Theme Park" />
+    <item drawable="ic_ubereats" name="Uber Eats" />
+    <item drawable="ic_ventnow" name="Vent Now" />
+    <item drawable="ic_wearable" name="Galaxy Wearable" />
+    <item drawable="ic_wildrift" name="Wild Rift" />
+    <item drawable="ic_zfile" name="zFile" />
+    <item drawable="ic_zfont" name="zFont" />
 </resources>

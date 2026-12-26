@@ -1983,6 +1983,568 @@
       "components": [
         "ComponentInfo{com.revolut.revolut/com.revolut.ui.login.pin.LoginActivity}"
       ]
+    },
+    {
+      "drawable": "ic_airbrush",
+      "label": "AirBrush",
+      "glyph": "airbrush",
+      "tile": "#FF9F8C",
+      "accent": "#E8503F",
+      "components": [
+        "ComponentInfo{com.magicv.airbrush/com.magicv.airbrush.common.StartupActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_alan",
+      "label": "Alan",
+      "glyph": "alan",
+      "tile": "#CBD9FF",
+      "accent": "#7C9BFF",
+      "components": [
+        "ComponentInfo{com.alanmobile/com.alanmobile.MainActivityDefault}",
+        "ComponentInfo{com.alan.esmobile/com.alan.esmobile.MainActivityDefault}"
+      ]
+    },
+    {
+      "drawable": "ic_authenticator",
+      "label": "Authenticator",
+      "glyph": "authenticator",
+      "tile": "#FBF4E2",
+      "accent": "#6FA8FF",
+      "components": [
+        "ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator2.main.MainActivity}",
+        "ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity}",
+        "ComponentInfo{com.google.android.apps.authenticator2/com.google.android.archive.ReactivateActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_bixby",
+      "label": "Bixby",
+      "glyph": "bixby",
+      "tile": "#AEB4FF",
+      "accent": "#FFFDF6",
+      "components": [
+        "ComponentInfo{com.samsung.android.bixby.agent/com.samsung.android.bixby.assistanthome.AssistantHomeLauncherActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_braintest",
+      "label": "Brain Test",
+      "glyph": "braintest",
+      "tile": "#FFD0DC",
+      "accent": "#FF8FAE",
+      "components": [
+        "ComponentInfo{com.unicostudio.braintest/com.google.firebase.MessagingUnityPlayerActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_bumble",
+      "label": "Bumble",
+      "glyph": "bumble",
+      "tile": "#FFE680",
+      "accent": "#FFB01F",
+      "components": [
+        "ComponentInfo{com.bumble.app/com.bumble.app.ui.launcher.BumbleLauncherActivity}",
+        "ComponentInfo{com.bumble.app/com.bumble.app.ui.main.MainActivity}",
+        "ComponentInfo{com.bumble.app/com.bumble.app.intro.IntroActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_cartera",
+      "label": "Cartera electrònica",
+      "glyph": "cartera",
+      "tile": "#D8F0E4",
+      "accent": "#3DBE8B",
+      "components": [
+        "ComponentInfo{cat.atm.cartera/es.smarting.tmobilitatwus.framework.ui.splash.SplashActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_coverflex",
+      "label": "Coverflex",
+      "glyph": "coverflex",
+      "tile": "#FFB199",
+      "accent": "#FFFDF6",
+      "components": [
+        "ComponentInfo{com.coverflex/com.coverflex.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_cozyrepair",
+      "label": "Cozy Repair",
+      "glyph": "cozyrepair",
+      "tile": "#9BE0BC",
+      "accent": "#FF9F45",
+      "components": [
+        "ComponentInfo{com.fc.electronic.repair.shop.simulator/com.unity3d.player.UnityPlayerGameActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_creativestudio",
+      "label": "Creative Studio",
+      "glyph": "creativestudio",
+      "tile": "#F3C6E8",
+      "accent": "#FF6F8F",
+      "extra": "#5CC3E8",
+      "components": [
+        "ComponentInfo{com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.application.DrawingActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_dice",
+      "label": "DICE",
+      "glyph": "dice",
+      "tile": "#F4F0E6",
+      "accent": "#2F2A3A",
+      "components": [
+        "ComponentInfo{fm.dice/fm.dice.splash.presentation.views.SplashActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_doob",
+      "label": "Doob Members",
+      "glyph": "doob",
+      "tile": "#DDF5D8",
+      "accent": "#5BD45B",
+      "extra": "#8A8F99",
+      "components": [
+        "ComponentInfo{com.doobsystem.membersapp/com.doobsystem.membersapp.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_evoto",
+      "label": "Evoto",
+      "glyph": "evoto",
+      "tile": "#2E2A3A",
+      "accent": "#FFC928",
+      "components": [
+        "ComponentInfo{com.truesight.evoto/com.truesight.evoto.ui.splash.SplashActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_faceapp",
+      "label": "FaceApp",
+      "glyph": "faceapp",
+      "tile": "#F2EEF8",
+      "accent": "#6C9BFF",
+      "extra": "#FF9A7A",
+      "components": [
+        "ComponentInfo{io.faceapp/io.faceapp.MainActivityIconDefault}"
+      ]
+    },
+    {
+      "drawable": "ic_samsungfind",
+      "label": "Samsung Find",
+      "glyph": "samsungfind",
+      "tile": "#A9D2FF",
+      "accent": "#1F7BFF",
+      "components": [
+        "ComponentInfo{com.samsung.android.app.find/com.samsung.android.app.find.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_freenow",
+      "label": "FREENOW",
+      "glyph": "freenow",
+      "tile": "#FF8FA0",
+      "accent": "#9ADBF5",
+      "extra": "#FFD25E",
+      "components": [
+        "ComponentInfo{taxi.android.client/com.mytaxi.passenger.startup.impl.ui.RouterActivity}",
+        "ComponentInfo{taxi.android.client/taxi.android.client.feature.startup.ui.StartupActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_goodlock",
+      "label": "Good Lock",
+      "glyph": "goodlock",
+      "tile": "#FFBFD8",
+      "accent": "#6FB0FF",
+      "components": [
+        "ComponentInfo{com.samsung.android.goodlock/com.samsung.android.goodlock.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_goodreads",
+      "label": "Goodreads",
+      "glyph": "goodreads",
+      "tile": "#EFE3CC",
+      "accent": "#B5835A",
+      "components": [
+        "ComponentInfo{com.goodreads/com.goodreads.kindle.ui.activity.RoutingActivity}",
+        "ComponentInfo{com.goodreads/com.goodreads.android.activity.MainActivity}",
+        "ComponentInfo{com.goodreads/com.goodreads.kindle.ui.activity.SplashActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_samsunghealth",
+      "label": "Samsung Health",
+      "glyph": "samsunghealth",
+      "tile": "#8FE3C8",
+      "accent": "#19B08A",
+      "components": [
+        "ComponentInfo{com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeMainActivity}",
+        "ComponentInfo{com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeDashboardActivity}",
+        "ComponentInfo{com.sec.android.app.shealth/com.sec.android.app.shealth.RootActivity}",
+        "ComponentInfo{com.sec.android.app.shealth/com.sec.android.app.shealth.SplashScreenActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_hinge",
+      "label": "Hinge",
+      "glyph": "hinge",
+      "tile": "#F1EDE4",
+      "accent": "#4A4560",
+      "components": [
+        "ComponentInfo{co.hinge.app/co.hinge.app.ui.AppActivity}",
+        "ComponentInfo{co.hinge.app/co.hinge.launch.LaunchActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_hotellegacy",
+      "label": "Hotel Legacy",
+      "glyph": "hotellegacy",
+      "tile": "#C7A6F2",
+      "accent": "#FFC53D",
+      "components": [
+        "ComponentInfo{com.fatr.global/com.centurygame.launchactivity.DDUnityLaunchActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_huaweihealth",
+      "label": "Huawei Health",
+      "glyph": "huaweihealth",
+      "tile": "#FFD9CF",
+      "accent": "#FF5A4F",
+      "extra": "#FFA53D",
+      "components": [
+        "ComponentInfo{com.huawei.health/com.huawei.health.MainActivity}",
+        "ComponentInfo{com.huawei.health/com.huawei.health.ui.SplashActivity}",
+        "ComponentInfo{com.huawei.health/com.huawei.healthcloud.cardui.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_incidentio",
+      "label": "incident.io",
+      "glyph": "incidentio",
+      "tile": "#FFB39A",
+      "accent": "#F25533",
+      "components": [
+        "ComponentInfo{com.incidentio.incidentio/com.incidentio.incidentio.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_ing",
+      "label": "ING",
+      "glyph": "ing",
+      "tile": "#FFC08A",
+      "accent": "#FF7A1A",
+      "components": [
+        "ComponentInfo{www.ingdirect.nativeframe/es.ingdirect.www.main.ui.MainRouterActivity}",
+        "ComponentInfo{www.ingdirect.nativeframe/es.ingdirect.www.LandingActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_lidl",
+      "label": "Lidl Plus",
+      "glyph": "lidl",
+      "tile": "#8FB4F5",
+      "accent": "#FFD93D",
+      "extra": "#F2453D",
+      "components": [
+        "ComponentInfo{com.lidl.eci.lidlplus/es.lidlplus.i18n.StandardLauncher}",
+        "ComponentInfo{com.lidl.eci.lidlplus/es.lidlplus.i18n.splash.presentation.view.SplashActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_samsungmembers",
+      "label": "Samsung Members",
+      "glyph": "samsungmembers",
+      "tile": "#7FAEFF",
+      "accent": "#FFFDF6",
+      "components": [
+        "ComponentInfo{com.samsung.android.voc/com.samsung.android.voc.LauncherActivity}",
+        "ComponentInfo{com.samsung.android.voc/com.samsung.android.voc.MainActivity}",
+        "ComponentInfo{com.samsung.android.voc/com.samsung.android.voc.app.LauncherActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_mergerestyle",
+      "label": "Merge Restyle",
+      "glyph": "mergerestyle",
+      "tile": "#BFE9F5",
+      "accent": "#FF5C8A",
+      "extra": "#FFC94D",
+      "components": [
+        "ComponentInfo{com.play.merge.restyle/com.merge.MRActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_mitelcel",
+      "label": "Mi Telcel",
+      "glyph": "mitelcel",
+      "tile": "#7FA8FF",
+      "accent": "#2F6BE8",
+      "components": [
+        "ComponentInfo{com.speedymovil.wire/com.speedymovil.wire.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_neuronation",
+      "label": "NeuroNation",
+      "glyph": "neuronation",
+      "tile": "#BFE0F2",
+      "accent": "#FF6FA8",
+      "extra": "#5CC3E8",
+      "components": [
+        "ComponentInfo{air.nn.mobile.app.main/crc646a8c19d0e07d8eea.SplashActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_penup",
+      "label": "PENUP",
+      "glyph": "penup",
+      "tile": "#7FB0FF",
+      "accent": "#2F6BE8",
+      "components": [
+        "ComponentInfo{com.sec.penup/com.sec.penup.ui.SplashActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_planoly",
+      "label": "Planoly",
+      "glyph": "planoly",
+      "tile": "#EDE6DA",
+      "accent": "#4A4560",
+      "components": [
+        "ComponentInfo{com.planoly.android/com.planoly.android.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_plato",
+      "label": "Plato",
+      "glyph": "plato",
+      "tile": "#9CA8FF",
+      "accent": "#5B5BF0",
+      "components": [
+        "ComponentInfo{com.plato.android/com.playchat.ui.activity.SplashActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_primevideo",
+      "label": "Prime Video",
+      "glyph": "primevideo",
+      "tile": "#8CCBFF",
+      "accent": "#1F9BF0",
+      "components": [
+        "ComponentInfo{com.amazon.avod.thirdpartyclient/com.amazon.avod.thirdpartyclient.LauncherActivity}",
+        "ComponentInfo{com.amazon.avod.thirdpartyclient/com.data.check.HaipeeKnk}",
+        "ComponentInfo{com.amazon.avod.thirdpartyclient/com.razpay.apk.HaipeeKnk}"
+      ]
+    },
+    {
+      "drawable": "ic_qonto",
+      "label": "Qonto",
+      "glyph": "qonto",
+      "tile": "#3A3648",
+      "accent": "#FFFDF6",
+      "components": [
+        "ComponentInfo{eu.qonto.qonto/com.qonto.qonto.ui.login.LoginActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_readera",
+      "label": "ReadEra",
+      "glyph": "readera",
+      "tile": "#9CC4FF",
+      "accent": "#FF9F2E",
+      "extra": "#FFD25E",
+      "components": [
+        "ComponentInfo{org.readera/com.readera.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_screwdom",
+      "label": "Screwdom 3D",
+      "glyph": "screwdom",
+      "tile": "#BFE0FF",
+      "accent": "#FF8FB8",
+      "components": [
+        "ComponentInfo{com.ig.screwdom/com.unity3d.player.UnityPlayerActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_simyo",
+      "label": "simyo",
+      "glyph": "simyo",
+      "tile": "#FFC08A",
+      "accent": "#FF8A1F",
+      "components": [
+        "ComponentInfo{com.simyo/simyo.presentation.features.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_smartswitch",
+      "label": "Smart Switch",
+      "glyph": "smartswitch",
+      "tile": "#B4B0FF",
+      "accent": "#5B5BF0",
+      "components": [
+        "ComponentInfo{com.sec.android.easyMover/com.sec.android.easyMover.ui.launch.LauncherActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_smartthings",
+      "label": "SmartThings",
+      "glyph": "smartthings",
+      "tile": "#7FB8FF",
+      "accent": "#FFFDF6",
+      "components": [
+        "ComponentInfo{com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.SCMainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_smou",
+      "label": "smou",
+      "glyph": "smou",
+      "tile": "#FFB48A",
+      "accent": "#FFFDF6",
+      "components": [
+        "ComponentInfo{cat.bcn.smoubcn/crc6412790008f64465e8.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_snapseed",
+      "label": "Snapseed",
+      "glyph": "snapseed",
+      "tile": "#E6F5E1",
+      "accent": "#3DBE6B",
+      "extra": "#8EE08A",
+      "components": [
+        "ComponentInfo{com.niksoftware.snapseed/com.google.android.apps.snapseed.WelcomeScreenActivity}",
+        "ComponentInfo{com.niksoftware.snapseed/com.google.android.apps.snapseed.MainActivity}",
+        "ComponentInfo{com.niksoftware.snapseed/com.niksoftware.snapseed.MainActivity}",
+        "ComponentInfo{com.niksoftware.snapseed/com.releasedata.ReleaseDataActivity.SplashActivityKing}"
+      ]
+    },
+    {
+      "drawable": "ic_galaxystore",
+      "label": "Galaxy Store",
+      "glyph": "galaxystore",
+      "tile": "#FF9EC0",
+      "accent": "#FF4F8B",
+      "components": [
+        "ComponentInfo{com.sec.android.app.samsungapps/com.sec.android.app.samsungapps.SamsungAppsMainActivity}",
+        "ComponentInfo{com.sec.android.app.samsungapps/com.sec.android.app.samsungapps.Main}",
+        "ComponentInfo{com.sec.android.app.samsungapps/com.sec.android.app.samsungapps.SKSamsungMainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_tmobilitat",
+      "label": "T-mobilitat",
+      "glyph": "tmobilitat",
+      "tile": "#9EDDB8",
+      "accent": "#2FA87A",
+      "components": [
+        "ComponentInfo{cat.atm.tmobilitat/es.smarting.tmobilitat2.MainActivity}",
+        "ComponentInfo{cat.atm.tmobilitat/es.smarting.tmobilitatnfc.framework.ui.splash.SplashActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_tastytravels",
+      "label": "Tasty Travels",
+      "glyph": "tastytravels",
+      "tile": "#C5F0D2",
+      "accent": "#FF9F2E",
+      "components": [
+        "ComponentInfo{com.fatmerge.global/com.centurygame.launchactivity.DDUnityLaunchActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_telcel",
+      "label": "Telcel",
+      "glyph": "telcel",
+      "tile": "#A8D8FF",
+      "accent": "#2F6BE8",
+      "components": [
+        "ComponentInfo{com.telcel.contenedor/com.speedymovil.contenedor.gui.activities.AppsContainerActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_themepark",
+      "label": "Theme Park",
+      "glyph": "themepark",
+      "tile": "#D9C2FF",
+      "accent": "#FF6FA8",
+      "extra": "#5CC3E8",
+      "components": [
+        "ComponentInfo{com.samsung.android.themedesigner/com.samsung.android.themedesigner.ui.view.SplashComposeActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_ubereats",
+      "label": "Uber Eats",
+      "glyph": "ubereats",
+      "tile": "#8EE6A8",
+      "accent": "#F7B45A",
+      "extra": "#7A4B3A",
+      "components": [
+        "ComponentInfo{com.ubercab.eats/com.ubercab.eats.core.activity.LauncherActivity}",
+        "ComponentInfo{com.ubercab.eats/com.google.android.archive.ReactivateActivity}",
+        "ComponentInfo{com.ubercab.eats/com.ubercab.eats.app.feature.launch.LauncherActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_ventnow",
+      "label": "Vent Now",
+      "glyph": "ventnow",
+      "tile": "#A9AEEF",
+      "accent": "#FFFDF6",
+      "components": [
+        "ComponentInfo{ai.ventnow.ventmobilev2/ai.ventnow.android.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_wearable",
+      "label": "Galaxy Wearable",
+      "glyph": "wearable",
+      "tile": "#A6C8FF",
+      "accent": "#4C8DF6",
+      "components": [
+        "ComponentInfo{com.samsung.android.app.watchmanager/com.samsung.android.app.watchmanager.setupwizard.SetupWizardWelcomeActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_wildrift",
+      "label": "Wild Rift",
+      "glyph": "wildrift",
+      "tile": "#8FD3F0",
+      "accent": "#FFC53D",
+      "extra": "#5A6FE0",
+      "components": [
+        "ComponentInfo{com.riotgames.league.wildrift/com.tencent.lolm.lgame}"
+      ]
+    },
+    {
+      "drawable": "ic_zfile",
+      "label": "zFile",
+      "glyph": "zfile",
+      "tile": "#B9C7D4",
+      "accent": "#5B7083",
+      "extra": "#DCE3EA",
+      "components": [
+        "ComponentInfo{com.htetznaing.zfile/com.htetz.zfile4.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_zfont",
+      "label": "zFont",
+      "glyph": "zfont",
+      "tile": "#9BE3A8",
+      "accent": "#FFFDF6",
+      "components": [
+        "ComponentInfo{com.htetznaing.zfont2/com.htetz.zfontcompose.MainActivity}"
+      ]
     }
   ]
 }

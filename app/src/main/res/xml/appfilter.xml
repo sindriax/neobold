@@ -1406,4 +1406,136 @@
     <item component="ComponentInfo{com.duckduckgo.mobile.android/com.duckduckgo.app.launch.LauncherBlue}" drawable="ic_duckduckgo" />
 
     <item component="ComponentInfo{com.revolut.revolut/com.revolut.ui.login.pin.LoginActivity}" drawable="ic_revolut" />
+
+    <item component="ComponentInfo{com.magicv.airbrush/com.magicv.airbrush.common.StartupActivity}" drawable="ic_airbrush" />
+
+    <item component="ComponentInfo{com.alanmobile/com.alanmobile.MainActivityDefault}" drawable="ic_alan" />
+    <item component="ComponentInfo{com.alan.esmobile/com.alan.esmobile.MainActivityDefault}" drawable="ic_alan" />
+
+    <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator2.main.MainActivity}" drawable="ic_authenticator" />
+    <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity}" drawable="ic_authenticator" />
+    <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.archive.ReactivateActivity}" drawable="ic_authenticator" />
+
+    <item component="ComponentInfo{com.samsung.android.bixby.agent/com.samsung.android.bixby.assistanthome.AssistantHomeLauncherActivity}" drawable="ic_bixby" />
+
+    <item component="ComponentInfo{com.unicostudio.braintest/com.google.firebase.MessagingUnityPlayerActivity}" drawable="ic_braintest" />
+
+    <item component="ComponentInfo{com.bumble.app/com.bumble.app.ui.launcher.BumbleLauncherActivity}" drawable="ic_bumble" />
+    <item component="ComponentInfo{com.bumble.app/com.bumble.app.ui.main.MainActivity}" drawable="ic_bumble" />
+    <item component="ComponentInfo{com.bumble.app/com.bumble.app.intro.IntroActivity}" drawable="ic_bumble" />
+
+    <item component="ComponentInfo{cat.atm.cartera/es.smarting.tmobilitatwus.framework.ui.splash.SplashActivity}" drawable="ic_cartera" />
+
+    <item component="ComponentInfo{com.coverflex/com.coverflex.MainActivity}" drawable="ic_coverflex" />
+
+    <item component="ComponentInfo{com.fc.electronic.repair.shop.simulator/com.unity3d.player.UnityPlayerGameActivity}" drawable="ic_cozyrepair" />
+
+    <item component="ComponentInfo{com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.application.DrawingActivity}" drawable="ic_creativestudio" />
+
+    <item component="ComponentInfo{fm.dice/fm.dice.splash.presentation.views.SplashActivity}" drawable="ic_dice" />
+
+    <item component="ComponentInfo{com.doobsystem.membersapp/com.doobsystem.membersapp.MainActivity}" drawable="ic_doob" />
+
+    <item component="ComponentInfo{com.truesight.evoto/com.truesight.evoto.ui.splash.SplashActivity}" drawable="ic_evoto" />
+
+    <item component="ComponentInfo{io.faceapp/io.faceapp.MainActivityIconDefault}" drawable="ic_faceapp" />
+
+    <item component="ComponentInfo{com.samsung.android.app.find/com.samsung.android.app.find.MainActivity}" drawable="ic_samsungfind" />
+
+    <item component="ComponentInfo{taxi.android.client/com.mytaxi.passenger.startup.impl.ui.RouterActivity}" drawable="ic_freenow" />
+    <item component="ComponentInfo{taxi.android.client/taxi.android.client.feature.startup.ui.StartupActivity}" drawable="ic_freenow" />
+
+    <item component="ComponentInfo{com.samsung.android.goodlock/com.samsung.android.goodlock.MainActivity}" drawable="ic_goodlock" />
+
+    <item component="ComponentInfo{com.goodreads/com.goodreads.kindle.ui.activity.RoutingActivity}" drawable="ic_goodreads" />
+    <item component="ComponentInfo{com.goodreads/com.goodreads.android.activity.MainActivity}" drawable="ic_goodreads" />
+    <item component="ComponentInfo{com.goodreads/com.goodreads.kindle.ui.activity.SplashActivity}" drawable="ic_goodreads" />
+
+    <item component="ComponentInfo{com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeMainActivity}" drawable="ic_samsunghealth" />
+    <item component="ComponentInfo{com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeDashboardActivity}" drawable="ic_samsunghealth" />
+    <item component="ComponentInfo{com.sec.android.app.shealth/com.sec.android.app.shealth.RootActivity}" drawable="ic_samsunghealth" />
+    <item component="ComponentInfo{com.sec.android.app.shealth/com.sec.android.app.shealth.SplashScreenActivity}" drawable="ic_samsunghealth" />
+
+    <item component="ComponentInfo{co.hinge.app/co.hinge.app.ui.AppActivity}" drawable="ic_hinge" />
+    <item component="ComponentInfo{co.hinge.app/co.hinge.launch.LaunchActivity}" drawable="ic_hinge" />
+
+    <item component="ComponentInfo{com.fatr.global/com.centurygame.launchactivity.DDUnityLaunchActivity}" drawable="ic_hotellegacy" />
+
+    <item component="ComponentInfo{com.huawei.health/com.huawei.health.MainActivity}" drawable="ic_huaweihealth" />
+    <item component="ComponentInfo{com.huawei.health/com.huawei.health.ui.SplashActivity}" drawable="ic_huaweihealth" />
+    <item component="ComponentInfo{com.huawei.health/com.huawei.healthcloud.cardui.MainActivity}" drawable="ic_huaweihealth" />
+
+    <item component="ComponentInfo{com.incidentio.incidentio/com.incidentio.incidentio.MainActivity}" drawable="ic_incidentio" />
+
+    <item component="ComponentInfo{www.ingdirect.nativeframe/es.ingdirect.www.main.ui.MainRouterActivity}" drawable="ic_ing" />
+    <item component="ComponentInfo{www.ingdirect.nativeframe/es.ingdirect.www.LandingActivity}" drawable="ic_ing" />
+
+    <item component="ComponentInfo{com.lidl.eci.lidlplus/es.lidlplus.i18n.StandardLauncher}" drawable="ic_lidl" />
+    <item component="ComponentInfo{com.lidl.eci.lidlplus/es.lidlplus.i18n.splash.presentation.view.SplashActivity}" drawable="ic_lidl" />
+
+    <item component="ComponentInfo{com.samsung.android.voc/com.samsung.android.voc.LauncherActivity}" drawable="ic_samsungmembers" />
+    <item component="ComponentInfo{com.samsung.android.voc/com.samsung.android.voc.MainActivity}" drawable="ic_samsungmembers" />
+    <item component="ComponentInfo{com.samsung.android.voc/com.samsung.android.voc.app.LauncherActivity}" drawable="ic_samsungmembers" />
+
+    <item component="ComponentInfo{com.play.merge.restyle/com.merge.MRActivity}" drawable="ic_mergerestyle" />
+
+    <item component="ComponentInfo{com.speedymovil.wire/com.speedymovil.wire.MainActivity}" drawable="ic_mitelcel" />
+
+    <item component="ComponentInfo{air.nn.mobile.app.main/crc646a8c19d0e07d8eea.SplashActivity}" drawable="ic_neuronation" />
+
+    <item component="ComponentInfo{com.sec.penup/com.sec.penup.ui.SplashActivity}" drawable="ic_penup" />
+
+    <item component="ComponentInfo{com.planoly.android/com.planoly.android.MainActivity}" drawable="ic_planoly" />
+
+    <item component="ComponentInfo{com.plato.android/com.playchat.ui.activity.SplashActivity}" drawable="ic_plato" />
+
+    <item component="ComponentInfo{com.amazon.avod.thirdpartyclient/com.amazon.avod.thirdpartyclient.LauncherActivity}" drawable="ic_primevideo" />
+    <item component="ComponentInfo{com.amazon.avod.thirdpartyclient/com.data.check.HaipeeKnk}" drawable="ic_primevideo" />
+    <item component="ComponentInfo{com.amazon.avod.thirdpartyclient/com.razpay.apk.HaipeeKnk}" drawable="ic_primevideo" />
+
+    <item component="ComponentInfo{eu.qonto.qonto/com.qonto.qonto.ui.login.LoginActivity}" drawable="ic_qonto" />
+
+    <item component="ComponentInfo{org.readera/com.readera.MainActivity}" drawable="ic_readera" />
+
+    <item component="ComponentInfo{com.ig.screwdom/com.unity3d.player.UnityPlayerActivity}" drawable="ic_screwdom" />
+
+    <item component="ComponentInfo{com.simyo/simyo.presentation.features.MainActivity}" drawable="ic_simyo" />
+
+    <item component="ComponentInfo{com.sec.android.easyMover/com.sec.android.easyMover.ui.launch.LauncherActivity}" drawable="ic_smartswitch" />
+
+    <item component="ComponentInfo{com.samsung.android.oneconnect/com.samsung.android.oneconnect.ui.SCMainActivity}" drawable="ic_smartthings" />
+
+    <item component="ComponentInfo{cat.bcn.smoubcn/crc6412790008f64465e8.MainActivity}" drawable="ic_smou" />
+
+    <item component="ComponentInfo{com.niksoftware.snapseed/com.google.android.apps.snapseed.WelcomeScreenActivity}" drawable="ic_snapseed" />
+    <item component="ComponentInfo{com.niksoftware.snapseed/com.google.android.apps.snapseed.MainActivity}" drawable="ic_snapseed" />
+    <item component="ComponentInfo{com.niksoftware.snapseed/com.niksoftware.snapseed.MainActivity}" drawable="ic_snapseed" />
+    <item component="ComponentInfo{com.niksoftware.snapseed/com.releasedata.ReleaseDataActivity.SplashActivityKing}" drawable="ic_snapseed" />
+
+    <item component="ComponentInfo{com.sec.android.app.samsungapps/com.sec.android.app.samsungapps.SamsungAppsMainActivity}" drawable="ic_galaxystore" />
+    <item component="ComponentInfo{com.sec.android.app.samsungapps/com.sec.android.app.samsungapps.Main}" drawable="ic_galaxystore" />
+    <item component="ComponentInfo{com.sec.android.app.samsungapps/com.sec.android.app.samsungapps.SKSamsungMainActivity}" drawable="ic_galaxystore" />
+
+    <item component="ComponentInfo{cat.atm.tmobilitat/es.smarting.tmobilitat2.MainActivity}" drawable="ic_tmobilitat" />
+    <item component="ComponentInfo{cat.atm.tmobilitat/es.smarting.tmobilitatnfc.framework.ui.splash.SplashActivity}" drawable="ic_tmobilitat" />
+
+    <item component="ComponentInfo{com.fatmerge.global/com.centurygame.launchactivity.DDUnityLaunchActivity}" drawable="ic_tastytravels" />
+
+    <item component="ComponentInfo{com.telcel.contenedor/com.speedymovil.contenedor.gui.activities.AppsContainerActivity}" drawable="ic_telcel" />
+
+    <item component="ComponentInfo{com.samsung.android.themedesigner/com.samsung.android.themedesigner.ui.view.SplashComposeActivity}" drawable="ic_themepark" />
+
+    <item component="ComponentInfo{com.ubercab.eats/com.ubercab.eats.core.activity.LauncherActivity}" drawable="ic_ubereats" />
+    <item component="ComponentInfo{com.ubercab.eats/com.google.android.archive.ReactivateActivity}" drawable="ic_ubereats" />
+    <item component="ComponentInfo{com.ubercab.eats/com.ubercab.eats.app.feature.launch.LauncherActivity}" drawable="ic_ubereats" />
+
+    <item component="ComponentInfo{ai.ventnow.ventmobilev2/ai.ventnow.android.MainActivity}" drawable="ic_ventnow" />
+
+    <item component="ComponentInfo{com.samsung.android.app.watchmanager/com.samsung.android.app.watchmanager.setupwizard.SetupWizardWelcomeActivity}" drawable="ic_wearable" />
+
+    <item component="ComponentInfo{com.riotgames.league.wildrift/com.tencent.lolm.lgame}" drawable="ic_wildrift" />
+
+    <item component="ComponentInfo{com.htetznaing.zfile/com.htetz.zfile4.MainActivity}" drawable="ic_zfile" />
+
+    <item component="ComponentInfo{com.htetznaing.zfont2/com.htetz.zfontcompose.MainActivity}" drawable="ic_zfont" />
 </resources>

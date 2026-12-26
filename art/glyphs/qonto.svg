@@ -1,0 +1,3 @@
+<circle cx="48" cy="48" r="29" fill="@paper"/>
+<circle cx="48" cy="48" r="13" fill="@tile"/>
+<rect x="-6.500" y="0" width="13" height="30" rx="6.500" transform="translate(54 54) rotate(-45)" fill="@paper"/>

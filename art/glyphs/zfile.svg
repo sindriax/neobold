@@ -1,0 +1,3 @@
+<path d="M18 72V31a7 7 0 0 1 7-7h15l9 10h26a7 7 0 0 1 7 7v31z" fill="@extra"/>
+<rect x="18" y="43" width="64" height="37" rx="8" fill="@paper"/>
+<path d="M42 53h16L42 70h16" fill="none" stroke="@accent" stroke-width="5"/>

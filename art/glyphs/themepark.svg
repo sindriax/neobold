@@ -1,0 +1,5 @@
+<path d="M50 46L35 83M50 46l15 37" fill="none"/>
+<circle cx="50" cy="44" r="27" fill="@paper"/>
+<path d="M50 17v54M23 44h54M31 25l38 38M69 25L31 63" fill="none" stroke-width="3"/>
+<g stroke-width="3.500"><circle cx="50" cy="17" r="6" fill="@accent"/><circle cx="77" cy="44" r="6" fill="@extra"/><circle cx="50" cy="71" r="6" fill="@accent"/><circle cx="23" cy="44" r="6" fill="@extra"/></g>
+<circle cx="50" cy="44" r="6" fill="@tile" stroke-width="4"/>
