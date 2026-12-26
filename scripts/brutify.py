@@ -27,6 +27,8 @@ WALLPAPERS = ROOT / "art" / "wallpapers"
 INK = "#241C31"
 PAPER = "#FFFDF6"
 GROUND = "#B7A6EF"
+# Ink shadows vanish on dark wallpapers; this purple shows on dark and light.
+SHADOW_FILL = "#6B4FD8"
 
 CANVAS = 192
 TILE = 160
@@ -66,7 +68,7 @@ def icon_svg(icon):
         glyph = glyph.replace(token, value)
     shadow_at = TILE_AT + SHADOW
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {CANVAS} {CANVAS}" width="{CANVAS}" height="{CANVAS}">
-<rect x="{shadow_at}" y="{shadow_at}" width="{TILE}" height="{TILE}" rx="{RADIUS}" fill="{INK}"/>
+<rect x="{shadow_at}" y="{shadow_at}" width="{TILE}" height="{TILE}" rx="{RADIUS}" fill="{SHADOW_FILL}"/>
 <rect x="{TILE_AT}" y="{TILE_AT}" width="{TILE}" height="{TILE}" rx="{RADIUS}" fill="{icon['tile']}" stroke="{INK}" stroke-width="{STROKE}"/>
 <g transform="translate({TILE_AT} {TILE_AT}) scale({GLYPH_SCALE})" stroke="{INK}" stroke-width="{STROKE / GLYPH_SCALE:.2f}" stroke-linejoin="round" stroke-linecap="round">
 {glyph}</g>
@@ -88,7 +90,7 @@ def fallback_back_svg():
     # centred too, unlike the pack's icons, which leave room for the shadow.
     at = (CANVAS - TILE - SHADOW) / 2 + SHADOW / 2
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {CANVAS} {CANVAS}" width="{CANVAS}" height="{CANVAS}">
-<rect x="{at + SHADOW / 2}" y="{at + SHADOW / 2}" width="{TILE}" height="{TILE}" rx="{RADIUS}" fill="{INK}"/>
+<rect x="{at + SHADOW / 2}" y="{at + SHADOW / 2}" width="{TILE}" height="{TILE}" rx="{RADIUS}" fill="{SHADOW_FILL}"/>
 <rect x="{at - SHADOW / 2}" y="{at - SHADOW / 2}" width="{TILE}" height="{TILE}" rx="{RADIUS}" fill="{FALLBACK_TILE}" stroke="{INK}" stroke-width="{STROKE}"/>
 </svg>
 """
