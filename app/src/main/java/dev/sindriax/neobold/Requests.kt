@@ -1,4 +1,4 @@
-package dev.sindriax.neobrutal
+package dev.sindriax.neobold
 
 import android.content.Context
 import android.content.Intent
@@ -9,7 +9,7 @@ class AppRef(val label: String, val component: String)
 
 /** Asking for icons: a prefilled GitHub issue, or an email for people without an account. */
 object Requests {
-    private const val ISSUES = "https://github.com/sindriax/neobrutal/issues/new"
+    private const val ISSUES = "https://github.com/sindriax/neobold/issues/new"
     private const val EMAIL = "hello@sindriax.dev"
 
     // GitHub refuses addresses much past 8 KB; stay well under.
@@ -46,7 +46,7 @@ object Requests {
         val send = Intent(Intent.ACTION_SEND).apply {
             type = "text/plain"
             putExtra(Intent.EXTRA_EMAIL, arrayOf(EMAIL))
-            putExtra(Intent.EXTRA_SUBJECT, "neobrutal icon request")
+            putExtra(Intent.EXTRA_SUBJECT, "Neo Bold icon request")
             putExtra(Intent.EXTRA_TEXT, body(apps))
         }
         context.startActivity(Intent.createChooser(send, null))

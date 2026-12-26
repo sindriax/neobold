@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "neobrutal"
+rootProject.name = "neobold"
 include(":app")

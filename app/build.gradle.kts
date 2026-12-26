@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "dev.sindriax.neobrutal"
+    namespace = "dev.sindriax.neobold"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "dev.sindriax.neobrutal"
+        applicationId = "dev.sindriax.neobold"
         minSdk = 24
         targetSdk = 36
         versionCode = 1

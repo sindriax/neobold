@@ -1,4 +1,4 @@
-package dev.sindriax.neobrutal
+package dev.sindriax.neobold
 
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -35,6 +35,6 @@ class RequestsTest {
     @Test
     fun `one huge app still produces an address`() {
         val url = Requests.githubUrl(apps(1))
-        assertTrue(url.startsWith("https://github.com/sindriax/neobrutal/issues/new"))
+        assertTrue(url.startsWith("https://github.com/sindriax/neobold/issues/new"))
     }
 }

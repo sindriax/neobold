@@ -35,5 +35,5 @@ body:
   - type: input
     id: pack-version
     attributes:
-      label: neobrutal version
+      label: Neo Bold version
       placeholder: e.g. 0.1

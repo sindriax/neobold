@@ -1,4 +1,4 @@
-package dev.sindriax.neobrutal
+package dev.sindriax.neobold
 
 import android.app.WallpaperManager
 import android.content.Context

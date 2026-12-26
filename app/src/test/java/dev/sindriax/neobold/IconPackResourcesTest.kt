@@ -1,4 +1,4 @@
-package dev.sindriax.neobrutal
+package dev.sindriax.neobold
 
 import org.junit.Assert.assertTrue
 import org.junit.Test
