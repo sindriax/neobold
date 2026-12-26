@@ -1,0 +1,5 @@
+<g transform="rotate(35 50 50)">
+<rect x="44" y="48" width="12" height="36" rx="6" fill="@paper"/>
+<path d="M41 38c0-12 3-20 9-25 6 5 9 13 9 25z" fill="@paper"/>
+<rect x="40" y="38" width="20" height="12" rx="3" fill="@accent"/>
+</g>

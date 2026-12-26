@@ -1,0 +1,4 @@
+<path d="M50 20c18 0 32 12 32 28 0 10-8 14-16 13-6-1-9 3-7 8 2 6-3 11-10 11-17 0-31-13-31-30s14-30 32-30z" fill="@paper"/>
+<circle cx="35" cy="45" r="5.500" fill="@accent" stroke-width="3.500"/>
+<circle cx="50" cy="34" r="5.500" fill="@extra" stroke-width="3.500"/>
+<circle cx="66" cy="42" r="5.500" fill="@tile" stroke-width="3.500"/>
