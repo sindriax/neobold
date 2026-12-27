@@ -1,0 +1,6 @@
+<path d="M34 72v12M64 72v12" fill="none" stroke-width="8"/>
+<path d="M62 30l10-10v16" fill="@accent"/>
+<ellipse cx="48" cy="54" rx="31" ry="24" fill="@accent"/>
+<rect x="72" y="46" width="16" height="16" rx="6" fill="@paper"/>
+<path d="M38 36h16" fill="none" stroke-width="4.500"/>
+<circle cx="64" cy="48" r="3" fill="@ink" stroke="none"/>

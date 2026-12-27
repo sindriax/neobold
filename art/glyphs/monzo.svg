@@ -1,0 +1,5 @@
+<g transform="rotate(-12 50 50)">
+<rect x="13" y="24" width="74" height="52" rx="10" fill="@accent"/>
+<rect x="23" y="36" width="17" height="13" rx="3" fill="#FFD25E" stroke-width="3.500"/>
+<path d="M24 64h30" fill="none" stroke="@paper" stroke-width="5"/>
+</g>

@@ -1,0 +1,4 @@
+<path d="M22 32h56l-8 54H30z" fill="@paper"/>
+<path d="M36 36l3 46M50 36v46M64 36l-3 46" fill="none" stroke="@accent" stroke-width="6"/>
+<path d="M22 32h56l-8 54H30z" fill="none"/>
+<rect x="17" y="23" width="66" height="12" rx="5" fill="@accent"/>

@@ -1,0 +1,4 @@
+<circle cx="50" cy="50" r="33" fill="#2F3A5C"/>
+<circle cx="50" cy="50" r="20" fill="none" stroke="@paper" stroke-width="2"/>
+<path d="M50 17v66M17 50h66" fill="none" stroke="@paper" stroke-width="2"/>
+<path d="M50 13c4 0 7 6 7 13v13l27 17v9l-27-8v13l9 7v7l-16-5-16 5v-7l9-7V57l-27 8v-9l27-17V26c0-7 3-13 7-13z" transform="translate(50 50) rotate(45) scale(.5) translate(-50 -50)" fill="@accent" stroke-width="7"/>
