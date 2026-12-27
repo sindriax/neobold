@@ -335,4 +335,48 @@
     <item drawable="ic_freefire" name="Free Fire" />
     <item drawable="ic_coinmaster" name="Coin Master" />
     <item drawable="ic_robinhood" name="Robinhood" />
+    <item drawable="ic_radio" name="Radio" />
+    <item drawable="ic_flashlight" name="Flashlight" />
+    <item drawable="ic_compass" name="Compass" />
+    <item drawable="ic_scanner" name="QR scanner" />
+    <item drawable="ic_simtoolkit" name="SIM toolkit" />
+    <item drawable="ic_keyboard" name="Keyboard" />
+    <item drawable="ic_downloads" name="Downloads" />
+    <item drawable="ic_browser" name="Browser" />
+    <item drawable="ic_music" name="Music" />
+    <item drawable="ic_player" name="Video player" />
+    <item drawable="ic_pdf" name="PDF reader" />
+    <item drawable="ic_printer" name="Printer" />
+    <item drawable="ic_search" name="Search" />
+    <item drawable="ic_themes" name="Themes" />
+    <item drawable="ic_remote" name="Remote" />
+    <item drawable="ic_gamespace" name="Game space" />
+    <item drawable="ic_phoneclone" name="Phone clone" />
+    <item drawable="ic_googleearth" name="Google Earth" />
+    <item drawable="ic_googlechat" name="Google Chat" />
+    <item drawable="ic_googlevoice" name="Google Voice" />
+    <item drawable="ic_gpay" name="Google Pay" />
+    <item drawable="ic_androidauto" name="Android Auto" />
+    <item drawable="ic_gboard" name="Gboard" />
+    <item drawable="ic_wellbeing" name="Digital Wellbeing" />
+    <item drawable="ic_youtubetv" name="YouTube TV" />
+    <item drawable="ic_mstodo" name="Microsoft To Do" />
+    <item drawable="ic_bing" name="Bing" />
+    <item drawable="ic_gamepass" name="Game Pass" />
+    <item drawable="ic_mslens" name="Microsoft Lens" />
+    <item drawable="ic_fblite" name="Facebook Lite" />
+    <item drawable="ic_metaai" name="Meta AI" />
+    <item drawable="ic_zalo" name="Zalo" />
+    <item drawable="ic_kakaotalk" name="KakaoTalk" />
+    <item drawable="ic_imo" name="imo" />
+    <item drawable="ic_kik" name="Kik" />
+    <item drawable="ic_likee" name="Likee" />
+    <item drawable="ic_nextdoor" name="Nextdoor" />
+    <item drawable="ic_element" name="Element" />
+    <item drawable="ic_threema" name="Threema" />
+    <item drawable="ic_samsungtvplus" name="Samsung TV Plus" />
+    <item drawable="ic_samsungpass" name="Samsung Pass" />
+    <item drawable="ic_mibrowser" name="Mi Browser" />
+    <item drawable="ic_getapps" name="GetApps" />
+    <item drawable="ic_mistore" name="Mi Store" />
 </resources>
