@@ -30,7 +30,6 @@
         <item quantity="other">Pedir iconos para las otras %1$d apps</item>
     </plurals>
     <string name="colophon">Neo Bold %1$s. Compuesto en Baloo 2 y Karla, ambas con licencia SIL Open Font.</string>
-    <string name="source">Código en GitHub</string>
 
     <string name="icons_title">Iconos</string>
     <string name="icons_subtitle">%1$d en el pack, %2$d en tu móvil.</string>
@@ -47,19 +46,18 @@
     <string name="icon_not_installed">Ninguna app de tu móvil usa este todavía.</string>
 
     <string name="request_title">Pedir iconos</string>
-    <string name="request_text">Elige las apps que quieres. Le llegan al autor por GitHub o por correo.</string>
+    <string name="request_text">Elige las apps que quieres. Le llegan al autor por correo.</string>
     <string name="request_all_themed_title">Nada que pedir</string>
     <string name="request_all_themed">Todas las apps de tu móvil ya tienen icono.</string>
     <string name="select_all">Seleccionar todo</string>
     <string name="select_none">Quitar todo</string>
     <string name="selected_count">%1$d de %2$d seleccionadas</string>
     <string name="request_pick_first">Elige una app para pedir</string>
-    <plurals name="request_github">
-        <item quantity="one">Pedir %1$d icono en GitHub</item>
-        <item quantity="many">Pedir %1$d iconos en GitHub</item>
-        <item quantity="other">Pedir %1$d iconos en GitHub</item>
+    <plurals name="request_send">
+        <item quantity="one">Pedir %1$d icono por correo</item>
+        <item quantity="many">Pedir %1$d iconos por correo</item>
+        <item quantity="other">Pedir %1$d iconos por correo</item>
     </plurals>
-    <string name="request_email">Mejor enviarlo por correo</string>
 
     <string name="wallpapers">Fondos</string>
     <string name="wallpapers_title">Fondos de pantalla</string>

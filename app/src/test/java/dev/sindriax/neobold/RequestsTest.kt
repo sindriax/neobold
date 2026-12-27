@@ -1,6 +1,5 @@
 package dev.sindriax.neobold
 
-import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
@@ -15,26 +14,5 @@ class RequestsTest {
         val body = Requests.body(apps(2))
         assertTrue(body.contains("- Some Long App Name 1"))
         assertTrue(body.contains("`ComponentInfo{com.example.app2/com.example.app2.ui.main.MainLauncherActivity}`"))
-    }
-
-    @Test
-    fun `a short request goes through whole`() {
-        val url = Requests.githubUrl(apps(5))
-        assertTrue(url.contains("5+apps"))
-        assertFalse(url.contains("more+apps"))
-    }
-
-    @Test
-    fun `a long request is cut to fit an address and says so`() {
-        val url = Requests.githubUrl(apps(200))
-        assertTrue("url was ${url.length} long", url.length <= 7000)
-        assertTrue(url.contains("more+apps"))
-        assertTrue(url.contains("200+apps"))
-    }
-
-    @Test
-    fun `one huge app still produces an address`() {
-        val url = Requests.githubUrl(apps(1))
-        assertTrue(url.startsWith("https://github.com/sindriax/neobold/issues/new"))
     }
 }
