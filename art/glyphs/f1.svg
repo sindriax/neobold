@@ -1,0 +1,4 @@
+<path d="M24 14v74" fill="none"/>
+<path d="M24 19h56l-9 19 9 19H24z" fill="@paper"/>
+<g fill="@ink" stroke="none"><rect x="27" y="22" width="12" height="11"/><rect x="51" y="22" width="12" height="11"/><rect x="39" y="33" width="12" height="11"/><rect x="62" y="33" width="10" height="11"/><rect x="27" y="44" width="12" height="10"/><rect x="51" y="44" width="12" height="10"/></g>
+<circle cx="24" cy="14" r="4.500" fill="@accent" stroke-width="3.500"/>

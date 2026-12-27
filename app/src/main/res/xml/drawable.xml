@@ -379,4 +379,94 @@
     <item drawable="ic_mibrowser" name="Mi Browser" />
     <item drawable="ic_getapps" name="GetApps" />
     <item drawable="ic_mistore" name="Mi Store" />
+    <item drawable="ic_appletv" name="Apple TV" />
+    <item drawable="ic_plutotv" name="Pluto TV" />
+    <item drawable="ic_kick" name="Kick" />
+    <item drawable="ic_dazn" name="DAZN" />
+    <item drawable="ic_espn" name="ESPN" />
+    <item drawable="ic_atresplayer" name="atresplayer" />
+    <item drawable="ic_letterboxd" name="Letterboxd" />
+    <item drawable="ic_imdb" name="IMDb" />
+    <item drawable="ic_justwatch" name="JustWatch" />
+    <item drawable="ic_kodi" name="Kodi" />
+    <item drawable="ic_stremio" name="Stremio" />
+    <item drawable="ic_jellyfin" name="Jellyfin" />
+    <item drawable="ic_bilibili" name="Bilibili" />
+    <item drawable="ic_vimeo" name="Vimeo" />
+    <item drawable="ic_roku" name="Roku" />
+    <item drawable="ic_pandora" name="Pandora" />
+    <item drawable="ic_tunein" name="TuneIn" />
+    <item drawable="ic_bandcamp" name="Bandcamp" />
+    <item drawable="ic_audiomack" name="Audiomack" />
+    <item drawable="ic_genius" name="Genius" />
+    <item drawable="ic_musixmatch" name="Musixmatch" />
+    <item drawable="ic_lastfm" name="Last.fm" />
+    <item drawable="ic_podcastaddict" name="Podcast Addict" />
+    <item drawable="ic_storytel" name="Storytel" />
+    <item drawable="ic_libby" name="Libby" />
+    <item drawable="ic_kobo" name="Kobo" />
+    <item drawable="ic_mangaplus" name="MANGA Plus" />
+    <item drawable="ic_bbcnews" name="BBC News" />
+    <item drawable="ic_cnn" name="CNN" />
+    <item drawable="ic_guardian" name="The Guardian" />
+    <item drawable="ic_flipboard" name="Flipboard" />
+    <item drawable="ic_feedly" name="Feedly" />
+    <item drawable="ic_economist" name="The Economist" />
+    <item drawable="ic_bloomberg" name="Bloomberg" />
+    <item drawable="ic_onefootball" name="OneFootball" />
+    <item drawable="ic_sofascore" name="Sofascore" />
+    <item drawable="ic_flashscore" name="Flashscore" />
+    <item drawable="ic_fotmob" name="FotMob" />
+    <item drawable="ic_f1" name="F1" />
+    <item drawable="ic_nba" name="NBA" />
+    <item drawable="ic_elpais" name="El País" />
+    <item drawable="ic_premierleague" name="Premier League" />
+    <item drawable="ic_skyshowtime" name="SkyShowtime" />
+    <item drawable="ic_uniqlo" name="UNIQLO" />
+    <item drawable="ic_decathlon" name="Decathlon" />
+    <item drawable="ic_carrefour" name="Carrefour" />
+    <item drawable="ic_zalando" name="Zalando" />
+    <item drawable="ic_asos" name="ASOS" />
+    <item drawable="ic_primark" name="Primark" />
+    <item drawable="ic_bershka" name="Bershka" />
+    <item drawable="ic_stradivarius" name="Stradivarius" />
+    <item drawable="ic_mango" name="MANGO" />
+    <item drawable="ic_leroymerlin" name="Leroy Merlin" />
+    <item drawable="ic_mediamarkt" name="MediaMarkt" />
+    <item drawable="ic_costco" name="Costco" />
+    <item drawable="ic_bestbuy" name="Best Buy" />
+    <item drawable="ic_alibaba" name="Alibaba" />
+    <item drawable="ic_olx" name="OLX" />
+    <item drawable="ic_milanuncios" name="Milanuncios" />
+    <item drawable="ic_idealista" name="idealista" />
+    <item drawable="ic_pullbear" name="Pull&amp;Bear" />
+    <item drawable="ic_sephora" name="Sephora" />
+    <item drawable="ic_kfc" name="KFC" />
+    <item drawable="ic_pizzahut" name="Pizza Hut" />
+    <item drawable="ic_tacobell" name="Taco Bell" />
+    <item drawable="ic_dunkin" name="Dunkin'" />
+    <item drawable="ic_zomato" name="Zomato" />
+    <item drawable="ic_rappi" name="Rappi" />
+    <item drawable="ic_thefork" name="TheFork" />
+    <item drawable="ic_foodpanda" name="foodpanda" />
+    <item drawable="ic_instacart" name="Instacart" />
+    <item drawable="ic_lyft" name="Lyft" />
+    <item drawable="ic_easyjet" name="easyJet" />
+    <item drawable="ic_klm" name="KLM" />
+    <item drawable="ic_airfrance" name="Air France" />
+    <item drawable="ic_britishairways" name="British Airways" />
+    <item drawable="ic_delta" name="Delta" />
+    <item drawable="ic_united" name="United" />
+    <item drawable="ic_lufthansa" name="Lufthansa" />
+    <item drawable="ic_flixbus" name="FlixBus" />
+    <item drawable="ic_renfe" name="Renfe" />
+    <item drawable="ic_tripcom" name="Trip.com" />
+    <item drawable="ic_agoda" name="Agoda" />
+    <item drawable="ic_hotelscom" name="Hotels.com" />
+    <item drawable="ic_komoot" name="Komoot" />
+    <item drawable="ic_alltrails" name="AllTrails" />
+    <item drawable="ic_flightradar" name="Flightradar24" />
+    <item drawable="ic_tesla" name="Tesla" />
+    <item drawable="ic_lime" name="Lime" />
+    <item drawable="ic_osmand" name="OsmAnd" />
 </resources>

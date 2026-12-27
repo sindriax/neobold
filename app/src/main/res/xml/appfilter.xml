@@ -4400,4 +4400,589 @@
     <item component="ComponentInfo{com.mi.global.shop/com.mi.global.shop.activity.LaunchActivity}" drawable="ic_mistore" />
     <item component="ComponentInfo{com.mi.global.shop/com.mi.global.home.ui.LaunchActivity}" drawable="ic_mistore" />
     <item component="ComponentInfo{com.xiaomi.shop/com.xiaomi.shop.activity.MainTabActivity}" drawable="ic_mistore" />
+
+    <item component="ComponentInfo{com.apple.atve.androidtv.appletv/com.apple.android.tv.MainActivity}" drawable="ic_appletv" />
+
+    <item component="ComponentInfo{tv.pluto.android/tv.pluto.android.EntryPoint}" drawable="ic_plutotv" />
+    <item component="ComponentInfo{com.pluto.xbxb/com.pluto.demo.ui.SplashActivity}" drawable="ic_plutotv" />
+    <item component="ComponentInfo{tv.pluto.android/com.paramount.android.pplus.features.splash.mobile.integration.SplashActivity}" drawable="ic_plutotv" />
+
+    <item component="ComponentInfo{com.kick.mobile/com.kick.mobile.MainActivity}" drawable="ic_kick" />
+    <item component="ComponentInfo{com.kick.streaming/com.kick.streaming.MainActivity}" drawable="ic_kick" />
+
+    <item component="ComponentInfo{com.dazn/com.dazn.splash.view.SplashScreenActivity}" drawable="ic_dazn" />
+
+    <item component="ComponentInfo{com.espn.score_center/com.espn.score_center.ui.StartupActivity}" drawable="ic_espn" />
+    <item component="ComponentInfo{com.espn.score_center/com.espn.score_center.HomePage}" drawable="ic_espn" />
+    <item component="ComponentInfo{com.espn.score_center/com.espn.sportscenter.ui.EspnLaunchActivity}" drawable="ic_espn" />
+    <item component="ComponentInfo{com.espn.score_center/com.espn.sportscenter.ui.LaunchActivity}" drawable="ic_espn" />
+
+    <item component="ComponentInfo{com.a3.sgt/com.a3.sgt.ui.splash.SplashActivity}" drawable="ic_atresplayer" />
+
+    <item component="ComponentInfo{com.letterboxd.letterboxd/com.google.android.archive.ReactivateActivity}" drawable="ic_letterboxd" />
+    <item component="ComponentInfo{com.letterboxd.letterboxd/com.letterboxd.letterboxd.ui.activities.LaunchActivity}" drawable="ic_letterboxd" />
+    <item component="ComponentInfo{com.letterboxd.letterboxd/com.letterboxd.letterboxd.ui.activities.PopularActivity}" drawable="ic_letterboxd" />
+    <item component="ComponentInfo{com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity}" drawable="ic_letterboxd" />
+    <item component="ComponentInfo{com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity_icon_whitesquall}" drawable="ic_letterboxd" />
+    <item component="ComponentInfo{com.letterboxd.letterboxd/com.letterboxd.letterboxd.MainActivity_icon_blackswan}" drawable="ic_letterboxd" />
+
+    <item component="ComponentInfo{com.imdb.mobile/com.imdb.mobile.HomeActivity}" drawable="ic_imdb" />
+    <item component="ComponentInfo{com.imdb.mobile/com.imdb.mobile.Home}" drawable="ic_imdb" />
+    <item component="ComponentInfo{com.imdb.mobile/com.imdb.mobile.IMDb}" drawable="ic_imdb" />
+
+    <item component="ComponentInfo{com.justwatch.justwatch/com.justwatch.justwatch.MainActivity}" drawable="ic_justwatch" />
+
+    <item component="ComponentInfo{org.xbmc.kodi/org.xbmc.kodi.Splash}" drawable="ic_kodi" />
+    <item component="ComponentInfo{org.xbmc.kodi/org.xbmc.kodi.Main}" drawable="ic_kodi" />
+
+    <item component="ComponentInfo{com.stremio.one/com.stremio.tv.MainActivity}" drawable="ic_stremio" />
+    <item component="ComponentInfo{com.stremio.one/com.stremio.MainActivity}" drawable="ic_stremio" />
+    <item component="ComponentInfo{com.stremio.one/com.stremio.android.MainActivity}" drawable="ic_stremio" />
+
+    <item component="ComponentInfo{org.jellyfin.mobile/org.jellyfin.mobile.MainActivity}" drawable="ic_jellyfin" />
+    <item component="ComponentInfo{org.jellyfin.mobile/org.jellyfin.mobile.WebappActivity}" drawable="ic_jellyfin" />
+    <item component="ComponentInfo{org.jellyfin.androidtv/org.jellyfin.androidtv.ui.startup.StartupActivity}" drawable="ic_jellyfin" />
+
+    <item component="ComponentInfo{com.bilibili.app.blue/tv.danmaku.bili.ui.splash.SplashActivity}" drawable="ic_bilibili" />
+    <item component="ComponentInfo{tv.danmaku.bili/tv.danmaku.bili.ui.splash.SplashActivity}" drawable="ic_bilibili" />
+    <item component="ComponentInfo{com.bilibili.app.in/tv.danmaku.bili.ui.splash.SplashActivity}" drawable="ic_bilibili" />
+    <item component="ComponentInfo{com.bstar.intl/tv.danmaku.bili.ui.splash.SplashActivity}" drawable="ic_bilibili" />
+    <item component="ComponentInfo{tv.danmaku.bili/tv.danmaku.bili.MainActivityV2}" drawable="ic_bilibili" />
+    <item component="ComponentInfo{tv.danmaku.bilibilihd/tv.danmaku.bili.MainActivityV2}" drawable="ic_bilibili" />
+    <item component="ComponentInfo{com.bilibili.app.in/tv.danmaku.bili.MainActivityV2}" drawable="ic_bilibili" />
+    <item component="ComponentInfo{com.bilibili.app.blue/tv.danmaku.bili.MainActivityV2}" drawable="ic_bilibili" />
+    <item component="ComponentInfo{com.bilibili.comic/com.bilibili.comic.splash.view.activity.SplashActivity}" drawable="ic_bilibili" />
+    <item component="ComponentInfo{com.bilibili.bilibililive/com.bilibili.bilibililive.splash.SplashActivity}" drawable="ic_bilibili" />
+    <item component="ComponentInfo{com.bstar.intl/tv.danmaku.bili.MainActivityV2}" drawable="ic_bilibili" />
+
+    <item component="ComponentInfo{com.vimeo.android.videoapp/com.vimeo.android.videoapp.launch.LaunchActivity}" drawable="ic_vimeo" />
+
+    <item component="ComponentInfo{com.tinybyteapps.robyte/com.tinybyteapps.robyte.MainActivity}" drawable="ic_roku" />
+    <item component="ComponentInfo{com.roku.remote/com.roku.remote.ui.activities.BrowseContentActivity}" drawable="ic_roku" />
+    <item component="ComponentInfo{com.roku.remote/com.google.android.archive.ReactivateActivity}" drawable="ic_roku" />
+    <item component="ComponentInfo{com.roku.remote/com.roku.remote.ui.activities.splash.SplashActivity}" drawable="ic_roku" />
+    <item component="ComponentInfo{com.roku.remote/com.roku.remote.ui.activities.SplashActivity}" drawable="ic_roku" />
+    <item component="ComponentInfo{com.roku.remote/com.roku.remote.ui.WelcomeActivity}" drawable="ic_roku" />
+
+    <item component="ComponentInfo{com.pandora.android/com.pandora.android.Main}" drawable="ic_pandora" />
+    <item component="ComponentInfo{com.pandora.android/com.pandora.android.LauncherActivity}" drawable="ic_pandora" />
+
+    <item component="ComponentInfo{tunein.player/com.google.android.archive.ReactivateActivity}" drawable="ic_tunein" />
+    <item component="ComponentInfo{tunein.player/tunein.player.Activity}" drawable="ic_tunein" />
+    <item component="ComponentInfo{tunein.player/tunein.player.Main}" drawable="ic_tunein" />
+    <item component="ComponentInfo{tunein.player/tunein.player.pro.Activity}" drawable="ic_tunein" />
+    <item component="ComponentInfo{tunein.player/tunein.player.pro.Splash}" drawable="ic_tunein" />
+    <item component="ComponentInfo{tunein.player/tunein.player.Splash}" drawable="ic_tunein" />
+    <item component="ComponentInfo{tunein.player/tunein.ui.activities.TuneInHomeActivity}" drawable="ic_tunein" />
+    <item component="ComponentInfo{tunein.player/tunein.ui.actvities.TuneInHomeActivity}" drawable="ic_tunein" />
+    <item component="ComponentInfo{radiotime.player/mobi.vserv.android.adengine.VservAdManager}" drawable="ic_tunein" />
+    <item component="ComponentInfo{radiotime.player/radiotime.player.Main}" drawable="ic_tunein" />
+    <item component="ComponentInfo{radiotime.player/radiotime.player.TuneInRadioPro}" drawable="ic_tunein" />
+    <item component="ComponentInfo{radiotime.player/tunein.player.pro.Activity}" drawable="ic_tunein" />
+    <item component="ComponentInfo{radiotime.player/tunein.player.pro.Splash}" drawable="ic_tunein" />
+    <item component="ComponentInfo{radiotime.player/tunein.ui.activities.TuneInHomeActivity}" drawable="ic_tunein" />
+    <item component="ComponentInfo{radiotime.player/tunein.ui.actvities.TuneInHomeActivity}" drawable="ic_tunein" />
+
+    <item component="ComponentInfo{com.bandcamp.android/com.bandcamp.android.landing.LandingActivity}" drawable="ic_bandcamp" />
+    <item component="ComponentInfo{com.bandcamp.android/com.bandcamp.android.view.SplashActivity}" drawable="ic_bandcamp" />
+    <item component="ComponentInfo{com.bandcamp.artistapp/com.bandcamp.artistapp.RootTabActivity}" drawable="ic_bandcamp" />
+
+    <item component="ComponentInfo{com.audiomack/com.audiomack.ui.splash.SplashActivity}" drawable="ic_audiomack" />
+
+    <item component="ComponentInfo{com.genius.android/com.genius.android.MainActivity}" drawable="ic_genius" />
+    <item component="ComponentInfo{com.genius.android/com.genius.android.flow.main.MainActivity}" drawable="ic_genius" />
+
+    <item component="ComponentInfo{com.musixmatch.android.lyrify/com.google.android.archive.ReactivateActivity}" drawable="ic_musixmatch" />
+    <item component="ComponentInfo{com.musixmatch.android.lyrify/com.musixmatch.android.presentation.activities.SplashActivity}" drawable="ic_musixmatch" />
+    <item component="ComponentInfo{com.musixmatch.android.lyrify/com.designfuture.music.ui.phone.DashBoardActivity}" drawable="ic_musixmatch" />
+    <item component="ComponentInfo{com.musixmatch.android.lyrify/com.musixmatch.android.ui.phone.DashBoardActivity}" drawable="ic_musixmatch" />
+
+    <item component="ComponentInfo{fm.last.android/fm.last.android.LastFm}" drawable="ic_lastfm" />
+    <item component="ComponentInfo{fm.last.android/fm.last.android.ui.activity.SplashScreen}" drawable="ic_lastfm" />
+
+    <item component="ComponentInfo{com.bambuna.podcastaddict/com.bambuna.podcastaddict.activity.PodcastListActivity}" drawable="ic_podcastaddict" />
+    <item component="ComponentInfo{com.bambuna.podcastaddict/com.bambuna.podcastaddict.activity.LauncherActivity}" drawable="ic_podcastaddict" />
+
+    <item component="ComponentInfo{grit.storytel.app/grit.storytel.app.MainActivity}" drawable="ic_storytel" />
+
+    <item component="ComponentInfo{com.overdrive.mobile.android.libby/com.overdrive.mobile.android.nautilus.ui.Activity_Main}" drawable="ic_libby" />
+
+    <item component="ComponentInfo{com.kobobooks.android/com.kobobooks.android.screens.AppLoading}" drawable="ic_kobo" />
+    <item component="ComponentInfo{com.kobobooks.android/com.kobobooks.android.screens.MainNavActivity}" drawable="ic_kobo" />
+    <item component="ComponentInfo{com.kobobooks.android/com.google.android.archive.ReactivateActivity}" drawable="ic_kobo" />
+    <item component="ComponentInfo{com.kobobooks.android/com.kobobooks.android.SplashActivity}" drawable="ic_kobo" />
+
+    <item component="ComponentInfo{jp.co.shueisha.mangaplus/jp.co.shueisha.mangaplus.activity.StartActivity}" drawable="ic_mangaplus" />
+
+    <item component="ComponentInfo{bbc.mobile.news.uk/uk.co.bbc.chrysalis.discovery.ui.signin.SplashActivity}" drawable="ic_bbcnews" />
+    <item component="ComponentInfo{bbc.mobile.news.uk/bbc.mobile.news.uk.HomeUkActivity}" drawable="ic_bbcnews" />
+    <item component="ComponentInfo{bbc.mobile.news.uk/bbc.mobile.news.v3.app.TopLevelActivity}" drawable="ic_bbcnews" />
+    <item component="ComponentInfo{bbc.mobile.news.uk/bbc.mobile.news.v3.ui.splash.SplashActivity}" drawable="ic_bbcnews" />
+
+    <item component="ComponentInfo{com.cnn.mobile.android.phone/com.cnn.mobile.android.phone.features.splash.SplashActivity}" drawable="ic_cnn" />
+    <item component="ComponentInfo{com.cnn.indonesia/com.cnn.indonesia.feature.activity.ActivitySplash}" drawable="ic_cnn" />
+
+    <item component="ComponentInfo{com.guardian/com.guardian.feature.stream.NewHomeActivity}" drawable="ic_guardian" />
+
+    <item component="ComponentInfo{flipboard.app/flipboard.activities.TOCActivity}" drawable="ic_flipboard" />
+    <item component="ComponentInfo{flipboard.app/flipboard.activities.LaunchActivity}" drawable="ic_flipboard" />
+    <item component="ComponentInfo{flipboard.app/flipboard.activities.LaunchActivityAlias}" drawable="ic_flipboard" />
+
+    <item component="ComponentInfo{com.devhd.feedly/com.devhd.feedly.Main}" drawable="ic_feedly" />
+    <item component="ComponentInfo{com.devhd.feedly/com.devhd.feedly.MainActivity}" drawable="ic_feedly" />
+
+    <item component="ComponentInfo{com.economist.lamarr/com.economist.lamarr.MainActivity}" drawable="ic_economist" />
+    <item component="ComponentInfo{com.economist.lamarr/com.economist.lamarr.SplashActivity}" drawable="ic_economist" />
+    <item component="ComponentInfo{com.economist.lamarr/com.economist.liskov.feature.main.MainActivity}" drawable="ic_economist" />
+
+    <item component="ComponentInfo{com.bloomberg.android.plus/com.bloomberg.android.plus.MainActivity}" drawable="ic_bloomberg" />
+
+    <item component="ComponentInfo{de.motain.iliga/de.motain.iliga.activity.SplashScreenActivity}" drawable="ic_onefootball" />
+    <item component="ComponentInfo{de.motain.iliga/de.motain.iliga.activity.FastLaunchSplashScreenActivity}" drawable="ic_onefootball" />
+    <item component="ComponentInfo{de.motain.iliga/com.onefootball.android.activity.FastLaunchSplashScreenActivity}" drawable="ic_onefootball" />
+
+    <item component="ComponentInfo{com.sofascore.results/com.sofascore.results.main.start.StartActivity}" drawable="ic_sofascore" />
+    <item component="ComponentInfo{com.sofascore.results/com.sofascore.results.activity.StartActivity}" drawable="ic_sofascore" />
+    <item component="ComponentInfo{com.sofascore.results/com.sofascore.results.main.StartActivity}" drawable="ic_sofascore" />
+
+    <item component="ComponentInfo{eu.livesport.FlashScore_com/eu.livesport.LiveSport_cz.SplashScreenActivity}" drawable="ic_flashscore" />
+    <item component="ComponentInfo{eu.livesport.FlashScore_com/eu.livesport.LiveSport_cz.config.core.DefaultLauncher}" drawable="ic_flashscore" />
+
+    <item component="ComponentInfo{com.mobilefootie.fotmobpro/com.mobilefootie.fotmob.gui.v2.MainActivityWrapper}" drawable="ic_fotmob" />
+    <item component="ComponentInfo{com.mobilefootie.fotmobpro/com.fotmob.android.ui.MainActivityWrapper}" drawable="ic_fotmob" />
+    <item component="ComponentInfo{com.mobilefootie.wc2010/com.fotmob.android.ui.MainActivityWrapper}" drawable="ic_fotmob" />
+    <item component="ComponentInfo{com.mobilefootie.wc2010/com.mobilefootie.fotmob.gui.v2.MainActivityWrapper}" drawable="ic_fotmob" />
+    <item component="ComponentInfo{com.mobilefootie.wc2010/com.fotmob.android.icons.AppIconInter}" drawable="ic_fotmob" />
+    <item component="ComponentInfo{com.mobilefootie.wc2010/com.fotmob.android.icons.AppIconManchesterCity}" drawable="ic_fotmob" />
+    <item component="ComponentInfo{com.mobilefootie.wc2010/com.fotmob.android.icons.AppIconLiverpool}" drawable="ic_fotmob" />
+
+    <item component="ComponentInfo{com.formulaone.production/formulaone.com.ui.SplashActivity}" drawable="ic_f1" />
+    <item component="ComponentInfo{com.formulaone.production/com.avs.f1.ui.splash.SplashActivity}" drawable="ic_f1" />
+    <item component="ComponentInfo{com.softpauer.f1timingapp2014.basic/com.softpauer.common.TimingNativeActivity}" drawable="ic_f1" />
+    <item component="ComponentInfo{com.softpauer.f1timingapp2014.basic/com.formula1.base.MainActivity}" drawable="ic_f1" />
+    <item component="ComponentInfo{com.softpauer.f1timingapp2014.basic/com.formula1.MainActivity}" drawable="ic_f1" />
+
+    <item component="ComponentInfo{com.ea.gp.nbamobile/com.ea.game.nba.NBAMainActivity}" drawable="ic_nba" />
+    <item component="ComponentInfo{com.ea.gp.nbamobile/com.ea.mako.nbanext.NBANextMainActivity}" drawable="ic_nba" />
+    <item component="ComponentInfo{com.nbaimd.gametime.nba2011/com.nba.nextgen.splash.SplashActivity}" drawable="ic_nba" />
+    <item component="ComponentInfo{com.nbaimd.gametime.nba2011/com.nba.nextgen.navigation.root.RootActivity}" drawable="ic_nba" />
+    <item component="ComponentInfo{com.nbaimd.gametime.nba2011/com.neulion.nba.base.LaunchDispatcherActivity}" drawable="ic_nba" />
+    <item component="ComponentInfo{com.nbaimd.gametime.nba2011/com.neulion.nba.ui.activity.LaunchDispatcherActivity}" drawable="ic_nba" />
+    <item component="ComponentInfo{com.nbaimd.gametime.nba2011/com.neulion.nba.ui.activity.SplashActivity}" drawable="ic_nba" />
+    <item component="ComponentInfo{com.tencent.nbagametime/com.tencent.nbagametime.component.splash.SplashActivity}" drawable="ic_nba" />
+    <item component="ComponentInfo{com.t2ksports.nba2k20and/com.Hub.LockActivity}" drawable="ic_nba" />
+    <item component="ComponentInfo{com.t2ksports.nba2k20and/com.localytics.android.z}" drawable="ic_nba" />
+
+    <item component="ComponentInfo{com.elpais.elpais/com.elpais.elpais.ui.view.activity.SplashActivity}" drawable="ic_elpais" />
+    <item component="ComponentInfo{com.elpais.elpais/com.elpais.elpais.MainActivity}" drawable="ic_elpais" />
+
+    <item component="ComponentInfo{com.pl.premierleague/com.pl.premierleague.LaunchActivity}" drawable="ic_premierleague" />
+    <item component="ComponentInfo{com.pl.premierleague/com.pulselive.premierleague25.main.MainActivity}" drawable="ic_premierleague" />
+
+    <item component="ComponentInfo{com.skyshowtime.skyshowtime.google/com.peacocktv.legacy.monolith.main.MainActivity}" drawable="ic_skyshowtime" />
+    <item component="ComponentInfo{com.skyshowtime.skyshowtime.google/com.peacock.peacocktv.GoogleMainActivity}" drawable="ic_skyshowtime" />
+    <item component="ComponentInfo{com.skyshowtime.skyshowtime.google/com.nowtv.view.activity.manhattan.MainActivity}" drawable="ic_skyshowtime" />
+    <item component="ComponentInfo{com.skyshowtime.skyshowtime.google/com.nowtv.startup.StartupActivity}" drawable="ic_skyshowtime" />
+
+    <item component="ComponentInfo{com.uniqlo.my.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.HomeActivity}" drawable="ic_uniqlo" />
+    <item component="ComponentInfo{com.uniqlo.my.catalogue/com.uniqlo.ja.catalogue.view.mobile.startup.StartupActivity}" drawable="ic_uniqlo" />
+    <item component="ComponentInfo{com.uniqlo.usa.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.HomeActivity}" drawable="ic_uniqlo" />
+    <item component="ComponentInfo{com.uniqlo.tw.catalogue/com.uniqlo.ja.catalogue.presentation.LoadingActivity}" drawable="ic_uniqlo" />
+    <item component="ComponentInfo{com.uniqlo.in.catalogue/com.uniqlo.ja.catalogue.view.mobile.startup.StartupActivity}" drawable="ic_uniqlo" />
+    <item component="ComponentInfo{com.uniqlo.europe.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.HomeActivity}" drawable="ic_uniqlo" />
+    <item component="ComponentInfo{com.uniqlo.ca.catalogue/com.uniqlo.ja.catalogue.view.mobile.startup.StartupActivity}" drawable="ic_uniqlo" />
+    <item component="ComponentInfo{com.uniqlo.tw.catalogue/com.uniqlo.ja.catalogue.presentation.MainActivity}" drawable="ic_uniqlo" />
+    <item component="ComponentInfo{com.uniqlo.ja.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.HomeActivity}" drawable="ic_uniqlo" />
+    <item component="ComponentInfo{com.uniqlo.au.catalogue/com.uniqlo.ja.catalogue.view.mobile.startup.StartupActivity}" drawable="ic_uniqlo" />
+    <item component="ComponentInfo{com.uniqlo.vn.catalogue/com.uniqlo.ja.catalogue.view.mobile.startup.StartupActivity}" drawable="ic_uniqlo" />
+    <item component="ComponentInfo{com.uniqlo.sg.catalogue/com.uniqlo.ja.catalogue.view.mobile.startup.StartupActivity}" drawable="ic_uniqlo" />
+    <item component="ComponentInfo{com.uniqlo.ph.catalogue/com.uniqlo.ja.catalogue.view.mobile.startup.StartupActivity}" drawable="ic_uniqlo" />
+    <item component="ComponentInfo{com.uniqlo.europe.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.DummyLauncherActivity}" drawable="ic_uniqlo" />
+    <item component="ComponentInfo{com.uniqlo.id.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.DummyLauncherActivity}" drawable="ic_uniqlo" />
+    <item component="ComponentInfo{com.uniqlo.ja.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.DummyLauncherActivity}" drawable="ic_uniqlo" />
+    <item component="ComponentInfo{com.uniqlo.id.catalogue/com.uniqlo.ja.catalogue.view.mobile.startup.StartupActivity}" drawable="ic_uniqlo" />
+    <item component="ComponentInfo{com.uniqlo.in.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.DummyLauncherActivity}" drawable="ic_uniqlo" />
+    <item component="ComponentInfo{com.uniqlo.usa.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.DummyLauncherActivity}" drawable="ic_uniqlo" />
+    <item component="ComponentInfo{com.uniqlo.kr.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.DummyLauncherActivity}" drawable="ic_uniqlo" />
+    <item component="ComponentInfo{com.uniqlo.my.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.DummyLauncherActivity}" drawable="ic_uniqlo" />
+    <item component="ComponentInfo{com.uniqlo.vn.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.DummyLauncherActivity}" drawable="ic_uniqlo" />
+    <item component="ComponentInfo{com.yek.android.uniqlo/com.yek.android.uniqlo.activity.WelcomeActivity}" drawable="ic_uniqlo" />
+    <item component="ComponentInfo{com.uniqlo.au.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.DummyLauncherActivity}" drawable="ic_uniqlo" />
+    <item component="ComponentInfo{com.uniqlo.ph.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.DummyLauncherActivity}" drawable="ic_uniqlo" />
+
+    <item component="ComponentInfo{com.evamall.evacustomer/com.evamall.evacustomer.splash.SplashActivity}" drawable="ic_decathlon" />
+    <item component="ComponentInfo{sg.decathlon.app/sg.decathlon.app.splash.SplashActivity}" drawable="ic_decathlon" />
+    <item component="ComponentInfo{com.decathlon.app/com.decathlon.app.splash.ActivitySplash}" drawable="ic_decathlon" />
+    <item component="ComponentInfo{com.decathlon.app/com.decathlon.app.splash.SplashActivity}" drawable="ic_decathlon" />
+    <item component="ComponentInfo{com.decathlon.app/com.decathlon.app.BLUE}" drawable="ic_decathlon" />
+    <item component="ComponentInfo{br.com.decathlon/br.com.decathlon.MainActivity}" drawable="ic_decathlon" />
+    <item component="ComponentInfo{com.evamall.evacustomer/com.evamall.evacustomer.MainActivity}" drawable="ic_decathlon" />
+    <item component="ComponentInfo{com.decathlon.app/com.decathlon.app.activities.main.ShoppingAppActivity}" drawable="ic_decathlon" />
+    <item component="ComponentInfo{com.decathlon.app/com.google.android.archive.ReactivateActivity}" drawable="ic_decathlon" />
+
+    <item component="ComponentInfo{com.carrefourpay.ro/com.carrefourpay.ro.ui.MainActivity}" drawable="ic_carrefour" />
+    <item component="ComponentInfo{ar.com.carrefourargentina.app/ar.com.carrefourargentina.app.MainActivity}" drawable="ic_carrefour" />
+    <item component="ComponentInfo{br.com.carrefour/br.com.carrefour.features.home.view.HomeActivityDefault}" drawable="ic_carrefour" />
+    <item component="ComponentInfo{com.carrefour.carrefourapp/com.cloud.interactive.carrefour.carrefourmain.CarrefourMainActivity}" drawable="ic_carrefour" />
+    <item component="ComponentInfo{com.carrefour.fid.android/com.carrefour.fid.android.presentation.ui.splash.SplashActivity}" drawable="ic_carrefour" />
+    <item component="ComponentInfo{com.carrefoursa.ecommerce/com.magis.carrefoursa.ui.splash.SplashActivity}" drawable="ic_carrefour" />
+    <item component="ComponentInfo{com.munrodev.crfmobile/com.munrodev.crfmobile.feature.launch.LaunchActivity}" drawable="ic_carrefour" />
+    <item component="ComponentInfo{it.carrefour.mycarrefour/it.carrefour.mycarrefour.MainActivity}" drawable="ic_carrefour" />
+    <item component="ComponentInfo{pl.carrefour.carrefourmobile/pl.carrefour.carrefourmobile.core.ui.main.splash.SplashScreenActivity}" drawable="ic_carrefour" />
+
+    <item component="ComponentInfo{de.zalando.prive/de.zalando.lounge.ui.splash.SplashActivity}" drawable="ic_zalando" />
+    <item component="ComponentInfo{de.zalando.mobile/de.zalando.mobile.ui.start.SplashActivity}" drawable="ic_zalando" />
+
+    <item component="ComponentInfo{com.asos.app/com.asos.app.ui.activities.ConfigActivity}" drawable="ic_asos" />
+    <item component="ComponentInfo{com.asos.app/com.asos.feature.settings.core.devsettings.ConfigActivity}" drawable="ic_asos" />
+
+    <item component="ComponentInfo{com.primark.app.prod/com.primark.app.MainActivity}" drawable="ic_primark" />
+
+    <item component="ComponentInfo{com.inditex.ecommerce.bershka/es.sdos.sdosproject.bershka.ui.splash.activity.LaunchActivity}" drawable="ic_bershka" />
+    <item component="ComponentInfo{com.inditex.ecommerce.bershka/es.sdos.sdosproject.launch.activity.LaunchActivity}" drawable="ic_bershka" />
+
+    <item component="ComponentInfo{com.inditex.stradivarius/com.inditex.stradivarius.splash.activity.SplashActivity}" drawable="ic_stradivarius" />
+
+    <item component="ComponentInfo{com.dylvian.mango.activities/com.mango.activities.splash.presentation.SplashActivity}" drawable="ic_mango" />
+
+    <item component="ComponentInfo{com.adeo.android.app/com.lmfr.applm.onboarding.activities.onboarding.OnBoardingActivity}" drawable="ic_leroymerlin" />
+    <item component="ComponentInfo{com.adeo.android.app/com.adeo.retail.mobile.app.MainActivity}" drawable="ic_leroymerlin" />
+
+    <item component="ComponentInfo{nl.com.media.markt/com.mediamarkt.mms_oscapps_flutter.MainActivity}" drawable="ic_mediamarkt" />
+    <item component="ComponentInfo{be.com.media.markt/com.mediamarkt.mms_oscapps_flutter.MainActivity}" drawable="ic_mediamarkt" />
+    <item component="ComponentInfo{com.media.markt/com.mediamarkt.mms_oscapps_flutter.MainActivity}" drawable="ic_mediamarkt" />
+    <item component="ComponentInfo{es.mediamarkt.app/com.mediamarkt.mms_oscapps_flutter.MainActivity}" drawable="ic_mediamarkt" />
+    <item component="ComponentInfo{pl.mediamarkt/com.mediamarkt.mms_oscapps_flutter.MainActivity}" drawable="ic_mediamarkt" />
+    <item component="ComponentInfo{tr.com.media.markt/com.mediamarkt.mms_oscapps_flutter.MainActivity}" drawable="ic_mediamarkt" />
+    <item component="ComponentInfo{ch.mediamarkt/com.mediamarkt.mms_oscapps_flutter.MainActivity}" drawable="ic_mediamarkt" />
+    <item component="ComponentInfo{it.mediamarket.mediaworld/com.mediamarkt.mms_oscapps_flutter.MainActivity}" drawable="ic_mediamarkt" />
+
+    <item component="ComponentInfo{com.costco.app.android/com.costco.app.android.ui.main.LaunchActivity}" drawable="ic_costco" />
+    <item component="ComponentInfo{com.costco.app.android/com.costco.app.android.ui.main.MainActivity}" drawable="ic_costco" />
+    <item component="ComponentInfo{tw.com.costco/intl.costco.com.mobile.MainActivity}" drawable="ic_costco" />
+    <item component="ComponentInfo{com.costco.mx/intl.costco.com.mobile.MainActivity}" drawable="ic_costco" />
+    <item component="ComponentInfo{intl.costco.com.mobile.japan/intl.costco.com.mobile.MainActivity}" drawable="ic_costco" />
+    <item component="ComponentInfo{intl.costco.com.mobile.australia/intl.costco.com.mobile.MainActivity}" drawable="ic_costco" />
+    <item component="ComponentInfo{intl.costco.com.mobile.uk/intl.costco.com.mobile.MainActivity}" drawable="ic_costco" />
+    <item component="ComponentInfo{intl.costco.com.mobile.newzealand/intl.costco.com.mobile.MainActivity}" drawable="ic_costco" />
+    <item component="ComponentInfo{intl.costco.com.mobile.spain/intl.costco.com.mobile.MainActivity}" drawable="ic_costco" />
+    <item component="ComponentInfo{com.costco.app.android/com.costco.app.android.MainActivity}" drawable="ic_costco" />
+
+    <item component="ComponentInfo{com.bestbuy.android/com.bestbuy.android.activity.HomeScreen}" drawable="ic_bestbuy" />
+    <item component="ComponentInfo{com.bestbuy.android/com.bestbuy.android.activity.SplashActivity}" drawable="ic_bestbuy" />
+    <item component="ComponentInfo{com.coppi.bestbuy/com.bestbuy.android.activity.HomeScreenActivity}" drawable="ic_bestbuy" />
+    <item component="ComponentInfo{com.coppi.bestbuy/com.bestbuy.android.reactNative.reactNavigation.BBYReactNativeRootActivity}" drawable="ic_bestbuy" />
+
+    <item component="ComponentInfo{com.alibaba.intl.android.apps.poseidon/com.alibaba.intl.android.apps.poseidon.app.activity.ActivityMainMaterial}" drawable="ic_alibaba" />
+
+    <item component="ComponentInfo{com.schibsted.bomnegocio.androidApp/com.olxbr.home.implementation.HomeActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.olx.pk/com.olx.pk.MainActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{ba.pik.v2.android/ba.pik.v2.android.main.MainActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{ba.pik.v2.android/ba.pik.v2.android.ui.OLXMainActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{ba.pik.v2.android/ba.pik.v2.android.ui.SplashScreenActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.app.tokobagus.betterb/com.olxgroup.panamera.app.buyers.splash.SplashActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.app.tokobagus.betterb/com.olxgroup.panamera.app.users.onboarding.activities.SplashActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.app.tokobagus.betterb/com.olxgroup.panamera.app.users.onboarding.splash.SplashActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.app.tokobagus.betterb/com.olxgroup.panamera.presentation.splash.SplashActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.app.tokobagus.betterb/com.tokobagus.android.HomeActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.app.tokobagus.betterb/pl.tablica2.activities.MainActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.app.tokobagus.betterb/sea.olx.activities.SplashscreenActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.app.tokobagus.betterb/sea.olxsulley.OlxIdMainActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.fixeads.olxangola/pl.tablica2.app.startup.activity.StartupActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.fixeads.olxportugal/com.fixeads.olxportugal.searchActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.fixeads.olxportugal/com.fixeads.olx.SplashActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.fixeads.olxportugal/pl.olx.activities.OlxMainActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.fixeads.olxportugal/pl.tablica2.app.startup.activity.StartupActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.olx.olx/com.olxgroup.panamera.app.buyers.splash.SplashActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.olx.olx/com.olxgroup.panamera.app.users.onboarding.activities.SplashActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.olx.olx/com.olxgroup.panamera.app.users.onboarding.splash.SplashActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.olx.olx/com.olxgroup.panamera.presentation.splash.SplashActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.olx.olx/com.olx.olx.activity.Olx}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.olx.olx/com.olx.olx.ui.activities.SplashActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.olx.pk/com.olxgroup.panamera.app.buyers.splash.SplashActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.olx.pk/com.olxgroup.panamera.presentation.splash.SplashActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.olx.pk/com.zoontek.rnbootsplash.RNBootSplashActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.olx.pk/olx.com.delorean.view.splash.SplashActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.olx.pk/pl.tablica2.activities.MainActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.olx.pk/pl.tablica2.activities.ProxyActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.olx.southasia/com.olxgroup.panamera.app.buyers.splash.SplashActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.olx.southasia/com.olxgroup.panamera.app.users.onboarding.activities.SplashActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.olx.southasia/com.olxgroup.panamera.app.users.onboarding.splash.SplashActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.olx.southasia/com.olxgroup.panamera.presentation.splash.SplashActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.olx.southasia/olx.com.delorean.view.splash.SplashActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.olx.southasia/pl.tablica2.activities.Home}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.olx.southasia/pl.tablica2.activities.MainActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.olx.southasia/pl.tablica2.app.startup.activity.StartupActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.olx.ssa.za/com.olxgroup.panamera.app.buyers.splash.SplashActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.olx.ssa.za/com.olxgroup.panamera.app.users.onboarding.splash.SplashActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.olx.ssa.za/com.olxgroup.panamera.presentation.splash.SplashActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.olx.ssa.za/com.olx.ssa.app.activities.OlxMainActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.olx.ssa.za/olx.com.delorean.activities.OnBoardingActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.schibsted.bomnegocio.androidApp/com.schibsted.bomnegocio.androidApp.activities.SplashScreen}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.schibsted.bomnegocio.androidApp/com.schibsted.scm.nextgenapp.activities.RemoteListActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.schibsted.bomnegocio.androidApp/com.schibsted.scm.nextgenapp.main.MainActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.sirmamobile.prodavalnik/pl.olx.activities.OlxMainActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.sirmamobile.prodavalnik/pl.tablica2.app.startup.activity.StartupActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.torg.torg/pl.tablica2.app.startup.activity.StartupActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{kz.slando/pl.olx.activities.OlxMainActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{kz.slando/pl.tablica2.activities.MainActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{kz.slando/pl.tablica2.app.startup.activity.StartupActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{ph.com.sulit.app/ph.com.sulit.app.activities.MainActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{ro.mercador/pl.olx.activities.OlxMainActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{ro.mercador/pl.tablica2.activities.Home}" drawable="ic_olx" />
+    <item component="ComponentInfo{ro.mercador/pl.tablica2.activities.MainActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{ro.mercador/pl.tablica2.app.startup.activity.StartupActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{ro.mercador/pl.tablica.TablicaActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{ua.slando/pl.olx.activities.OlxMainActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{ua.slando/pl.tablica2.activities.MainActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{ua.slando/pl.tablica2.app.startup.activity.StartupActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{ua.slando/pl.tablica.TablicaActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{pl.tablica/pl.olx.activities.OlxMainActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{pl.tablica/pl.tablica2.activities.MainActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{pl.tablica/pl.tablica.TablicaActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{pl.tablica/pl.tablica2.app.startup.activity.StartupActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{com.schibsted.bomnegocio.androidApp/com.olxbr.splash.implementation.presentation.SplashActivity}" drawable="ic_olx" />
+    <item component="ComponentInfo{ua.slandq/pl.tablica2.app.startup.activity.StartupActivity}" drawable="ic_olx" />
+
+    <item component="ComponentInfo{com.muba.anuncios/com.milanuncios.splash.ui.SplashActivity}" drawable="ic_milanuncios" />
+
+    <item component="ComponentInfo{com.idealista.android/com.idealista.android.app.main.MainActivity}" drawable="ic_idealista" />
+
+    <item component="ComponentInfo{com.inditex.pullandbear/es.sdos.sdosproject.ui.splash.activity.LaunchActivity}" drawable="ic_pullbear" />
+    <item component="ComponentInfo{com.inditex.pullandbear/com.google.android.archive.ReactivateActivity}" drawable="ic_pullbear" />
+
+    <item component="ComponentInfo{com.sephora/com.sephora.appmodules.splash.SplashActivity}" drawable="ic_sephora" />
+
+    <item component="ComponentInfo{com.kfc.nl.mobileapp/com.usemenu.MenuAndroidApplication.SplashActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kineticcafe.kfccolonelsclub/com.cognizantorderserv.kfcindiadroid.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.nanoequipment.kfc/com.nanoequipment.kfc.SplashActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{es.kfc.spain/com.kfces.orderserv.SplashImageActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.yum.kfc/crc64ded25ac84fd66723.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.yum.kfc/com.yum.kfc.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfcaus.ordering/com.kfcaus.ordering.ui.KfcLaunchActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.malaysia/com.kfc.malaysia.activity.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc_polska/com.kfc_polska.ui.activities.OnboardActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc_polska/com.kfc_polska.ui.activities.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.aamra.kfc.bd.kfc_bd/com.aamra.kfc.bd.kfc_bd.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.by.kfc/com.io.fimble.views.screens.splash.SplashActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.cts.kfcthailand/crc64d7d1da6f42c816aa.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.foodbooking.kfcsuriname/com.foodbooking.kfcsuriname.page.ScanActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.gr.kfc/com.io.fimble.views.screens.splash.SplashActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.bahrain/com.americana.me.ui.onboarding.splash.SplashActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.de.mobileapp/com.kfc.de.mobileapp.SplashActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.dominicanrepublic/com.kfc.dominicanrepublic.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.egypt/com.americana.me.ui.onboarding.splash.SplashActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.it.mobileapp/com.kfc.it.mobileapp.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.jordan/com.americana.me.ui.onboarding.splash.SplashActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.ksa/com.americana.me.ui.onboarding.splash.SplashActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.kwt/com.americana.me.ui.onboarding.splash.SplashActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.malaysia/com.kfc.my.views.activity.SplashActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.me/com.americana.me.ui.onboarding.splash.SplashActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.mexico/com.kfc.mexico.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.mobile/com.kfc.mobile.presentation.splash.SplashActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.nl.mobileapp/com.kfc.nl.mobileapp.SplashActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.oman/com.americana.me.ui.onboarding.splash.SplashActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.panama/com.kfc.panama.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.philippines/crc648a0708e1cff74fcc.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.qatar/com.americana.me.ui.onboarding.splash.SplashActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.sa/com.kfc.sa.SplashActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.us.mobile/com.kfc.us.mobile.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc_cs/com.kfc_polska.ui.main.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc_hu/com.kfc_polska.ui.main.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc_polska/com.kfc_polska.ui.main.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfcapp.gt/com.kfcapp.gt.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfcaus.ordering/com.cognizantorderserv.kfcindiadroid.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfchk.app.and2021/com.ld.zy.kfc.activity.SplashActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfcnz.orderserv/com.kfcnz.orderserv.SplashActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfctn/com.kfctn.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfcturkiye.app/com.kfcturkiye.app.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kineticcafe.kfccolonelsclub/com.kineticcafe.kfccolonelsclub.SplashActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kz.kfc/com.io.fimble.views.screens.splash.SplashActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.lsretail.omni.hospitality.loyalty.android.kfc/crc643204f0a5560cbc30.SplashScreenActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.nanoequipment.kfc/crc64ded25ac84fd66723.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.phonegap.kfcchile/com.phonegap.kfcchile.matrizKFC}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.restogroupsarl.kfcgabon/com.restogroupsarl.kfcgabon.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.sirma.kfc/com.sirma.kfc.view.activity.SplashscreenActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.yek.android.kfc.activitys/com.yum.brandkfc.SplashAct}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.yum.colonelsclub/com.kfc.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.yum.kfc/com.cognizantorderserv.kfcindiadroid.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{es.kfc.spain/com.kfces.orderserv.SplashActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{fr.kfc.mobileapp/com.kfcfr.orderserv.SplashActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{io.bramerz.kfc/io.bramerz.kfc.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{kfc_ko.kore.kg.kfc_korea/kfc_ko.kore.kg.kfc_korea.activity.IntroActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{kfc.vietnam/com.kfcvn.dev.SplashActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.us.mobile/com.kfc.us.mobile.MainActivityDefault}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.yum.kfc.ro/com.yum.kfc.ro.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc_rs/com.kfc_polska.ui.main.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.grupoatwork.uq.kfc.pt.release/io.flutter.embedding.android.FlutterActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.tt/com.kfc.tt.SplashActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfcecuador.kfc/com.kfcecuador.kfc.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{es.kfc.spain/com.kfces.orderserv.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.cts.kfcthailand/com.cognizantorderserv.kfcindiadroid.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.nanoequipment.kfc/com.nanoequipment.kfc.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.mobile/com.kfc.mobile.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfcnz.orderserv/com.kfcnz.orderserv.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.kfc.nl.mobileapp/com.kfc.nl.mobileapp.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{io.bramerz.kfc/com.kfc.algeria.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{jp.dreambrain.adiorama/com.cognizantorderserv.kfcindiadroid.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{jp.dreambrain.adiorama/jp.co.kfc.ui.MainActivity}" drawable="ic_kfc" />
+    <item component="ComponentInfo{com.telexpress.kfctaiwanapps/com.telexpress.kfctaiwanapps.MainActivity}" drawable="ic_kfc" />
+
+    <item component="ComponentInfo{com.phdv.universal/com.phdv.universal.feature.main.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahut.app.vn/com.pizzahut.app.vn.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahut.ph/com.pizzahut.extra.view.splash.DefaultSplashActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{nz.co.pizzahut/com.pizzahut.extra.view.splash.DefaultSplashActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahut/host.exp.exponent.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahut.app/com.pizzahut.app.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahut.ecuador/com.pizzahut.ecuador.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahut.chile/com.pizzahut.chile.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahutpl/pl.looksoft.pizzahut.ui.splash.SplashActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahut.za/com.pizzahut.za.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahut.canada/com.pizzahut.canada.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{bn.com.pizzahut.OSPHB/bn.com.pizzahut.OSPHB.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.aggregator.pizzahutmongolia/com.aggregator.pizzahutmongolia.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.expremio.pizzahutcipru/com.expremio.pizzahutcipru.PizzaHutCyprusActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.nanoequipment.pizzahut/com.pizzahut.extra.view.splash.SplashActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.nanoequipment.pizzahut/com.pizzahut.sg.splash.SgSplashActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.nanoequipment.pizzahut/com.pizzahut.sg.views.splash.SgSplashActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.nanoequipment.pizzahut/com.pizzahut.view.SplashActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahutapp/com.americana.me.ui.onboarding.splash.SplashActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahutapp/com.pizzahutapp.SplashActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahut.germany/com.pizzahut.germany.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahutguyana.android/com.pizzahutguyana.android.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahut.jeddah/com.pizzahut.jeddah.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahut.kh/com.pizzahut.kh.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahut.kuwait/com.pizzahut.extra.view.splash.DefaultSplashActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahut.kuwait/com.pizzahut.kuwait.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahut.kuwait/com.pizzahut.kw.splash.SplashActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahut.malaysia/com.pizzahut.malaysia.presentation.splash.MLSplashActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahut.malaysia/com.pizzahut.malaysia.views.MLSplashActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahut.malaysia/com.pizzahut.view.SplashActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahut.ng/com.pizzahut.ng.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahut.oman/com.pizzahut.oman.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahut.phd/com.ph.id.consumer.ui.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahut.phd/com.pizzahut.view.SplashActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahut.qatar/com.pizzahut.qatar.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahut.rsa/com.pizzahut.rsa.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.socialsnack.pizzahutcr/com.socialsnack.pizzahutcr.activities.SplashActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.yum.pizzahut/com.isobar.pizzahut.android.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.yum.pizzahut/com.yum.pizzahut.Home}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{eu.beeple.topbrandspizzahut.users/eu.beeple.app.users.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{net.bonee.pizzaHut/com.tns.NativeScriptActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{pra.hizzahut.com.sv/com.pizzahutapp.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{pra.hizzahut.com.sv/com.pizzahutelsalvador2.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{pt.wingman.pizzahut/pt.wingman.pizzahut.ui.splash.SplashActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{se.leeroygroup.pizzahut/com.burgerqueenapp.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahutuk.orderingApp/com.pizzahutuk.orderingApp.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.yum.pizzahut/com.yum.pizzahut.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.imc.pizzahut/com.deliverymobileapp.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.expremio.pizzahut/com.expremio.mobileapp.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{lk.gamma.pizzakraft.PizzaHut/lk.gamma.pizzakraft.PizzaHut.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{nz.co.pizzahut/com.pizzahut.general.activities.DefaultSplashActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{tr.com.pizzahut/tr.com.pizzahut.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.ph.egypt/com.americana.me.ui.onboarding.splash.SplashActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahutau/com.pizzahutau.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.mx.pizzahutuk.orderingApp/com.mx.pizzahutuk.orderingApp.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahut.malaysia/com.pizzahut.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahutpl/com.pizzahut_pl.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.pizzahut.ksa/com.americana.me.ui.onboarding.splash.SplashActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.imc.pizzahut/com.imc.pizzahut.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{com.devsence.pizzahut/com.devsence.pizzahut.MainActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{jp.pizzahut.aorder/com.pizzahut.extra.view.splash.SplashActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{jp.pizzahut.aorder/com.pizzahut.jp.splash.SplashActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{jp.pizzahut.aorder/com.pizzahut.jp.view.splash.SplashActivity}" drawable="ic_pizzahut" />
+    <item component="ComponentInfo{jp.pizzahut.aorder/jp.pizzahut.aorder.PHActStart}" drawable="ic_pizzahut" />
+
+    <item component="ComponentInfo{com.tacobell.ordering/com.tacobell.splash.SplashActivity}" drawable="ic_tacobell" />
+    <item component="ComponentInfo{com.bhpl.tacobell/com.bhpl.tacobell.presentation.splash.SplashActivity}" drawable="ic_tacobell" />
+    <item component="ComponentInfo{com.tacobell.canada/com.tacobell.canada.MainActivity}" drawable="ic_tacobell" />
+    <item component="ComponentInfo{com.tacobelluk.app/com.tacobelluk.app.MainActivity}" drawable="ic_tacobell" />
+    <item component="ComponentInfo{es.tacobell.app/es.tacobell.app.ui.main.MainActivity}" drawable="ic_tacobell" />
+    <item component="ComponentInfo{com.qmsoluciones.tacobellcrapp/com.qmsoluciones.tacobellcrapp.SplashActivity}" drawable="ic_tacobell" />
+    <item component="ComponentInfo{com.tacobellromania.app/com.punchhapp.MainActivity}" drawable="ic_tacobell" />
+    <item component="ComponentInfo{com.tacobell.ordering/com.tacobell.android.MainActivity}" drawable="ic_tacobell" />
+    <item component="ComponentInfo{com.qmsoluciones.tacobellguatemala/com.qmsoluciones.tacobellguatemala.SplashActivity}" drawable="ic_tacobell" />
+
+    <item component="ComponentInfo{dunkineg.alamar.com/dunkineg.alamar.com.Activities.Splash}" drawable="ic_dunkin" />
+    <item component="ComponentInfo{nl.foodticket.dunkin/de.simplydelivery.webshop.MainActivity}" drawable="ic_dunkin" />
+    <item component="ComponentInfo{com.dunkinbrands.otgo/com.cardfree.android.dunkindonuts.activities.SplashActivity}" drawable="ic_dunkin" />
+    <item component="ComponentInfo{com.dunkinbrands.otgo/com.cardfree.android.dunkindonuts.activities.LauncherActivity}" drawable="ic_dunkin" />
+
+    <item component="ComponentInfo{com.application.zomato/com.application.zomato.default}" drawable="ic_zomato" />
+    <item component="ComponentInfo{com.application.zomato/com.application.zomato.gold}" drawable="ic_zomato" />
+    <item component="ComponentInfo{com.application.zomato/com.application.zomato.tabbed.home.HomeActivity}" drawable="ic_zomato" />
+    <item component="ComponentInfo{com.application.zomato/com.application.zomato.activities.Splash}" drawable="ic_zomato" />
+    <item component="ComponentInfo{com.application.zomato/com.application.zomato.Splash}" drawable="ic_zomato" />
+    <item component="ComponentInfo{com.application.services.partner/com.application.services.partner.ui.activities.SplashActivity}" drawable="ic_zomato" />
+
+    <item component="ComponentInfo{com.grability.rappi/com.rappi.discovery.onboarding.impl.activities.RappiMainEntryActivity}" drawable="ic_rappi" />
+
+    <item component="ComponentInfo{com.lafourchette.lafourchette/com.fork.android.app.launch.LaunchActivity}" drawable="ic_thefork" />
+
+    <item component="ComponentInfo{com.global.foodpanda.android/com.global.foodpanda.android.activities.SplashScreenActivity}" drawable="ic_foodpanda" />
+    <item component="ComponentInfo{com.global.foodpanda.android/de.foodora.android.ui.launcher.LauncherActivity}" drawable="ic_foodpanda" />
+    <item component="ComponentInfo{com.global.foodpanda.android/de.foodora.android.ui.launcher.LegacyLauncherActivity}" drawable="ic_foodpanda" />
+
+    <item component="ComponentInfo{com.instacart.client/com.instacart.client.browse.ICBrowseActivity}" drawable="ic_instacart" />
+
+    <item component="ComponentInfo{me.lyft.android/me.lyft.android.ui.MainActivity}" drawable="ic_lyft" />
+
+    <item component="ComponentInfo{com.mttnow.droid.easyjet/com.easyjet.travel.android.MainActivity}" drawable="ic_easyjet" />
+    <item component="ComponentInfo{com.mttnow.droid.easyjet/com.mttnow.droid.easyjet.ui.home.SplashActivity}" drawable="ic_easyjet" />
+
+    <item component="ComponentInfo{com.afklm.mobile.android.gomobile.klm/com.airfrance.android.totoro.homepage.activity.MainActivity}" drawable="ic_klm" />
+
+    <item component="ComponentInfo{com.airfrance.android.dinamoprd/com.airfrance.android.totoro.ui.activity.main.MainActivity}" drawable="ic_airfrance" />
+    <item component="ComponentInfo{com.airfrance.android.dinamoprd/com.airfrance.android.totoro.homepage.activity.MainActivity}" drawable="ic_airfrance" />
+
+    <item component="ComponentInfo{com.ba.mobile/com.ba.mobile.splash.SplashActivity}" drawable="ic_britishairways" />
+
+    <item component="ComponentInfo{dev.shadoe.delta/dev.shadoe.delta.MainActivity}" drawable="ic_delta" />
+
+    <item component="ComponentInfo{com.united.mobile.android/com.united.mobile.android.ui.splash.SplashActivity}" drawable="ic_united" />
+
+    <item component="ComponentInfo{com.lufthansa.android.lufthansa/com.lufthansa.android.lufthansa.ui.activity.HomeActivity}" drawable="ic_lufthansa" />
+    <item component="ComponentInfo{com.lufthansa.android.lufthansa/com.lhgroup.lhgroupapp.activity.MainActivity}" drawable="ic_lufthansa" />
+    <item component="ComponentInfo{com.lufthansa.android.lufthansa/com.lhgroup.lhgroupapp.MainActivity}" drawable="ic_lufthansa" />
+
+    <item component="ComponentInfo{de.flixbus.app/de.meinfernbus.Main}" drawable="ic_flixbus" />
+    <item component="ComponentInfo{de.flixbus.app/de.flixbus.app.Main}" drawable="ic_flixbus" />
+
+    <item component="ComponentInfo{com.renfeviajeros.ticket/com.renfeviajeros.ticket.presentation.ui.splash.SplashViewActivity}" drawable="ic_renfe" />
+
+    <item component="ComponentInfo{ctrip.english/com.ctrip.ibu.myctrip.main.module.home.IBUHomeActivity}" drawable="ic_tripcom" />
+    <item component="ComponentInfo{ctrip.english/com.ctrip.ibu.myctrip.main.module.home.IBUHomeAct}" drawable="ic_tripcom" />
+    <item component="ComponentInfo{ctrip.english/com.ctrip.ibu.myctrip.main.module.home.IBUHomeActivity.alias}" drawable="ic_tripcom" />
+
+    <item component="ComponentInfo{com.agoda.mobile.consumer/com.agoda.mobile.consumer.screens.splash.AppLauncherActivity}" drawable="ic_agoda" />
+    <item component="ComponentInfo{com.agoda.mobile.consumer/com.agoda.mobile.consumer.screens.splash.alias.IconEventAppLauncherActivityAlias}" drawable="ic_agoda" />
+
+    <item component="ComponentInfo{com.hcom.android/com.expedia.bookings.activity.SearchActivity}" drawable="ic_hotelscom" />
+
+    <item component="ComponentInfo{de.komoot.android/de.komoot.android.app.CardListActivity}" drawable="ic_komoot" />
+    <item component="ComponentInfo{de.komoot.android/de.komoot.android.app.InspirationActivity}" drawable="ic_komoot" />
+    <item component="ComponentInfo{de.komoot.android/de.komoot.android.ui.inspiration.InspirationActivity}" drawable="ic_komoot" />
+    <item component="ComponentInfo{de.komoot.android/de.komoot.android.ui.RootActivity}" drawable="ic_komoot" />
+    <item component="ComponentInfo{de.komoot.android/de.komoot.android.ui.RootActivityDefault}" drawable="ic_komoot" />
+    <item component="ComponentInfo{de.komoot.android/de.komoot.android.ui.RootActivityClassic}" drawable="ic_komoot" />
+
+    <item component="ComponentInfo{com.alltrails.alltrails/com.alltrails.alltrails.StartActivity}" drawable="ic_alltrails" />
+    <item component="ComponentInfo{com.hoodles.alltrails/com.alltrails.alltrails.StartActivity}" drawable="ic_alltrails" />
+
+    <item component="ComponentInfo{com.flightradar24free/com.flightradar24free.feature.splash.view.SplashActivity}" drawable="ic_flightradar" />
+    <item component="ComponentInfo{com.flightradar24free/com.flightradar24free.feature.splash.SplashActivity}" drawable="ic_flightradar" />
+    <item component="ComponentInfo{com.flightradar24free/com.flightradar24free.FreeSplashActivity}" drawable="ic_flightradar" />
+    <item component="ComponentInfo{com.flightradar24free/com.flightradar24free.MainActivity}" drawable="ic_flightradar" />
+    <item component="ComponentInfo{com.flightradar24free/com.flightradar24free.SplashActivity}" drawable="ic_flightradar" />
+
+    <item component="ComponentInfo{com.teslamotors.tesla/com.teslamotors.tesla.LoginActivity}" drawable="ic_tesla" />
+    <item component="ComponentInfo{com.teslamotors.tesla/com.tesla.privacy.PrivacyPolicyActivity}" drawable="ic_tesla" />
+    <item component="ComponentInfo{com.teslamotors.tesla/com.teslamotors.TeslaApp.MainActivity}" drawable="ic_tesla" />
+
+    <item component="ComponentInfo{com.limebike/com.limebike.launcher.LauncherActivity}" drawable="ic_lime" />
+    <item component="ComponentInfo{com.panotogomo.olylime/com.panotogomo.olylime.activities.MainActivity}" drawable="ic_lime" />
+
+    <item component="ComponentInfo{net.osmand/net.osmand.activities.MainMenuActivity}" drawable="ic_osmand" />
+    <item component="ComponentInfo{net.osmand/net.osmand.plus.activities.MainMenuActivity}" drawable="ic_osmand" />
+    <item component="ComponentInfo{net.osmand/net.osmand.plus.activities.MapActivity}" drawable="ic_osmand" />
 </resources>

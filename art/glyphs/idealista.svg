@@ -1,0 +1,4 @@
+<path d="M48 50h36M70 50v13M81 50v9" fill="none" stroke-width="11.5"/>
+<path d="M48 50h36M70 50v13M81 50v9" fill="none" stroke="@accent" stroke-width="6"/>
+<circle cx="32" cy="50" r="18" fill="@accent"/>
+<circle cx="32" cy="50" r="6" fill="@tile" stroke-width="4.500"/>

@@ -1,0 +1,4 @@
+<path d="M26 84c0-18 32-12 32-28S30 46 30 30" fill="none" stroke-width="11.5"/>
+<path d="M26 84c0-18 32-12 32-28S30 46 30 30" fill="none" stroke="@paper" stroke-width="6"/>
+<path d="M30 30V11l19 8-19 8" fill="@accent"/>
+<circle cx="26" cy="84" r="5" fill="@accent" stroke-width="4"/>
