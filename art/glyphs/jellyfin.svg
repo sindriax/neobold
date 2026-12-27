@@ -1,0 +1,4 @@
+<path d="M33 54c0 12 6 10 6 24M50 54v28M67 54c0 12-6 10-6 24" fill="none" stroke-width="10.5"/>
+<path d="M33 54c0 12 6 10 6 24M50 54v28M67 54c0 12-6 10-6 24" fill="none" stroke="@extra" stroke-width="5"/>
+<path d="M20 54a30 30 0 0 1 60 0z" fill="@accent"/>
+<g fill="@ink" stroke="none"><circle cx="41" cy="42" r="3"/><circle cx="59" cy="42" r="3"/></g>

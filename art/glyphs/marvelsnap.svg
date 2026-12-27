@@ -1,0 +1,2 @@
+<rect x="26" y="12" width="48" height="76" rx="9" fill="@accent" transform="rotate(-8 50 50)"/>
+<path d="M50 14q5 31 36 36-31 5-36 36-5-31-36-36 31-5 36-36z" transform="translate(50 50) scale(.6) translate(-50 -50)" fill="@extra" stroke-width="7"/>

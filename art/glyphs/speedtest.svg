@@ -1,0 +1,5 @@
+<path d="M23 72a32 32 0 1 1 54 0" fill="none" stroke-width="15"/>
+<path d="M23 72a32 32 0 1 1 54 0" fill="none" stroke="@paper" stroke-width="9"/>
+<path d="M23 72a32 32 0 0 1 20-52" fill="none" stroke="@extra" stroke-width="9"/>
+<path d="M50 56l16-18" fill="none" stroke-width="6"/>
+<circle cx="50" cy="56" r="6" fill="@accent"/>

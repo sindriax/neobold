@@ -1,0 +1,4 @@
+<path d="M35 80V24M20 40l15-16 15 16" fill="none" stroke-width="12.5"/>
+<path d="M35 80V24M20 40l15-16 15 16" fill="none" stroke="@accent" stroke-width="7"/>
+<path d="M65 20v56M50 60l15 16 15-16" fill="none" stroke-width="12.5"/>
+<path d="M65 20v56M50 60l15 16 15-16" fill="none" stroke="@paper" stroke-width="7"/>

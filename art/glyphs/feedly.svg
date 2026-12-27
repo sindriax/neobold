@@ -1,0 +1,3 @@
+<path d="M22 46a32 32 0 0 1 32 32M22 22a56 56 0 0 1 56 56" fill="none" stroke-width="12.5"/>
+<path d="M22 46a32 32 0 0 1 32 32M22 22a56 56 0 0 1 56 56" fill="none" stroke="@accent" stroke-width="7"/>
+<circle cx="27" cy="73" r="8" fill="@accent"/>

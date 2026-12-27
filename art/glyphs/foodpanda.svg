@@ -1,0 +1,5 @@
+<circle cx="27" cy="28" r="12" fill="@ink"/>
+<circle cx="73" cy="28" r="12" fill="@ink"/>
+<circle cx="50" cy="54" r="31" fill="@paper"/>
+<g fill="@ink" stroke="none"><ellipse cx="37" cy="50" rx="8" ry="10" transform="rotate(20 37 50)"/><ellipse cx="63" cy="50" rx="8" ry="10" transform="rotate(-20 63 50)"/></g>
+<ellipse cx="50" cy="66" rx="5" ry="4" fill="@accent" stroke="none"/>
