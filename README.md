@@ -20,6 +20,22 @@ python3 -m venv .venv && .venv/bin/pip install Pillow
 
 Never edit the generated files by hand; change the catalogue and render again.
 
+## Making wallpapers
+
+The six classic wallpapers are SVGs in `art/wallpapers`, rendered by
+`brutify.py render` along with the icons. The pixel-art ones are drawn by
+code, one script per scene in `scripts/pixelwalls/scenes`, on a 240x534
+canvas. They are stored that small and the app enlarges them without
+smoothing, so they stay sharp on any screen:
+
+```bash
+.venv/bin/python scripts/pixelwalls/render.py                  # all of them
+.venv/bin/python scripts/pixelwalls/render.py crossing --preview build/walls
+```
+
+`pixlib.py` holds the shared pieces (dithered gradients, glows, clouds,
+palms, a tiny font); `noir.py` adds the black-and-grey set's palette.
+
 ## Building
 
 JDK 17 and the Android SDK:
