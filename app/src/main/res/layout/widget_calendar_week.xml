@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="0dp"
+    android:layout_weight="1"
+    android:orientation="horizontal">
+
+    <TextView
+        android:id="@+id/widget_d0"
+        style="@style/WidgetSmall"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:layout_margin="1dp"
+        android:textSize="13sp" />
+
+    <TextView
+        android:id="@+id/widget_d1"
+        style="@style/WidgetSmall"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:layout_margin="1dp"
+        android:textSize="13sp" />
+
+    <TextView
+        android:id="@+id/widget_d2"
+        style="@style/WidgetSmall"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:layout_margin="1dp"
+        android:textSize="13sp" />
+
+    <TextView
+        android:id="@+id/widget_d3"
+        style="@style/WidgetSmall"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:layout_margin="1dp"
+        android:textSize="13sp" />
+
+    <TextView
+        android:id="@+id/widget_d4"
+        style="@style/WidgetSmall"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:layout_margin="1dp"
+        android:textSize="13sp" />
+
+    <TextView
+        android:id="@+id/widget_d5"
+        style="@style/WidgetSmall"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:layout_margin="1dp"
+        android:textSize="13sp" />
+
+    <TextView
+        android:id="@+id/widget_d6"
+        style="@style/WidgetSmall"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:layout_margin="1dp"
+        android:textSize="13sp" />
+</LinearLayout>
