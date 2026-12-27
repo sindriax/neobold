@@ -164,7 +164,7 @@ private fun WallpaperCard(open: (Tab) -> Unit) {
         Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
             CardHeading(stringResource(R.string.wallpapers)) { open(Tab.Wallpapers) }
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                Wallpapers.all.take(3).forEach { wall ->
+                Wallpapers.featured.forEach { wall ->
                     WallpaperThumb(wall, Modifier.weight(1f).press(Role.Button) { open(Tab.Wallpapers) }, shadow = 3.dp)
                 }
             }
