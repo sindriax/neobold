@@ -30,3 +30,10 @@ JDK 17 and the Android SDK:
 
 Works on Android 7 and up, with launchers that support icon packs (Nova,
 Lawnchair, Smart Launcher, Action, Apex).
+
+## Credits
+
+The drawings are original. The lists of which app each icon themes were
+checked against the app filters of [Lawnicons](https://github.com/LawnchairLauncher/lawnicons)
+(Apache-2.0) and, for a few apps, [Arcticons](https://github.com/Arcticons-Team/Arcticons)
+(GPL-3.0). Set in Baloo 2 and Karla, both under the SIL Open Font License.
