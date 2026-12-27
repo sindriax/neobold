@@ -2,4 +2,12 @@
 <resources>
     <color name="ground">#FFB7A6EF</color>
     <color name="paper">#FBF4E2</color>
+    <color name="raised">#FFFDF6</color>
+    <color name="ink">#241C31</color>
+    <color name="ink_soft">#453A5E</color>
+    <color name="shadow">#6B4FD8</color>
+    <color name="tile_lavender">#D9CEF7</color>
+    <color name="tile_pink">#F6AED3</color>
+    <color name="tile_green">#B8DD6A</color>
+    <color name="tile_yellow">#FFD25E</color>
 </resources>

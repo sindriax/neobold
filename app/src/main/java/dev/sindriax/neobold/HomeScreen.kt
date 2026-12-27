@@ -44,6 +44,7 @@ fun HomeScreen(state: LauncherState?, catalog: Catalog?, open: (Tab) -> Unit) {
         state?.let { item { StatusCard(it) } }
         item { PhoneCard(catalog, open) }
         item { WallpaperCard(open) }
+        item { WidgetsCard() }
         item { Colophon() }
     }
 }
@@ -166,6 +167,32 @@ private fun WallpaperCard(open: (Tab) -> Unit) {
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 Wallpapers.featured.forEach { wall ->
                     WallpaperThumb(wall, Modifier.weight(1f).press(Role.Button) { open(Tab.Wallpapers) }, shadow = 3.dp)
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun WidgetsCard() {
+    val context = LocalContext.current
+    val canPin = remember { WidgetSetupActivity.canPin(context) }
+    BrutalCard(Modifier.fillMaxWidth(), color = Brutal.Raised) {
+        Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            BasicText(stringResource(R.string.widgets), Modifier.semantics { heading() }, style = Brutal.heading)
+            BasicText(stringResource(if (canPin) R.string.widgets_text else R.string.widgets_manual), style = Brutal.body)
+            if (canPin) {
+                WidgetKind.entries.chunked(2).forEach { pair ->
+                    Row(Modifier.fillMaxWidth().padding(end = 3.dp, bottom = 3.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                        pair.forEach { kind ->
+                            BrutalChip(
+                                stringResource(kind.label),
+                                selected = false,
+                                onClick = { context.startActivity(WidgetSetupActivity.pinIntent(context, kind)) },
+                                modifier = Modifier.weight(1f),
+                            )
+                        }
+                    }
                 }
             }
         }

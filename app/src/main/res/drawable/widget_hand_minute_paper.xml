@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:width="400dp"
+    android:height="400dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200"
+    tools:ignore="VectorRaster">
+    <path android:strokeColor="@color/raised" android:strokeWidth="7" android:strokeLineCap="round" android:pathData="M100,100L100,36" />
+    <path android:fillColor="@color/tile_pink" android:strokeColor="@color/raised" android:strokeWidth="4" android:pathData="M93,100a7,7 0 1,0 14,0a7,7 0 1,0 -14,0z" />
+</vector>
