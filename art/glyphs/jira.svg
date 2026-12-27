@@ -1,0 +1,5 @@
+<path d="M36 22l8 10M64 22l-8 10M26 50H12M74 50h14M28 66l-12 8M72 66l12 8" fill="none" stroke-width="4.500"/>
+<circle cx="50" cy="32" r="11" fill="@ink"/>
+<ellipse cx="50" cy="58" rx="22" ry="26" fill="@accent"/>
+<path d="M50 34v50" fill="none" stroke-width="4"/>
+<g fill="@paper" stroke="none"><circle cx="40" cy="54" r="4"/><circle cx="60" cy="54" r="4"/><circle cx="41" cy="70" r="3.500"/><circle cx="59" cy="70" r="3.500"/></g>

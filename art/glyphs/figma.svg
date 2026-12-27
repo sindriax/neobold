@@ -1,0 +1,7 @@
+<path d="M22 74c0-44 56-44 56 0" fill="none"/>
+<path d="M50 41h30M50 41H20" fill="none" stroke-width="3.500"/>
+<circle cx="18" cy="41" r="5" fill="#F24E1E" stroke-width="3.500"/>
+<circle cx="82" cy="41" r="5" fill="#1ABCFE" stroke-width="3.500"/>
+<rect x="43" y="34" width="14" height="14" fill="@accent" stroke-width="4"/>
+<rect x="15" y="67" width="14" height="14" fill="@paper" stroke-width="4"/>
+<rect x="71" y="67" width="14" height="14" fill="@extra" stroke-width="4"/>

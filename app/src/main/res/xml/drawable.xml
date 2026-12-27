@@ -469,4 +469,128 @@
     <item drawable="ic_tesla" name="Tesla" />
     <item drawable="ic_lime" name="Lime" />
     <item drawable="ic_osmand" name="OsmAnd" />
+    <item drawable="ic_imagin" name="imagin" />
+    <item drawable="ic_traderepublic" name="Trade Republic" />
+    <item drawable="ic_etoro" name="eToro" />
+    <item drawable="ic_kraken" name="Kraken" />
+    <item drawable="ic_cryptocom" name="Crypto.com" />
+    <item drawable="ic_metamask" name="MetaMask" />
+    <item drawable="ic_trustwallet" name="Trust Wallet" />
+    <item drawable="ic_bybit" name="Bybit" />
+    <item drawable="ic_chase" name="Chase" />
+    <item drawable="ic_bankofamerica" name="Bank of America" />
+    <item drawable="ic_capitalone" name="Capital One" />
+    <item drawable="ic_amex" name="American Express" />
+    <item drawable="ic_monzo" name="Monzo" />
+    <item drawable="ic_nubank" name="Nubank" />
+    <item drawable="ic_paytm" name="Paytm" />
+    <item drawable="ic_phonepe" name="PhonePe" />
+    <item drawable="ic_alipay" name="Alipay" />
+    <item drawable="ic_abanca" name="ABANCA" />
+    <item drawable="ic_unicaja" name="Unicaja" />
+    <item drawable="ic_tradingview" name="TradingView" />
+    <item drawable="ic_yahoofinance" name="Yahoo Finance" />
+    <item drawable="ic_coinmarketcap" name="CoinMarketCap" />
+    <item drawable="ic_bunq" name="bunq" />
+    <item drawable="ic_perplexity" name="Perplexity" />
+    <item drawable="ic_deepseek" name="DeepSeek" />
+    <item drawable="ic_grok" name="Grok" />
+    <item drawable="ic_lechat" name="Le Chat" />
+    <item drawable="ic_characterai" name="Character.AI" />
+    <item drawable="ic_suno" name="Suno" />
+    <item drawable="ic_asana" name="Asana" />
+    <item drawable="ic_jira" name="Jira" />
+    <item drawable="ic_clickup" name="ClickUp" />
+    <item drawable="ic_airtable" name="Airtable" />
+    <item drawable="ic_figma" name="Figma" />
+    <item drawable="ic_miro" name="Miro" />
+    <item drawable="ic_forest" name="Forest" />
+    <item drawable="ic_protondrive" name="Proton Drive" />
+    <item drawable="ic_protonpass" name="Proton Pass" />
+    <item drawable="ic_lastpass" name="LastPass" />
+    <item drawable="ic_dashlane" name="Dashlane" />
+    <item drawable="ic_mega" name="MEGA" />
+    <item drawable="ic_box" name="Box" />
+    <item drawable="ic_wetransfer" name="WeTransfer" />
+    <item drawable="ic_adobescan" name="Adobe Scan" />
+    <item drawable="ic_adobeexpress" name="Adobe Express" />
+    <item drawable="ic_inshot" name="InShot" />
+    <item drawable="ic_remini" name="Remini" />
+    <item drawable="ic_ifttt" name="IFTTT" />
+    <item drawable="ic_tasker" name="Tasker" />
+    <item drawable="ic_termux" name="Termux" />
+    <item drawable="ic_homeassistant" name="Home Assistant" />
+    <item drawable="ic_wireguard" name="WireGuard" />
+    <item drawable="ic_warp" name="1.1.1.1" />
+    <item drawable="ic_surfshark" name="Surfshark" />
+    <item drawable="ic_teamviewer" name="TeamViewer" />
+    <item drawable="ic_anydesk" name="AnyDesk" />
+    <item drawable="ic_speedtest" name="Speedtest" />
+    <item drawable="ic_fdroid" name="F-Droid" />
+    <item drawable="ic_torbrowser" name="Tor Browser" />
+    <item drawable="ic_vivaldi" name="Vivaldi" />
+    <item drawable="ic_gitlab" name="GitLab" />
+    <item drawable="ic_coursera" name="Coursera" />
+    <item drawable="ic_udemy" name="Udemy" />
+    <item drawable="ic_memrise" name="Memrise" />
+    <item drawable="ic_ankidroid" name="AnkiDroid" />
+    <item drawable="ic_wolframalpha" name="WolframAlpha" />
+    <item drawable="ic_geogebra" name="GeoGebra" />
+    <item drawable="ic_brainly" name="Brainly" />
+    <item drawable="ic_moodle" name="Moodle" />
+    <item drawable="ic_grammarly" name="Grammarly" />
+    <item drawable="ic_deepl" name="DeepL" />
+    <item drawable="ic_wordreference" name="WordReference" />
+    <item drawable="ic_nikerun" name="Nike Run Club" />
+    <item drawable="ic_adidasrunning" name="adidas Running" />
+    <item drawable="ic_peloton" name="Peloton" />
+    <item drawable="ic_zwift" name="Zwift" />
+    <item drawable="ic_oura" name="Oura" />
+    <item drawable="ic_zepp" name="Zepp" />
+    <item drawable="ic_mifitness" name="Mi Fitness" />
+    <item drawable="ic_sleepcycle" name="Sleep Cycle" />
+    <item drawable="ic_clue" name="Clue" />
+    <item drawable="ic_yazio" name="YAZIO" />
+    <item drawable="ic_daylio" name="Daylio" />
+    <item drawable="ic_finch" name="Finch" />
+    <item drawable="ic_yuka" name="Yuka" />
+    <item drawable="ic_fortnite" name="Fortnite" />
+    <item drawable="ic_stardew" name="Stardew Valley" />
+    <item drawable="ic_starrail" name="Honkai: Star Rail" />
+    <item drawable="ic_zzz" name="Zenless Zone Zero" />
+    <item drawable="ic_pokemonunite" name="Pokémon UNITE" />
+    <item drawable="ic_pokemonsleep" name="Pokémon Sleep" />
+    <item drawable="ic_mariokart" name="Mario Kart Tour" />
+    <item drawable="ic_mariorun" name="Super Mario Run" />
+    <item drawable="ic_eafc" name="EA SPORTS FC" />
+    <item drawable="ic_efootball" name="eFootball" />
+    <item drawable="ic_geometrydash" name="Geometry Dash" />
+    <item drawable="ic_angrybirds" name="Angry Birds 2" />
+    <item drawable="ic_fruitninja" name="Fruit Ninja" />
+    <item drawable="ic_cuttherope" name="Cut the Rope" />
+    <item drawable="ic_g2048" name="2048" />
+    <item drawable="ic_uno" name="UNO!" />
+    <item drawable="ic_ludoking" name="Ludo King" />
+    <item drawable="ic_gardenscapes" name="Gardenscapes" />
+    <item drawable="ic_blockblast" name="Block Blast!" />
+    <item drawable="ic_tetris" name="Tetris" />
+    <item drawable="ic_crossyroad" name="Crossy Road" />
+    <item drawable="ic_monumentvalley" name="Monument Valley" />
+    <item drawable="ic_stumbleguys" name="Stumble Guys" />
+    <item drawable="ic_terraria" name="Terraria" />
+    <item drawable="ic_balatro" name="Balatro" />
+    <item drawable="ic_marvelsnap" name="MARVEL SNAP" />
+    <item drawable="ic_hearthstone" name="Hearthstone" />
+    <item drawable="ic_lichess" name="Lichess" />
+    <item drawable="ic_epicgames" name="Epic Games" />
+    <item drawable="ic_retroarch" name="RetroArch" />
+    <item drawable="ic_nintendomusic" name="Nintendo Music" />
+    <item drawable="ic_poweramp" name="Poweramp" />
+    <item drawable="ic_swiftkey" name="SwiftKey" />
+    <item drawable="ic_notebooklm" name="NotebookLM" />
+    <item drawable="ic_authy" name="Authy" />
+    <item drawable="ic_investing" name="Investing.com" />
+    <item drawable="ic_okcupid" name="OkCupid" />
+    <item drawable="ic_whoop" name="WHOOP" />
+    <item drawable="ic_calendly" name="Calendly" />
 </resources>

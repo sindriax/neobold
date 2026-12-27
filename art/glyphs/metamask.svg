@@ -1,0 +1,3 @@
+<path d="M14 18l28 20h16l28-20-8 32 6 16-24 20H40L16 66l6-16z" fill="@accent"/>
+<path d="M42 38l-6 22 14 10 14-10-6-22z" fill="@paper" stroke-width="3.500"/>
+<g fill="@ink" stroke="none"><circle cx="34" cy="54" r="3.500"/><circle cx="66" cy="54" r="3.500"/></g>

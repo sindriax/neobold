@@ -1,0 +1,4 @@
+<path d="M30 18h30l16 16v42a6 6 0 0 1-6 6H30a6 6 0 0 1-6-6V24a6 6 0 0 1 6-6z" fill="@paper"/>
+<path d="M60 18v10a6 6 0 0 0 6 6h10z" fill="@accent"/>
+<path d="M14 56h72" fill="none" stroke-width="11.0"/>
+<path d="M14 56h72" fill="none" stroke="@accent" stroke-width="5.5"/>
