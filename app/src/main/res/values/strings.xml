@@ -30,7 +30,6 @@
         <item quantity="other">Request icons for the other %1$d apps</item>
     </plurals>
     <string name="colophon">Neo Bold %1$s. Set in Baloo 2 and Karla, both under the SIL Open Font License.</string>
-    <string name="source">Source on GitHub</string>
 
     <string name="icons_title">Icons</string>
     <string name="icons_subtitle">%1$d in the pack, %2$d on your phone.</string>
@@ -47,22 +46,21 @@
     <string name="icon_not_installed">No app on your phone uses this one yet.</string>
 
     <string name="request_title">Request icons</string>
-    <string name="request_text">Pick the apps you want drawn. They reach the maker through GitHub or by email.</string>
+    <string name="request_text">Pick the apps you want drawn. They reach the maker by email.</string>
     <string name="request_all_themed_title">Nothing to request</string>
     <string name="request_all_themed">Every app on your phone already has an icon.</string>
     <string name="select_all">Select all</string>
     <string name="select_none">Clear all</string>
     <string name="selected_count">%1$d of %2$d selected</string>
     <string name="request_pick_first">Pick an app to request</string>
-    <plurals name="request_github">
-        <item quantity="one">Request %1$d icon on GitHub</item>
-        <item quantity="other">Request %1$d icons on GitHub</item>
+    <plurals name="request_send">
+        <item quantity="one">Request %1$d icon by email</item>
+        <item quantity="other">Request %1$d icons by email</item>
     </plurals>
-    <string name="request_email">Send by email instead</string>
 
     <string name="wallpapers">Wallpapers</string>
     <string name="wallpapers_title">Wallpapers</string>
-    <string name="wallpapers_subtitle">Six to go with the icons.</string>
+    <string name="wallpapers_subtitle">%1$d to go with the icons.</string>
     <string name="wallpaper_where">Where should it go?</string>
     <string name="wallpaper_setting">Setting it…</string>
     <string name="wp_home">Home screen</string>
@@ -70,6 +68,37 @@
     <string name="wp_both">Both</string>
     <string name="wallpaper_set">Wallpaper set</string>
     <string name="wallpaper_failed">Couldn\'t set the wallpaper</string>
+    <string name="walls_scenes">Scenes</string>
+    <string name="walls_noir">After dark</string>
+    <string name="walls_shapes">Shapes</string>
+    <string name="walls_classics">Classics</string>
+    <string name="wall_crossing">Crossing</string>
+    <string name="wall_night_shop">Night Shop</string>
+    <string name="wall_rooftops">Rooftops</string>
+    <string name="wall_mountain">Mountain</string>
+    <string name="wall_poolside">Poolside</string>
+    <string name="wall_coast_road">Coast Road</string>
+    <string name="wall_gate">Gate</string>
+    <string name="wall_saigon_day">Saigon Day</string>
+    <string name="wall_saigon_night">Saigon Night</string>
+    <string name="wall_noir_vending">Vending</string>
+    <string name="wall_noir_ramen">Ramen</string>
+    <string name="wall_noir_last_bus">Last Bus</string>
+    <string name="wall_noir_lighthouse">Lighthouse</string>
+    <string name="wall_noir_overlook">Overlook</string>
+    <string name="wall_noir_big_wheel">Big Wheel</string>
+    <string name="wall_noir_last_train">Last Train</string>
+    <string name="wall_noir_green_light">Green Light</string>
+    <string name="wall_noir_phone_booth">Phone Booth</string>
+    <string name="wall_noir_cable_car">Cable Car</string>
+    <string name="wall_noir_still_awake">Still Awake</string>
+    <string name="wall_warp">Warp</string>
+    <string name="wall_warp_dark">Warp Dark</string>
+    <string name="wall_warp_neon">Warp Neon</string>
+    <string name="wall_warp_dusk">Warp Dusk</string>
+    <string name="wall_warp_deep">Warp Deep</string>
+    <string name="wall_glyphs">Glyphs</string>
+    <string name="wall_grid_room">Grid Room</string>
     <string name="wall_dots">Dots</string>
     <string name="wall_paper">Paper</string>
     <string name="wall_candy">Candy</string>

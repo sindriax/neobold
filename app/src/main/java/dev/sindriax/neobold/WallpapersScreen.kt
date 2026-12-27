@@ -16,6 +16,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.grid.GridCells
+import androidx.compose.foundation.lazy.grid.GridItemSpan
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -29,6 +30,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.FilterQuality
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
@@ -38,6 +40,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.Dispatchers
@@ -54,24 +57,29 @@ fun WallpapersScreen(catalog: Catalog?) {
         catalog?.let { (it.onThisPhone + it.icons).distinctBy { icon -> icon.drawable }.take(4) }.orEmpty()
     }
     Column(Modifier.fillMaxSize().padding(horizontal = 20.dp)) {
-        ScreenTitle(stringResource(R.string.wallpapers_title), stringResource(R.string.wallpapers_subtitle))
+        ScreenTitle(stringResource(R.string.wallpapers_title), stringResource(R.string.wallpapers_subtitle, Wallpapers.all.size))
         LazyVerticalGrid(
             columns = GridCells.Fixed(3),
             contentPadding = PaddingValues(top = 2.dp, bottom = 24.dp, end = 5.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp),
             horizontalArrangement = Arrangement.spacedBy(14.dp),
         ) {
-            items(Wallpapers.all, key = { it.key }) { wall ->
-                Column(Modifier.press(Role.Button) { picked = wall }, verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    WallpaperThumb(wall, Modifier.fillMaxWidth()) {
-                        Row(
-                            Modifier.align(Alignment.BottomCenter).fillMaxWidth().padding(horizontal = 7.dp, vertical = 9.dp),
-                            horizontalArrangement = Arrangement.spacedBy(2.dp),
-                        ) {
-                            dock.forEach { Image(painterResource(it.resId), null, Modifier.weight(1f).aspectRatio(1f)) }
+            Wallpapers.sets.forEach { set ->
+                item(key = set.title, span = { GridItemSpan(maxLineSpan) }) {
+                    BasicText(stringResource(set.title), Modifier.padding(top = 6.dp).semantics { heading() }, style = Brutal.heading)
+                }
+                items(set.walls, key = { it.key }) { wall ->
+                    Column(Modifier.press(Role.Button) { picked = wall }, verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        WallpaperThumb(wall, Modifier.fillMaxWidth()) {
+                            Row(
+                                Modifier.align(Alignment.BottomCenter).fillMaxWidth().padding(horizontal = 7.dp, vertical = 9.dp),
+                                horizontalArrangement = Arrangement.spacedBy(2.dp),
+                            ) {
+                                dock.forEach { Image(painterResource(it.resId), null, Modifier.weight(1f).aspectRatio(1f)) }
+                            }
                         }
+                        BasicText(stringResource(wall.label), style = Brutal.label, maxLines = 1, overflow = TextOverflow.Ellipsis)
                     }
-                    BasicText(stringResource(wall.label), style = Brutal.label)
                 }
             }
         }
@@ -130,7 +138,15 @@ fun WallpaperThumb(
             .clip(shape)
             .border(2.5.dp, Brutal.Ink, shape),
     ) {
-        thumb?.let { Image(it, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop) }
+        thumb?.let {
+            Image(
+                it, null, Modifier.fillMaxSize(),
+                // Pixel art is cropped from the top like the wallpaper itself, and never smoothed.
+                alignment = if (wall.pixel) Alignment.BottomCenter else Alignment.Center,
+                contentScale = ContentScale.Crop,
+                filterQuality = if (wall.pixel) FilterQuality.None else FilterQuality.Low,
+            )
+        }
         overlay()
     }
 }

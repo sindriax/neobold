@@ -32,7 +32,6 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
-import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 
@@ -99,24 +98,13 @@ fun RequestScreen(catalog: Catalog?, preselect: Set<String>) {
                 }
             }
         }
-        Column(Modifier.fillMaxWidth().padding(top = 4.dp, bottom = 4.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-            val refs = picked.map { AppRef(it.label, it.component) }
-            BrutalButton(
-                if (refs.isEmpty()) stringResource(R.string.request_pick_first)
-                else pluralStringResource(R.plurals.request_github, refs.size, refs.size),
-                { Requests.openGithub(context, refs) },
-                enabled = refs.isNotEmpty(),
-            )
-            if (refs.isNotEmpty()) {
-                BasicText(
-                    stringResource(R.string.request_email),
-                    Modifier
-                        .align(Alignment.CenterHorizontally)
-                        .press(Role.Button) { Requests.sendEmail(context, refs) }
-                        .padding(horizontal = 16.dp, vertical = 10.dp),
-                    style = Brutal.label.copy(textDecoration = TextDecoration.Underline),
-                )
-            }
-        }
+        val refs = picked.map { AppRef(it.label, it.component) }
+        BrutalButton(
+            if (refs.isEmpty()) stringResource(R.string.request_pick_first)
+            else pluralStringResource(R.plurals.request_send, refs.size, refs.size),
+            { Requests.sendEmail(context, refs) },
+            Modifier.padding(top = 4.dp, bottom = 12.dp),
+            enabled = refs.isNotEmpty(),
+        )
     }
 }
