@@ -1,6 +1,7 @@
 package dev.sindriax.neobold
 
 import android.content.Context
+import android.content.Intent
 import android.widget.Toast
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
@@ -33,6 +34,9 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.unit.dp
+import androidx.core.net.toUri
+
+private const val SOURCE = "https://github.com/sindriax/neobold"
 
 @Composable
 fun HomeScreen(state: LauncherState?, catalog: Catalog?, onHelp: () -> Unit, open: (Tab) -> Unit) {
@@ -208,7 +212,14 @@ private fun Colophon() {
     val version = remember {
         runCatching { context.packageManager.getPackageInfo(context.packageName, 0).versionName }.getOrNull().orEmpty()
     }
-    Column(Modifier.fillMaxWidth().padding(top = 4.dp, bottom = 8.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+    Column(Modifier.fillMaxWidth().padding(top = 4.dp), horizontalAlignment = Alignment.CenterHorizontally) {
         BasicText(stringResource(R.string.colophon, version), style = Brutal.small.copy(textAlign = TextAlign.Center))
+        BasicText(
+            stringResource(R.string.source),
+            Modifier
+                .press(Role.Button) { runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, SOURCE.toUri())) } }
+                .padding(vertical = 12.dp),
+            style = Brutal.label.copy(fontSize = Brutal.small.fontSize, textDecoration = TextDecoration.Underline),
+        )
     }
 }

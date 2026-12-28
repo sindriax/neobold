@@ -30,6 +30,7 @@
         <item quantity="other">Request icons for the other %1$d apps</item>
     </plurals>
     <string name="colophon">Neo Bold %1$s. Set in Baloo 2 and Karla, both under the SIL Open Font License.</string>
+    <string name="source">Source on GitHub</string>
 
     <string name="icons_title">Icons</string>
     <string name="icons_subtitle">%1$d in the pack, %2$d on your phone.</string>

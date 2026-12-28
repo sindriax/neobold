@@ -4,6 +4,8 @@ A pastel icon pack for Android: chunky tiles, thick ink outlines and hard
 shadows. Every app gets a small drawing of its own instead of a logo: a
 cassette for Bandcamp, a jellyfish for Jellyfin, a whale for DeepSeek.
 
+[**Download the latest APK**](../../releases/latest)
+
 <p align="center">
   <img src="screenshots/home.png" width="200" alt="A home screen with Neo Bold icons, widgets and a pixel-art wallpaper" />
   <img src="screenshots/app.png" width="200" alt="The Home tab" />
