@@ -3,6 +3,7 @@
     android:configure="dev.sindriax.neobold.WidgetSetupActivity"
     android:description="@string/widget_calendar_about"
     android:initialLayout="@layout/widget_calendar"
+    android:previewLayout="@layout/widget_calendar_preview"
     android:minHeight="180dp"
     android:minResizeHeight="150dp"
     android:minResizeWidth="150dp"

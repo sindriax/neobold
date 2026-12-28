@@ -1,22 +1,16 @@
 package dev.sindriax.neobold
 
 import androidx.compose.foundation.Image
-import androidx.compose.foundation.background
-import androidx.compose.foundation.border
-import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.defaultMinSize
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.selection.toggleable
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicText
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -27,11 +21,9 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 
@@ -71,28 +63,7 @@ fun RequestScreen(catalog: Catalog?, preselect: Set<String>) {
             verticalArrangement = Arrangement.spacedBy(10.dp),
         ) {
             items(apps, key = { it.component }) { app ->
-                val on = app.component in chosen
-                val shape = RoundedCornerShape(16.dp)
-                Row(
-                    Modifier
-                        .fillMaxWidth()
-                        .hardShadow(3.dp, 16.dp)
-                        .background(if (on) Brutal.Paper else Brutal.Raised, shape)
-                        .border(2.5.dp, Brutal.Ink, shape)
-                        .clip(shape)
-                        .toggleable(
-                            value = on,
-                            interactionSource = remember { MutableInteractionSource() },
-                            indication = null,
-                            role = Role.Checkbox,
-                            onValueChange = { chosen = if (it) chosen + app.component else chosen - app.component },
-                        )
-                        .defaultMinSize(minHeight = 60.dp)
-                        .padding(horizontal = 14.dp, vertical = 10.dp),
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(14.dp),
-                ) {
-                    BrutalCheck(on)
+                BrutalToggleRow(app.component in chosen, { chosen = if (it) chosen + app.component else chosen - app.component }) {
                     Image(app.icon, null, Modifier.size(38.dp))
                     BasicText(app.label, style = Brutal.body, maxLines = 1, overflow = TextOverflow.Ellipsis)
                 }
