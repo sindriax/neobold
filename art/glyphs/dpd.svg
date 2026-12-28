@@ -1,0 +1,5 @@
+<path d="M56 42h18l14 16v16H56z" fill="@paper"/>
+<rect x="8" y="30" width="50" height="44" rx="6" fill="@accent"/>
+<path d="M66 50h7l7 8H66z" fill="@accent" stroke-width="3.500"/>
+<g fill="@ink"><circle cx="26" cy="76" r="8"/><circle cx="72" cy="76" r="8"/></g>
+<g fill="@paper" stroke="none"><circle cx="26" cy="76" r="3"/><circle cx="72" cy="76" r="3"/></g>

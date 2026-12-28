@@ -1,0 +1,2 @@
+<path d="M12 38c13-8 26-4 38 5 12-9 25-13 38-5-2 22-12 32-25 32-6 0-10-6-13-13-3 7-7 13-13 13-13 0-23-10-25-32z" fill="@accent"/>
+<g fill="@paper" stroke-width="3.500"><ellipse cx="32" cy="48" rx="9" ry="6" transform="rotate(12 32 48)"/><ellipse cx="68" cy="48" rx="9" ry="6" transform="rotate(-12 68 48)"/></g>

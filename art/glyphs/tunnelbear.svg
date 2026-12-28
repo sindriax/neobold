@@ -1,0 +1,6 @@
+<circle cx="32" cy="34" r="9" fill="@accent"/>
+<circle cx="68" cy="34" r="9" fill="@accent"/>
+<path d="M24 68V52a26 26 0 0 1 52 0v16z" fill="@accent"/>
+<g fill="@ink" stroke="none"><circle cx="41" cy="50" r="3.500"/><circle cx="59" cy="50" r="3.500"/><ellipse cx="50" cy="59" rx="4" ry="3"/></g>
+<ellipse cx="50" cy="70" rx="38" ry="13" fill="@ink"/>
+<path d="M24 68a26 9 0 0 0 52 0" fill="none" stroke="@accent" stroke-width="0"/>
