@@ -7,7 +7,9 @@ import android.appwidget.AppWidgetProvider
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
+import android.os.Build
 import android.provider.AlarmClock
+import android.view.View
 import android.widget.RemoteViews
 import androidx.core.content.ContextCompat
 import androidx.core.content.edit
@@ -35,9 +37,10 @@ enum class WidgetKind(val provider: Class<out NeoWidget>, val label: Int) {
     Analog(AnalogWidget::class.java, R.string.widget_analog),
     Greeting(GreetingWidget::class.java, R.string.widget_greeting),
     Calendar(CalendarWidget::class.java, R.string.widget_calendar),
+    Shortcuts(ShortcutsWidget::class.java, R.string.widget_shortcuts),
 }
 
-/** Which look each placed widget wears. */
+/** Which look each placed widget wears, and which apps a shortcuts widget lists. */
 object WidgetLooks {
 
     private fun prefs(context: Context) = context.getSharedPreferences("widgets", Context.MODE_PRIVATE)
@@ -49,31 +52,24 @@ object WidgetLooks {
 
     fun set(context: Context, id: Int, look: WidgetLook) = prefs(context).edit { putString("look_$id", look.name) }
 
-    fun forget(context: Context, ids: IntArray) = prefs(context).edit { ids.forEach { remove("look_$it") } }
+    fun forget(context: Context, ids: IntArray) = prefs(context).edit { ids.forEach { remove("look_$it").remove("apps_$it") } }
 
-    /** A look picked in the app, before the launcher has given the new widget an id. */
-    fun setPending(context: Context, kind: WidgetKind, look: WidgetLook) =
-        prefs(context).edit { putString("pending_${kind.name}", look.name) }
+    /** Launcher activities as flattened component names, in the order they were picked. */
+    fun apps(context: Context, id: Int): List<String> = prefs(context).getString("apps_$id", null)?.lines()?.filter { it.isNotEmpty() }.orEmpty()
 
-    fun claimPending(context: Context, provider: Class<*>, id: Int) {
-        val kind = WidgetKind.entries.firstOrNull { it.provider == provider } ?: return
-        val pending = read(context, "pending_${kind.name}") ?: return
-        if (read(context, "look_$id") == null) set(context, id, pending)
-        prefs(context).edit { remove("pending_${kind.name}") }
-    }
+    fun setApps(context: Context, id: Int, apps: List<String>) = prefs(context).edit { putString("apps_$id", apps.joinToString("\n")) }
 }
 
 abstract class NeoWidget : AppWidgetProvider() {
 
-    protected abstract fun render(context: Context, look: WidgetLook): RemoteViews
+    protected abstract fun render(context: Context, id: Int, look: WidgetLook): RemoteViews
 
     /** When the content next goes stale, or null for a widget that keeps itself current. */
     protected open fun nextChange(now: Calendar): Long? = null
 
     override fun onUpdate(context: Context, manager: AppWidgetManager, ids: IntArray) {
         ids.forEach { id ->
-            WidgetLooks.claimPending(context, javaClass, id)
-            manager.updateAppWidget(id, render(context, WidgetLooks.of(context, id)))
+            manager.updateAppWidget(id, render(context, id, WidgetLooks.of(context, id)))
         }
         nextChange(Calendar.getInstance())?.let { alarms(context).set(AlarmManager.RTC, it, tick(context)) }
     }
@@ -81,6 +77,17 @@ abstract class NeoWidget : AppWidgetProvider() {
     override fun onReceive(context: Context, intent: Intent) {
         super.onReceive(context, intent)
         if (intent.action in STALE) refresh(context, javaClass)
+        if (intent.action == ACTION_PINNED) dress(context, intent)
+    }
+
+    /** The launcher has placed a widget the app asked for: give it the look, and the apps, picked beforehand. */
+    private fun dress(context: Context, intent: Intent) {
+        val id = intent.getIntExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, AppWidgetManager.INVALID_APPWIDGET_ID)
+        val look = WidgetLook.entries.firstOrNull { it.name == intent.getStringExtra(EXTRA_LOOK) }
+        if (id == AppWidgetManager.INVALID_APPWIDGET_ID || look == null) return
+        WidgetLooks.set(context, id, look)
+        intent.getStringArrayListExtra(EXTRA_APPS)?.let { WidgetLooks.setApps(context, id, it) }
+        refresh(context, javaClass, intArrayOf(id))
     }
 
     override fun onDeleted(context: Context, ids: IntArray) = WidgetLooks.forget(context, ids)
@@ -108,6 +115,19 @@ abstract class NeoWidget : AppWidgetProvider() {
 
     companion object {
         private const val ACTION_TICK = "dev.sindriax.neobold.widget.TICK"
+        private const val ACTION_PINNED = "dev.sindriax.neobold.widget.PINNED"
+        private const val EXTRA_LOOK = "look"
+        private const val EXTRA_APPS = "apps"
+
+        /** What the launcher sends back once a requested widget is on the home screen; it adds the new widget's id. */
+        fun pinned(context: Context, kind: WidgetKind, look: WidgetLook, apps: List<String>): PendingIntent {
+            val intent = Intent(context, kind.provider).setAction(ACTION_PINNED)
+                .putExtra(EXTRA_LOOK, look.name)
+                .putStringArrayListExtra(EXTRA_APPS, ArrayList(apps))
+            // The id is filled in by the launcher, so this one cannot be immutable.
+            val mutable = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) PendingIntent.FLAG_MUTABLE else 0
+            return PendingIntent.getBroadcast(context, kind.ordinal, intent, mutable or PendingIntent.FLAG_UPDATE_CURRENT)
+        }
         private val STALE = setOf(ACTION_TICK, Intent.ACTION_TIME_CHANGED, Intent.ACTION_TIMEZONE_CHANGED, Intent.ACTION_LOCALE_CHANGED)
 
         val calendarApp: Intent get() = Intent.makeMainSelectorActivity(Intent.ACTION_MAIN, Intent.CATEGORY_APP_CALENDAR)
@@ -126,7 +146,7 @@ abstract class NeoWidget : AppWidgetProvider() {
 
 /** The time and the date. Both are TextClocks, so the launcher keeps them ticking. */
 class ClockWidget : NeoWidget() {
-    override fun render(context: Context, look: WidgetLook) = RemoteViews(context.packageName, R.layout.widget_clock).apply {
+    override fun render(context: Context, id: Int, look: WidgetLook) = RemoteViews(context.packageName, R.layout.widget_clock).apply {
         wear(context, look, R.id.widget_time, R.id.widget_date)
         opens(context, Intent(AlarmClock.ACTION_SHOW_ALARMS))
     }
@@ -137,7 +157,7 @@ class ClockWidget : NeoWidget() {
  * It only ever shrinks its dial to fit, so the drawables are sized larger than any widget.
  */
 class AnalogWidget : NeoWidget() {
-    override fun render(context: Context, look: WidgetLook) = RemoteViews(context.packageName, look.analog).apply {
+    override fun render(context: Context, id: Int, look: WidgetLook) = RemoteViews(context.packageName, look.analog).apply {
         opens(context, Intent(AlarmClock.ACTION_SHOW_ALARMS))
     }
 }
@@ -146,7 +166,7 @@ class GreetingWidget : NeoWidget() {
 
     override fun nextChange(now: Calendar) = WidgetTime.nextTurn(now)
 
-    override fun render(context: Context, look: WidgetLook): RemoteViews {
+    override fun render(context: Context, id: Int, look: WidgetLook): RemoteViews {
         val now = Calendar.getInstance()
         val hello = when (WidgetTime.dayPart(now[Calendar.HOUR_OF_DAY])) {
             DayPart.Morning -> R.string.greet_morning
@@ -168,7 +188,7 @@ class CalendarWidget : NeoWidget() {
 
     override fun nextChange(now: Calendar) = WidgetTime.nextMidnight(now)
 
-    override fun render(context: Context, look: WidgetLook): RemoteViews {
+    override fun render(context: Context, id: Int, look: WidgetLook): RemoteViews {
         val locale = locale(context)
         val now = Calendar.getInstance(locale)
         val today = now[Calendar.DAY_OF_MONTH]
@@ -205,5 +225,38 @@ class CalendarWidget : NeoWidget() {
         val DAYS = intArrayOf(
             R.id.widget_d0, R.id.widget_d1, R.id.widget_d2, R.id.widget_d3, R.id.widget_d4, R.id.widget_d5, R.id.widget_d6,
         )
+    }
+}
+
+/** A short list of apps, by name. Each row opens its app. */
+class ShortcutsWidget : NeoWidget() {
+
+    override fun render(context: Context, id: Int, look: WidgetLook) = RemoteViews(context.packageName, R.layout.widget_shortcuts).apply {
+        setInt(R.id.widget_root, "setBackgroundResource", look.background)
+        val pm = context.packageManager
+        val apps = WidgetLooks.apps(context, id).mapNotNull { name ->
+            val component = ComponentName.unflattenFromString(name) ?: return@mapNotNull null
+            runCatching { pm.getActivityInfo(component, 0).loadLabel(pm).toString() }.getOrNull()?.let { component to it }
+        }
+        ROWS.forEachIndexed { i, row ->
+            val app = apps.getOrNull(i)
+            setViewVisibility(row, if (app == null && (i > 0 || apps.isNotEmpty())) View.GONE else View.VISIBLE)
+            setTextColor(row, ContextCompat.getColor(context, look.text))
+            // With nothing picked, the first row asks for it and opens the setup screen.
+            setTextViewText(row, app?.second ?: context.getString(R.string.shortcuts_empty))
+            val intent = app?.let { Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER).setComponent(it.first) }
+                ?: Intent(context, WidgetSetupActivity::class.java).putExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, id)
+            setOnClickPendingIntent(
+                row,
+                PendingIntent.getActivity(
+                    context, id * ROWS.size + i, intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
+                    PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
+                ),
+            )
+        }
+    }
+
+    companion object {
+        val ROWS = intArrayOf(R.id.widget_s0, R.id.widget_s1, R.id.widget_s2, R.id.widget_s3)
     }
 }

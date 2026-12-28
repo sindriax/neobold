@@ -142,6 +142,19 @@
                 android:resource="@xml/widget_calendar_info" />
         </receiver>
 
+        <receiver
+            android:name=".ShortcutsWidget"
+            android:exported="true"
+            android:label="@string/widget_shortcuts">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="android.intent.action.LOCALE_CHANGED" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_shortcuts_info" />
+        </receiver>
+
         <meta-data
             android:name="org.adw.launcher.resource"
             android:resource="@xml/drawable" />

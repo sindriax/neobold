@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    style="@style/WidgetTile"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/widget_s0"
+        style="@style/WidgetBig"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:autoSizeMaxTextSize="30sp"
+        android:autoSizeMinTextSize="12sp"
+        android:autoSizeTextType="uniform"
+        android:ellipsize="end"
+        android:gravity="center_vertical|start"
+        android:text="@string/shortcut_sample_1"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/widget_s1"
+        style="@style/WidgetBig"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:autoSizeMaxTextSize="30sp"
+        android:autoSizeMinTextSize="12sp"
+        android:autoSizeTextType="uniform"
+        android:ellipsize="end"
+        android:gravity="center_vertical|start"
+        android:text="@string/shortcut_sample_2"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/widget_s2"
+        style="@style/WidgetBig"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:autoSizeMaxTextSize="30sp"
+        android:autoSizeMinTextSize="12sp"
+        android:autoSizeTextType="uniform"
+        android:ellipsize="end"
+        android:gravity="center_vertical|start"
+        android:text="@string/shortcut_sample_3"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/widget_s3"
+        style="@style/WidgetBig"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:autoSizeMaxTextSize="30sp"
+        android:autoSizeMinTextSize="12sp"
+        android:autoSizeTextType="uniform"
+        android:ellipsize="end"
+        android:gravity="center_vertical|start"
+        android:visibility="gone"
+        android:textSize="20sp" />
+</LinearLayout>
