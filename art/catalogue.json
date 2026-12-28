@@ -3,6 +3,7 @@
     {
       "drawable": "ic_neobold",
       "label": "Neo Bold",
+      "category": "system",
       "glyph": "neobold",
       "tile": "#FBF4E2",
       "accent": "#F09A5E",
@@ -13,6 +14,7 @@
     {
       "drawable": "ic_phone",
       "label": "Phone",
+      "category": "system",
       "glyph": "phone",
       "tile": "#C9EF8F",
       "accent": "#FFFDF6",
@@ -279,6 +281,7 @@
     {
       "drawable": "ic_messages",
       "label": "Messages",
+      "category": "system",
       "glyph": "messages",
       "tile": "#A9B8FF",
       "accent": "#5A6FE0",
@@ -380,6 +383,7 @@
     {
       "drawable": "ic_camera",
       "label": "Camera",
+      "category": "system",
       "glyph": "camera",
       "tile": "#D6D3E0",
       "accent": "#6E8FD8",
@@ -593,6 +597,7 @@
     {
       "drawable": "ic_photos",
       "label": "Photos",
+      "category": "system",
       "glyph": "photos",
       "tile": "#FFD9A0",
       "accent": "#FFB13D",
@@ -668,6 +673,7 @@
     {
       "drawable": "ic_chrome",
       "label": "Chrome",
+      "category": "google",
       "glyph": "chrome",
       "tile": "#FFE27A",
       "accent": "#FFFDF6",
@@ -679,6 +685,7 @@
     {
       "drawable": "ic_whatsapp",
       "label": "WhatsApp",
+      "category": "social",
       "glyph": "whatsapp",
       "tile": "#6FE38F",
       "accent": "#FFFDF6",
@@ -826,6 +833,7 @@
     {
       "drawable": "ic_instagram",
       "label": "Instagram",
+      "category": "social",
       "glyph": "instagram",
       "tile": "#E9A6F0",
       "accent": "#FFB877",
@@ -851,6 +859,7 @@
     {
       "drawable": "ic_youtube",
       "label": "YouTube",
+      "category": "media",
       "glyph": "youtube",
       "tile": "#FF8A80",
       "accent": "#FF4F45",
@@ -869,6 +878,7 @@
     {
       "drawable": "ic_spotify",
       "label": "Spotify",
+      "category": "media",
       "glyph": "spotify",
       "tile": "#3A3150",
       "accent": "#6FE3A0",
@@ -894,6 +904,7 @@
     {
       "drawable": "ic_mail",
       "label": "Gmail",
+      "category": "system",
       "glyph": "mail",
       "tile": "#FBF4E2",
       "accent": "#FF9A8F",
@@ -928,6 +939,7 @@
     {
       "drawable": "ic_settings",
       "label": "Settings",
+      "category": "system",
       "glyph": "settings",
       "tile": "#C3CAD6",
       "accent": "#8E9BB0",
@@ -1051,6 +1063,7 @@
     {
       "drawable": "ic_playstore",
       "label": "Play Store",
+      "category": "google",
       "glyph": "playstore",
       "tile": "#B6F0C8",
       "accent": "#3DB4F2",
@@ -1067,6 +1080,7 @@
     {
       "drawable": "ic_contact",
       "label": "Contacts",
+      "category": "system",
       "glyph": "contact",
       "tile": "#8FD0F2",
       "accent": "#5A6FE0",
@@ -1259,6 +1273,7 @@
     {
       "drawable": "ic_clock",
       "label": "Clock",
+      "category": "system",
       "glyph": "clock",
       "tile": "#D8C8FF",
       "accent": "#9A7CF0",
@@ -1370,6 +1385,7 @@
     {
       "drawable": "ic_calendar",
       "label": "Calendar",
+      "category": "system",
       "glyph": "calendar",
       "tile": "#FFB3C7",
       "accent": "#FF6F8F",
@@ -1403,6 +1419,7 @@
     {
       "drawable": "ic_calculator",
       "label": "Calculator",
+      "category": "system",
       "glyph": "calculator",
       "tile": "#FFB877",
       "accent": "#B8DD6A",
@@ -1545,6 +1562,7 @@
     {
       "drawable": "ic_maps",
       "label": "Maps",
+      "category": "google",
       "glyph": "maps",
       "tile": "#86DCC8",
       "accent": "#FF6F61",
@@ -1564,6 +1582,7 @@
     {
       "drawable": "ic_weather",
       "label": "Weather",
+      "category": "system",
       "glyph": "weather",
       "tile": "#A3DCFF",
       "accent": "#FFD25E",
@@ -1578,6 +1597,7 @@
     {
       "drawable": "ic_telegram",
       "label": "Telegram",
+      "category": "social",
       "glyph": "telegram",
       "tile": "#7CCBF4",
       "accent": "#FFFDF6",
@@ -1654,6 +1674,7 @@
     {
       "drawable": "ic_discord",
       "label": "Discord",
+      "category": "social",
       "glyph": "discord",
       "tile": "#B4A8FF",
       "accent": "#5865F2",
@@ -1704,6 +1725,7 @@
     {
       "drawable": "ic_reddit",
       "label": "Reddit",
+      "category": "social",
       "glyph": "reddit",
       "tile": "#FFB27A",
       "accent": "#FF5A2E",
@@ -1737,6 +1759,7 @@
     {
       "drawable": "ic_linkedin",
       "label": "LinkedIn",
+      "category": "social",
       "glyph": "linkedin",
       "tile": "#8FB8F5",
       "accent": "#2D6FD6",
@@ -1771,6 +1794,7 @@
     {
       "drawable": "ic_x",
       "label": "X",
+      "category": "social",
       "glyph": "x",
       "tile": "#4A4560",
       "accent": "#FFFDF6",
@@ -1805,6 +1829,7 @@
     {
       "drawable": "ic_netflix",
       "label": "Netflix",
+      "category": "media",
       "glyph": "netflix",
       "tile": "#3B2A3F",
       "accent": "#FF4F58",
@@ -1821,6 +1846,7 @@
     {
       "drawable": "ic_tiktok",
       "label": "TikTok",
+      "category": "social",
       "glyph": "tiktok",
       "tile": "#7FE5E0",
       "accent": "#FF5C8A",
@@ -1841,6 +1867,7 @@
     {
       "drawable": "ic_slack",
       "label": "Slack",
+      "category": "work",
       "glyph": "slack",
       "tile": "#E9C8F2",
       "accent": "#36C5F0",
@@ -1857,6 +1884,7 @@
     {
       "drawable": "ic_duolingo",
       "label": "Duolingo",
+      "category": "learning",
       "glyph": "duolingo",
       "tile": "#C9F27E",
       "accent": "#58C23A",
@@ -1952,6 +1980,7 @@
     {
       "drawable": "ic_firefox",
       "label": "Firefox",
+      "category": "work",
       "glyph": "firefox",
       "tile": "#FFE0B8",
       "accent": "#FF8A3D",
@@ -1988,6 +2017,7 @@
     {
       "drawable": "ic_atomica",
       "label": "Atomica",
+      "category": "work",
       "glyph": "atomica",
       "tile": "#C9BCF5",
       "accent": "#F6AED3",
@@ -1999,6 +2029,7 @@
     {
       "drawable": "ic_wiz",
       "label": "WiZ",
+      "category": "work",
       "glyph": "wiz",
       "tile": "#9DB4FF",
       "accent": "#5A6FE0",
@@ -2010,6 +2041,7 @@
     {
       "drawable": "ic_files",
       "label": "Files",
+      "category": "system",
       "glyph": "files",
       "tile": "#D9E8FF",
       "accent": "#FFC53D",
@@ -2129,6 +2161,7 @@
     {
       "drawable": "ic_notes",
       "label": "Notes",
+      "category": "system",
       "glyph": "notes",
       "tile": "#FFE48A",
       "accent": "#FF9F45",
@@ -2177,6 +2210,7 @@
     {
       "drawable": "ic_recorder",
       "label": "Recorder",
+      "category": "system",
       "glyph": "recorder",
       "tile": "#CDE3EC",
       "accent": "#FF6B5E",
@@ -2295,6 +2329,7 @@
     {
       "drawable": "ic_ytmusic",
       "label": "YouTube Music",
+      "category": "media",
       "glyph": "ytmusic",
       "tile": "#FFC7BD",
       "accent": "#FF4F45",
@@ -2306,6 +2341,7 @@
     {
       "drawable": "ic_google",
       "label": "Google",
+      "category": "google",
       "glyph": "google",
       "tile": "#FBF4E2",
       "accent": "#7FB2FF",
@@ -2335,6 +2371,7 @@
     {
       "drawable": "ic_drive",
       "label": "Drive",
+      "category": "google",
       "glyph": "drive",
       "tile": "#CFE2FF",
       "accent": "#4CC47A",
@@ -2350,6 +2387,7 @@
     {
       "drawable": "ic_docs",
       "label": "Docs",
+      "category": "google",
       "glyph": "docs",
       "tile": "#A9C8FF",
       "accent": "#3D7BE8",
@@ -2364,6 +2402,7 @@
     {
       "drawable": "ic_sheets",
       "label": "Sheets",
+      "category": "google",
       "glyph": "sheets",
       "tile": "#B5EBC0",
       "accent": "#3DBE6B",
@@ -2378,6 +2417,7 @@
     {
       "drawable": "ic_snapchat",
       "label": "Snapchat",
+      "category": "social",
       "glyph": "snapchat",
       "tile": "#FFF07A",
       "accent": "#FFFDF6",
@@ -2473,6 +2513,7 @@
     {
       "drawable": "ic_facebook",
       "label": "Facebook",
+      "category": "social",
       "glyph": "facebook",
       "tile": "#86A8FA",
       "accent": "#3D6FE8",
@@ -2496,6 +2537,7 @@
     {
       "drawable": "ic_messenger",
       "label": "Messenger",
+      "category": "social",
       "glyph": "messenger",
       "tile": "#D0A0FF",
       "accent": "#FF5C9A",
@@ -2512,6 +2554,7 @@
     {
       "drawable": "ic_amazon",
       "label": "Amazon",
+      "category": "shopping",
       "glyph": "amazon",
       "tile": "#FFC56E",
       "accent": "#5CC3E8",
@@ -2530,6 +2573,7 @@
     {
       "drawable": "ic_pinterest",
       "label": "Pinterest",
+      "category": "social",
       "glyph": "pinterest",
       "tile": "#FF94AB",
       "accent": "#FF4F6A",
@@ -2545,6 +2589,7 @@
     {
       "drawable": "ic_twitch",
       "label": "Twitch",
+      "category": "media",
       "glyph": "twitch",
       "tile": "#B08CFF",
       "accent": "#FFFDF6",
@@ -2561,6 +2606,7 @@
     {
       "drawable": "ic_signal",
       "label": "Signal",
+      "category": "social",
       "glyph": "signal",
       "tile": "#C5D8FF",
       "accent": "#4C7DF0",
@@ -2584,6 +2630,7 @@
     {
       "drawable": "ic_uber",
       "label": "Uber",
+      "category": "travel",
       "glyph": "uber",
       "tile": "#46425A",
       "accent": "#A9C0E8",
@@ -2597,6 +2644,7 @@
     {
       "drawable": "ic_paypal",
       "label": "PayPal",
+      "category": "money",
       "glyph": "paypal",
       "tile": "#A6DDF5",
       "accent": "#3F66D6",
@@ -2613,6 +2661,7 @@
     {
       "drawable": "ic_chatgpt",
       "label": "ChatGPT",
+      "category": "ai",
       "glyph": "chatgpt",
       "tile": "#D4F0E0",
       "accent": "#19C39A",
@@ -2626,6 +2675,7 @@
     {
       "drawable": "ic_translate",
       "label": "Translate",
+      "category": "google",
       "glyph": "translate",
       "tile": "#C6DAFF",
       "accent": "#4C7DF0",
@@ -2638,6 +2688,7 @@
     {
       "drawable": "ic_smartlauncher",
       "label": "Smart Launcher",
+      "category": "system",
       "glyph": "smartlauncher",
       "tile": "#FFC9A8",
       "accent": "#FF7A45",
@@ -2651,6 +2702,7 @@
     {
       "drawable": "ic_googlewallet",
       "label": "Google Wallet",
+      "category": "money",
       "glyph": "googlewallet",
       "tile": "#FBF4E2",
       "accent": "#6FA8FF",
@@ -2668,6 +2720,7 @@
     {
       "drawable": "ic_meet",
       "label": "Meet",
+      "category": "google",
       "glyph": "meet",
       "tile": "#D9F2DF",
       "accent": "#34B36A",
@@ -2681,6 +2734,7 @@
     {
       "drawable": "ic_gemini",
       "label": "Gemini",
+      "category": "ai",
       "glyph": "gemini",
       "tile": "#D5DCFF",
       "accent": "#6C8CFF",
@@ -2692,6 +2746,7 @@
     {
       "drawable": "ic_playgames",
       "label": "Play Games",
+      "category": "games",
       "glyph": "playgames",
       "tile": "#BDEBC3",
       "accent": "#3DBE6B",
@@ -2705,6 +2760,7 @@
     {
       "drawable": "ic_waze",
       "label": "Waze",
+      "category": "travel",
       "glyph": "waze",
       "tile": "#9ADFF5",
       "accent": "#4A4560",
@@ -2716,6 +2772,7 @@
     {
       "drawable": "ic_claude",
       "label": "Claude",
+      "category": "ai",
       "glyph": "claude",
       "tile": "#FBF1E3",
       "accent": "#E07A4F",
@@ -2726,6 +2783,7 @@
     {
       "drawable": "ic_notion",
       "label": "Notion",
+      "category": "work",
       "glyph": "notion",
       "tile": "#E6E1D6",
       "accent": "#FFFDF6",
@@ -2737,6 +2795,7 @@
     {
       "drawable": "ic_github",
       "label": "GitHub",
+      "category": "work",
       "glyph": "github",
       "tile": "#413C55",
       "accent": "#FFFDF6",
@@ -2749,6 +2808,7 @@
     {
       "drawable": "ic_todoist",
       "label": "Todoist",
+      "category": "work",
       "glyph": "todoist",
       "tile": "#FFB3A6",
       "accent": "#E8503F",
@@ -2789,6 +2849,7 @@
     {
       "drawable": "ic_outlook",
       "label": "Outlook",
+      "category": "work",
       "glyph": "outlook",
       "tile": "#9CCBFA",
       "accent": "#2F7FE0",
@@ -2804,6 +2865,7 @@
     {
       "drawable": "ic_threads",
       "label": "Threads",
+      "category": "social",
       "glyph": "threads",
       "tile": "#3A3648",
       "accent": "#FFFDF6",
@@ -2815,6 +2877,7 @@
     {
       "drawable": "ic_bluesky",
       "label": "Bluesky",
+      "category": "social",
       "glyph": "bluesky",
       "tile": "#B5DBFF",
       "accent": "#3B9BFF",
@@ -2826,6 +2889,7 @@
     {
       "drawable": "ic_tinder",
       "label": "Tinder",
+      "category": "social",
       "glyph": "tinder",
       "tile": "#FFD0C2",
       "accent": "#FF5A6E",
@@ -2845,6 +2909,7 @@
     {
       "drawable": "ic_shazam",
       "label": "Shazam",
+      "category": "media",
       "glyph": "shazam",
       "tile": "#8FC7FF",
       "accent": "#1F8BFF",
@@ -2861,6 +2926,7 @@
     {
       "drawable": "ic_vlc",
       "label": "VLC",
+      "category": "media",
       "glyph": "vlc",
       "tile": "#E6E2EC",
       "accent": "#FF8A1F",
@@ -2877,6 +2943,7 @@
     {
       "drawable": "ic_kindle",
       "label": "Kindle",
+      "category": "media",
       "glyph": "kindle",
       "tile": "#BFE3F0",
       "accent": "#FF9F45",
@@ -2890,6 +2957,7 @@
     {
       "drawable": "ic_soundcloud",
       "label": "SoundCloud",
+      "category": "media",
       "glyph": "soundcloud",
       "tile": "#FFC48F",
       "accent": "#FFFDF6",
@@ -2913,6 +2981,7 @@
     {
       "drawable": "ic_airbnb",
       "label": "Airbnb",
+      "category": "travel",
       "glyph": "airbnb",
       "tile": "#FFA3A8",
       "accent": "#FF5A5F",
@@ -2931,6 +3000,7 @@
     {
       "drawable": "ic_duckduckgo",
       "label": "DuckDuckGo",
+      "category": "work",
       "glyph": "duckduckgo",
       "tile": "#FF9E80",
       "accent": "#FFC53D",
@@ -2951,6 +3021,7 @@
     {
       "drawable": "ic_revolut",
       "label": "Revolut",
+      "category": "money",
       "glyph": "revolut",
       "tile": "#3D3950",
       "accent": "#FFFDF6",
@@ -2961,6 +3032,7 @@
     {
       "drawable": "ic_airbrush",
       "label": "AirBrush",
+      "category": "creative",
       "glyph": "airbrush",
       "tile": "#FF9F8C",
       "accent": "#E8503F",
@@ -2971,6 +3043,7 @@
     {
       "drawable": "ic_alan",
       "label": "Alan",
+      "category": "health",
       "glyph": "alan",
       "tile": "#CBD9FF",
       "accent": "#7C9BFF",
@@ -2982,6 +3055,7 @@
     {
       "drawable": "ic_authenticator",
       "label": "Authenticator",
+      "category": "google",
       "glyph": "authenticator",
       "tile": "#FBF4E2",
       "accent": "#6FA8FF",
@@ -2994,6 +3068,7 @@
     {
       "drawable": "ic_bixby",
       "label": "Bixby",
+      "category": "system",
       "glyph": "bixby",
       "tile": "#AEB4FF",
       "accent": "#FFFDF6",
@@ -3004,6 +3079,7 @@
     {
       "drawable": "ic_braintest",
       "label": "Brain Test",
+      "category": "games",
       "glyph": "braintest",
       "tile": "#FFD0DC",
       "accent": "#FF8FAE",
@@ -3014,6 +3090,7 @@
     {
       "drawable": "ic_bumble",
       "label": "Bumble",
+      "category": "social",
       "glyph": "bumble",
       "tile": "#FFE680",
       "accent": "#FFB01F",
@@ -3026,6 +3103,7 @@
     {
       "drawable": "ic_cartera",
       "label": "Cartera electrònica",
+      "category": "money",
       "glyph": "cartera",
       "tile": "#D8F0E4",
       "accent": "#3DBE8B",
@@ -3036,6 +3114,7 @@
     {
       "drawable": "ic_coverflex",
       "label": "Coverflex",
+      "category": "money",
       "glyph": "coverflex",
       "tile": "#FFB199",
       "accent": "#FFFDF6",
@@ -3046,6 +3125,7 @@
     {
       "drawable": "ic_cozyrepair",
       "label": "Cozy Repair",
+      "category": "games",
       "glyph": "cozyrepair",
       "tile": "#9BE0BC",
       "accent": "#FF9F45",
@@ -3056,6 +3136,7 @@
     {
       "drawable": "ic_creativestudio",
       "label": "Creative Studio",
+      "category": "creative",
       "glyph": "creativestudio",
       "tile": "#F3C6E8",
       "accent": "#FF6F8F",
@@ -3067,6 +3148,7 @@
     {
       "drawable": "ic_dice",
       "label": "DICE",
+      "category": "games",
       "glyph": "dice",
       "tile": "#F4F0E6",
       "accent": "#2F2A3A",
@@ -3077,6 +3159,7 @@
     {
       "drawable": "ic_doob",
       "label": "Doob Members",
+      "category": "games",
       "glyph": "doob",
       "tile": "#DDF5D8",
       "accent": "#5BD45B",
@@ -3088,6 +3171,7 @@
     {
       "drawable": "ic_evoto",
       "label": "Evoto",
+      "category": "creative",
       "glyph": "evoto",
       "tile": "#2E2A3A",
       "accent": "#FFC928",
@@ -3098,6 +3182,7 @@
     {
       "drawable": "ic_faceapp",
       "label": "FaceApp",
+      "category": "creative",
       "glyph": "faceapp",
       "tile": "#F2EEF8",
       "accent": "#6C9BFF",
@@ -3109,6 +3194,7 @@
     {
       "drawable": "ic_samsungfind",
       "label": "Samsung Find",
+      "category": "system",
       "glyph": "samsungfind",
       "tile": "#A9D2FF",
       "accent": "#1F7BFF",
@@ -3119,6 +3205,7 @@
     {
       "drawable": "ic_freenow",
       "label": "FREENOW",
+      "category": "travel",
       "glyph": "freenow",
       "tile": "#FF8FA0",
       "accent": "#9ADBF5",
@@ -3131,6 +3218,7 @@
     {
       "drawable": "ic_goodlock",
       "label": "Good Lock",
+      "category": "system",
       "glyph": "goodlock",
       "tile": "#FFBFD8",
       "accent": "#6FB0FF",
@@ -3141,6 +3229,7 @@
     {
       "drawable": "ic_goodreads",
       "label": "Goodreads",
+      "category": "media",
       "glyph": "goodreads",
       "tile": "#EFE3CC",
       "accent": "#B5835A",
@@ -3153,6 +3242,7 @@
     {
       "drawable": "ic_samsunghealth",
       "label": "Samsung Health",
+      "category": "health",
       "glyph": "samsunghealth",
       "tile": "#8FE3C8",
       "accent": "#19B08A",
@@ -3166,6 +3256,7 @@
     {
       "drawable": "ic_hinge",
       "label": "Hinge",
+      "category": "social",
       "glyph": "hinge",
       "tile": "#F1EDE4",
       "accent": "#4A4560",
@@ -3177,6 +3268,7 @@
     {
       "drawable": "ic_hotellegacy",
       "label": "Hotel Legacy",
+      "category": "games",
       "glyph": "hotellegacy",
       "tile": "#C7A6F2",
       "accent": "#FFC53D",
@@ -3187,6 +3279,7 @@
     {
       "drawable": "ic_huaweihealth",
       "label": "Huawei Health",
+      "category": "health",
       "glyph": "huaweihealth",
       "tile": "#FFD9CF",
       "accent": "#FF5A4F",
@@ -3200,6 +3293,7 @@
     {
       "drawable": "ic_incidentio",
       "label": "incident.io",
+      "category": "work",
       "glyph": "incidentio",
       "tile": "#FFB39A",
       "accent": "#F25533",
@@ -3210,6 +3304,7 @@
     {
       "drawable": "ic_ing",
       "label": "ING",
+      "category": "money",
       "glyph": "ing",
       "tile": "#FFC08A",
       "accent": "#FF7A1A",
@@ -3221,6 +3316,7 @@
     {
       "drawable": "ic_lidl",
       "label": "Lidl Plus",
+      "category": "shopping",
       "glyph": "lidl",
       "tile": "#8FB4F5",
       "accent": "#FFD93D",
@@ -3233,6 +3329,7 @@
     {
       "drawable": "ic_samsungmembers",
       "label": "Samsung Members",
+      "category": "system",
       "glyph": "samsungmembers",
       "tile": "#7FAEFF",
       "accent": "#FFFDF6",
@@ -3245,6 +3342,7 @@
     {
       "drawable": "ic_mergerestyle",
       "label": "Merge Restyle",
+      "category": "games",
       "glyph": "mergerestyle",
       "tile": "#BFE9F5",
       "accent": "#FF5C8A",
@@ -3256,6 +3354,7 @@
     {
       "drawable": "ic_mitelcel",
       "label": "Mi Telcel",
+      "category": "work",
       "glyph": "mitelcel",
       "tile": "#7FA8FF",
       "accent": "#2F6BE8",
@@ -3266,6 +3365,7 @@
     {
       "drawable": "ic_neuronation",
       "label": "NeuroNation",
+      "category": "games",
       "glyph": "neuronation",
       "tile": "#BFE0F2",
       "accent": "#FF6FA8",
@@ -3277,6 +3377,7 @@
     {
       "drawable": "ic_penup",
       "label": "PENUP",
+      "category": "creative",
       "glyph": "penup",
       "tile": "#7FB0FF",
       "accent": "#2F6BE8",
@@ -3287,6 +3388,7 @@
     {
       "drawable": "ic_planoly",
       "label": "Planoly",
+      "category": "creative",
       "glyph": "planoly",
       "tile": "#EDE6DA",
       "accent": "#4A4560",
@@ -3297,6 +3399,7 @@
     {
       "drawable": "ic_plato",
       "label": "Plato",
+      "category": "games",
       "glyph": "plato",
       "tile": "#9CA8FF",
       "accent": "#5B5BF0",
@@ -3307,6 +3410,7 @@
     {
       "drawable": "ic_primevideo",
       "label": "Prime Video",
+      "category": "media",
       "glyph": "primevideo",
       "tile": "#8CCBFF",
       "accent": "#1F9BF0",
@@ -3319,6 +3423,7 @@
     {
       "drawable": "ic_qonto",
       "label": "Qonto",
+      "category": "money",
       "glyph": "qonto",
       "tile": "#3A3648",
       "accent": "#FFFDF6",
@@ -3329,6 +3434,7 @@
     {
       "drawable": "ic_readera",
       "label": "ReadEra",
+      "category": "media",
       "glyph": "readera",
       "tile": "#9CC4FF",
       "accent": "#FF9F2E",
@@ -3340,6 +3446,7 @@
     {
       "drawable": "ic_screwdom",
       "label": "Screwdom 3D",
+      "category": "games",
       "glyph": "screwdom",
       "tile": "#BFE0FF",
       "accent": "#FF8FB8",
@@ -3350,6 +3457,7 @@
     {
       "drawable": "ic_simyo",
       "label": "simyo",
+      "category": "work",
       "glyph": "simyo",
       "tile": "#FFC08A",
       "accent": "#FF8A1F",
@@ -3360,6 +3468,7 @@
     {
       "drawable": "ic_smartswitch",
       "label": "Smart Switch",
+      "category": "system",
       "glyph": "smartswitch",
       "tile": "#B4B0FF",
       "accent": "#5B5BF0",
@@ -3370,6 +3479,7 @@
     {
       "drawable": "ic_smartthings",
       "label": "SmartThings",
+      "category": "system",
       "glyph": "smartthings",
       "tile": "#7FB8FF",
       "accent": "#FFFDF6",
@@ -3380,6 +3490,7 @@
     {
       "drawable": "ic_smou",
       "label": "smou",
+      "category": "travel",
       "glyph": "smou",
       "tile": "#FFB48A",
       "accent": "#FFFDF6",
@@ -3390,6 +3501,7 @@
     {
       "drawable": "ic_snapseed",
       "label": "Snapseed",
+      "category": "creative",
       "glyph": "snapseed",
       "tile": "#E6F5E1",
       "accent": "#3DBE6B",
@@ -3404,6 +3516,7 @@
     {
       "drawable": "ic_galaxystore",
       "label": "Galaxy Store",
+      "category": "system",
       "glyph": "galaxystore",
       "tile": "#FF9EC0",
       "accent": "#FF4F8B",
@@ -3416,6 +3529,7 @@
     {
       "drawable": "ic_tmobilitat",
       "label": "T-mobilitat",
+      "category": "travel",
       "glyph": "tmobilitat",
       "tile": "#9EDDB8",
       "accent": "#2FA87A",
@@ -3427,6 +3541,7 @@
     {
       "drawable": "ic_tastytravels",
       "label": "Tasty Travels",
+      "category": "games",
       "glyph": "tastytravels",
       "tile": "#C5F0D2",
       "accent": "#FF9F2E",
@@ -3437,6 +3552,7 @@
     {
       "drawable": "ic_telcel",
       "label": "Telcel",
+      "category": "work",
       "glyph": "telcel",
       "tile": "#A8D8FF",
       "accent": "#2F6BE8",
@@ -3447,6 +3563,7 @@
     {
       "drawable": "ic_themepark",
       "label": "Theme Park",
+      "category": "system",
       "glyph": "themepark",
       "tile": "#D9C2FF",
       "accent": "#FF6FA8",
@@ -3458,6 +3575,7 @@
     {
       "drawable": "ic_ubereats",
       "label": "Uber Eats",
+      "category": "food",
       "glyph": "ubereats",
       "tile": "#8EE6A8",
       "accent": "#F7B45A",
@@ -3471,6 +3589,7 @@
     {
       "drawable": "ic_ventnow",
       "label": "Vent Now",
+      "category": "social",
       "glyph": "ventnow",
       "tile": "#A9AEEF",
       "accent": "#FFFDF6",
@@ -3481,6 +3600,7 @@
     {
       "drawable": "ic_wearable",
       "label": "Galaxy Wearable",
+      "category": "system",
       "glyph": "wearable",
       "tile": "#A6C8FF",
       "accent": "#4C8DF6",
@@ -3491,6 +3611,7 @@
     {
       "drawable": "ic_wildrift",
       "label": "Wild Rift",
+      "category": "games",
       "glyph": "wildrift",
       "tile": "#8FD3F0",
       "accent": "#FFC53D",
@@ -3502,6 +3623,7 @@
     {
       "drawable": "ic_zfile",
       "label": "zFile",
+      "category": "system",
       "glyph": "zfile",
       "tile": "#B9C7D4",
       "accent": "#5B7083",
@@ -3513,6 +3635,7 @@
     {
       "drawable": "ic_zfont",
       "label": "zFont",
+      "category": "system",
       "glyph": "zfont",
       "tile": "#9BE3A8",
       "accent": "#FFFDF6",
@@ -3523,6 +3646,7 @@
     {
       "drawable": "ic_edge",
       "label": "Edge",
+      "category": "work",
       "glyph": "edge",
       "tile": "#A6E8E0",
       "accent": "#2FA6D9",
@@ -3542,6 +3666,7 @@
     {
       "drawable": "ic_brave",
       "label": "Brave",
+      "category": "work",
       "glyph": "brave",
       "tile": "#FFC2AD",
       "accent": "#FB542B",
@@ -3552,6 +3677,7 @@
     {
       "drawable": "ic_opera",
       "label": "Opera",
+      "category": "work",
       "glyph": "opera",
       "tile": "#FFC0C6",
       "accent": "#F2314A",
@@ -3573,6 +3699,7 @@
     {
       "drawable": "ic_samsunginternet",
       "label": "Samsung Internet",
+      "category": "work",
       "glyph": "samsunginternet",
       "tile": "#C3B5FF",
       "accent": "#FFFDF6",
@@ -3585,6 +3712,7 @@
     {
       "drawable": "ic_zoom",
       "label": "Zoom",
+      "category": "work",
       "glyph": "zoom",
       "tile": "#8FB8FF",
       "accent": "#FFFDF6",
@@ -3596,6 +3724,7 @@
     {
       "drawable": "ic_teams",
       "label": "Teams",
+      "category": "work",
       "glyph": "teams",
       "tile": "#CBC8F7",
       "accent": "#5B5FC7",
@@ -3608,6 +3737,7 @@
     {
       "drawable": "ic_word",
       "label": "Word",
+      "category": "work",
       "glyph": "word",
       "tile": "#A9C8FF",
       "accent": "#2B66D9",
@@ -3619,6 +3749,7 @@
     {
       "drawable": "ic_excel",
       "label": "Excel",
+      "category": "work",
       "glyph": "excel",
       "tile": "#A8E6BE",
       "accent": "#1F9D57",
@@ -3630,6 +3761,7 @@
     {
       "drawable": "ic_powerpoint",
       "label": "PowerPoint",
+      "category": "work",
       "glyph": "powerpoint",
       "tile": "#FFC4AD",
       "accent": "#E0552B",
@@ -3641,6 +3773,7 @@
     {
       "drawable": "ic_onedrive",
       "label": "OneDrive",
+      "category": "work",
       "glyph": "onedrive",
       "tile": "#C4E2FF",
       "accent": "#2F8DE8",
@@ -3652,6 +3785,7 @@
     {
       "drawable": "ic_copilot",
       "label": "Copilot",
+      "category": "ai",
       "glyph": "copilot",
       "tile": "#D9D0FF",
       "accent": "#5CC3E8",
@@ -3667,6 +3801,7 @@
     {
       "drawable": "ic_disneyplus",
       "label": "Disney+",
+      "category": "media",
       "glyph": "disneyplus",
       "tile": "#34408A",
       "accent": "#FFFDF6",
@@ -3678,6 +3813,7 @@
     {
       "drawable": "ic_max",
       "label": "Max",
+      "category": "media",
       "glyph": "max",
       "tile": "#BDB3FF",
       "accent": "#6C4DF0",
@@ -3691,6 +3827,7 @@
     {
       "drawable": "ic_applemusic",
       "label": "Apple Music",
+      "category": "media",
       "glyph": "applemusic",
       "tile": "#FFB3C2",
       "accent": "#FFFDF6",
@@ -3705,6 +3842,7 @@
     {
       "drawable": "ic_amazonmusic",
       "label": "Amazon Music",
+      "category": "media",
       "glyph": "amazonmusic",
       "tile": "#A6E3F5",
       "accent": "#22B8E0",
@@ -3721,6 +3859,7 @@
     {
       "drawable": "ic_deezer",
       "label": "Deezer",
+      "category": "media",
       "glyph": "deezer",
       "tile": "#DCC2FF",
       "accent": "#A238FF",
@@ -3747,6 +3886,7 @@
     {
       "drawable": "ic_plex",
       "label": "Plex",
+      "category": "media",
       "glyph": "plex",
       "tile": "#3A3648",
       "accent": "#F2B01E",
@@ -3771,6 +3911,7 @@
     {
       "drawable": "ic_crunchyroll",
       "label": "Crunchyroll",
+      "category": "media",
       "glyph": "crunchyroll",
       "tile": "#FFCBA6",
       "accent": "#F47521",
@@ -3786,6 +3927,7 @@
     {
       "drawable": "ic_audible",
       "label": "Audible",
+      "category": "media",
       "glyph": "audible",
       "tile": "#FFD699",
       "accent": "#F7991C",
@@ -3797,6 +3939,7 @@
     {
       "drawable": "ic_tumblr",
       "label": "Tumblr",
+      "category": "social",
       "glyph": "tumblr",
       "tile": "#414A66",
       "accent": "#FFFDF6",
@@ -3811,6 +3954,7 @@
     {
       "drawable": "ic_line",
       "label": "LINE",
+      "category": "social",
       "glyph": "line",
       "tile": "#9BEF9B",
       "accent": "#22B24C",
@@ -3835,6 +3979,7 @@
     {
       "drawable": "ic_wechat",
       "label": "WeChat",
+      "category": "social",
       "glyph": "wechat",
       "tile": "#D8F5C8",
       "accent": "#3CC45A",
@@ -3847,6 +3992,7 @@
     {
       "drawable": "ic_viber",
       "label": "Viber",
+      "category": "social",
       "glyph": "viber",
       "tile": "#D2C4FF",
       "accent": "#7B5CE0",
@@ -3873,6 +4019,7 @@
     {
       "drawable": "ic_whatsappbusiness",
       "label": "WhatsApp Business",
+      "category": "social",
       "glyph": "whatsappbusiness",
       "tile": "#8FE0C8",
       "accent": "#1FA67A",
@@ -3883,6 +4030,7 @@
     {
       "drawable": "ic_mastodon",
       "label": "Mastodon",
+      "category": "social",
       "glyph": "mastodon",
       "tile": "#CFC9FF",
       "accent": "#6364FF",
@@ -3893,6 +4041,7 @@
     {
       "drawable": "ic_bereal",
       "label": "BeReal",
+      "category": "social",
       "glyph": "bereal",
       "tile": "#EDEAE2",
       "accent": "#2F2A3A",
@@ -3905,6 +4054,7 @@
     {
       "drawable": "ic_ebay",
       "label": "eBay",
+      "category": "shopping",
       "glyph": "ebay",
       "tile": "#FFF0B8",
       "accent": "#5B9BFF",
@@ -3919,6 +4069,7 @@
     {
       "drawable": "ic_aliexpress",
       "label": "AliExpress",
+      "category": "shopping",
       "glyph": "aliexpress",
       "tile": "#FFC2B5",
       "accent": "#F2452D",
@@ -3935,6 +4086,7 @@
     {
       "drawable": "ic_temu",
       "label": "Temu",
+      "category": "shopping",
       "glyph": "temu",
       "tile": "#FFC48F",
       "accent": "#FB7701",
@@ -3946,6 +4098,7 @@
     {
       "drawable": "ic_shein",
       "label": "SHEIN",
+      "category": "shopping",
       "glyph": "shein",
       "tile": "#E6E2EC",
       "accent": "#FFFDF6",
@@ -3960,6 +4113,7 @@
     {
       "drawable": "ic_etsy",
       "label": "Etsy",
+      "category": "shopping",
       "glyph": "etsy",
       "tile": "#FFD3AD",
       "accent": "#F1641E",
@@ -3972,6 +4126,7 @@
     {
       "drawable": "ic_ikea",
       "label": "IKEA",
+      "category": "shopping",
       "glyph": "ikea",
       "tile": "#8FB0F2",
       "accent": "#FFD23D",
@@ -3985,6 +4140,7 @@
     {
       "drawable": "ic_mcdonalds",
       "label": "McDonald's",
+      "category": "food",
       "glyph": "mcdonalds",
       "tile": "#FFE38F",
       "accent": "#E8352E",
@@ -4005,6 +4161,7 @@
     {
       "drawable": "ic_starbucks",
       "label": "Starbucks",
+      "category": "food",
       "glyph": "starbucks",
       "tile": "#A9E3C6",
       "accent": "#1E7B52",
@@ -4015,6 +4172,7 @@
     {
       "drawable": "ic_burgerking",
       "label": "Burger King",
+      "category": "food",
       "glyph": "burgerking",
       "tile": "#FFE0B5",
       "accent": "#F5A04A",
@@ -4028,6 +4186,7 @@
     {
       "drawable": "ic_glovo",
       "label": "Glovo",
+      "category": "food",
       "glyph": "glovo",
       "tile": "#BFEBD8",
       "accent": "#FFC244",
@@ -4039,6 +4198,7 @@
     {
       "drawable": "ic_minecraft",
       "label": "Minecraft",
+      "category": "games",
       "glyph": "minecraft",
       "tile": "#BDE8A6",
       "accent": "#6BBF3B",
@@ -4073,6 +4233,7 @@
     {
       "drawable": "ic_roblox",
       "label": "Roblox",
+      "category": "games",
       "glyph": "roblox",
       "tile": "#BFD4FF",
       "accent": "#FFD23D",
@@ -4092,6 +4253,7 @@
     {
       "drawable": "ic_candycrush",
       "label": "Candy Crush",
+      "category": "games",
       "glyph": "candycrush",
       "tile": "#FFC8DE",
       "accent": "#FF5C8A",
@@ -4103,6 +4265,7 @@
     {
       "drawable": "ic_pokemongo",
       "label": "Pokémon GO",
+      "category": "games",
       "glyph": "pokemongo",
       "tile": "#FFC2C2",
       "accent": "#F2453D",
@@ -4118,6 +4281,7 @@
     {
       "drawable": "ic_clashroyale",
       "label": "Clash Royale",
+      "category": "games",
       "glyph": "clashroyale",
       "tile": "#A9C8FF",
       "accent": "#FFC53D",
@@ -4131,6 +4295,7 @@
     {
       "drawable": "ic_brawlstars",
       "label": "Brawl Stars",
+      "category": "games",
       "glyph": "brawlstars",
       "tile": "#FFD36E",
       "accent": "#2F2A3A",
@@ -4142,6 +4307,7 @@
     {
       "drawable": "ic_amongus",
       "label": "Among Us",
+      "category": "games",
       "glyph": "amongus",
       "tile": "#C9D8E8",
       "accent": "#E8352E",
@@ -4157,6 +4323,7 @@
     {
       "drawable": "ic_steam",
       "label": "Steam",
+      "category": "games",
       "glyph": "steam",
       "tile": "#2F3A52",
       "accent": "#FFFDF6",
@@ -4171,6 +4338,7 @@
     {
       "drawable": "ic_xbox",
       "label": "Xbox",
+      "category": "games",
       "glyph": "xbox",
       "tile": "#A8E6A0",
       "accent": "#107C10",
@@ -4184,6 +4352,7 @@
     {
       "drawable": "ic_playstation",
       "label": "PlayStation",
+      "category": "games",
       "glyph": "playstation",
       "tile": "#9CB8FF",
       "accent": "#FFFDF6",
@@ -4196,6 +4365,7 @@
     {
       "drawable": "ic_nintendo",
       "label": "Nintendo",
+      "category": "games",
       "glyph": "nintendo",
       "tile": "#FFC9C9",
       "accent": "#E8352E",
@@ -4209,6 +4379,7 @@
     {
       "drawable": "ic_booking",
       "label": "Booking.com",
+      "category": "travel",
       "glyph": "booking",
       "tile": "#8FAEF2",
       "accent": "#FFD25E",
@@ -4226,6 +4397,7 @@
     {
       "drawable": "ic_skyscanner",
       "label": "Skyscanner",
+      "category": "travel",
       "glyph": "skyscanner",
       "tile": "#A6E3F5",
       "accent": "#FFFDF6",
@@ -4242,6 +4414,7 @@
     {
       "drawable": "ic_tripadvisor",
       "label": "Tripadvisor",
+      "category": "travel",
       "glyph": "tripadvisor",
       "tile": "#A6EBC5",
       "accent": "#FFD25E",
@@ -4255,6 +4428,7 @@
     {
       "drawable": "ic_ryanair",
       "label": "Ryanair",
+      "category": "travel",
       "glyph": "ryanair",
       "tile": "#3A4C9A",
       "accent": "#FFD23D",
@@ -4267,6 +4441,7 @@
     {
       "drawable": "ic_bolt",
       "label": "Bolt",
+      "category": "travel",
       "glyph": "bolt",
       "tile": "#9BE8B8",
       "accent": "#FFFDF6",
@@ -4278,6 +4453,7 @@
     {
       "drawable": "ic_cabify",
       "label": "Cabify",
+      "category": "travel",
       "glyph": "cabify",
       "tile": "#CDBEFF",
       "accent": "#7350FF",
@@ -4288,6 +4464,7 @@
     {
       "drawable": "ic_binance",
       "label": "Binance",
+      "category": "money",
       "glyph": "binance",
       "tile": "#FFE699",
       "accent": "#F3BA2F",
@@ -4304,6 +4481,7 @@
     {
       "drawable": "ic_wise",
       "label": "Wise",
+      "category": "money",
       "glyph": "wise",
       "tile": "#CDF28A",
       "accent": "#2FA84F",
@@ -4315,6 +4493,7 @@
     {
       "drawable": "ic_bbva",
       "label": "BBVA",
+      "category": "money",
       "glyph": "bbva",
       "tile": "#A6BEEA",
       "accent": "#1F5FD0",
@@ -4327,6 +4506,7 @@
     {
       "drawable": "ic_caixabank",
       "label": "CaixaBank",
+      "category": "money",
       "glyph": "caixabank",
       "tile": "#C4E6F5",
       "accent": "#2F8DE8",
@@ -4338,6 +4518,7 @@
     {
       "drawable": "ic_dropbox",
       "label": "Dropbox",
+      "category": "work",
       "glyph": "dropbox",
       "tile": "#B5D0FF",
       "accent": "#3D7BE8",
@@ -4351,6 +4532,7 @@
     {
       "drawable": "ic_strava",
       "label": "Strava",
+      "category": "health",
       "glyph": "strava",
       "tile": "#FFC4A6",
       "accent": "#FC5200",
@@ -4369,6 +4551,7 @@
     {
       "drawable": "ic_canva",
       "label": "Canva",
+      "category": "creative",
       "glyph": "canva",
       "tile": "#B9EDF5",
       "accent": "#7D5CF0",
@@ -4381,6 +4564,7 @@
     {
       "drawable": "ic_capcut",
       "label": "CapCut",
+      "category": "creative",
       "glyph": "capcut",
       "tile": "#E6E2EC",
       "accent": "#FFFDF6",
@@ -4397,6 +4581,7 @@
     {
       "drawable": "ic_wikipedia",
       "label": "Wikipedia",
+      "category": "learning",
       "glyph": "wikipedia",
       "tile": "#E9E6DD",
       "accent": "#FFFDF6",
@@ -4414,6 +4599,7 @@
     {
       "drawable": "ic_trello",
       "label": "Trello",
+      "category": "work",
       "glyph": "trello",
       "tile": "#A9C8FF",
       "accent": "#2F7FE0",
@@ -4426,6 +4612,7 @@
     {
       "drawable": "ic_nova",
       "label": "Nova Launcher",
+      "category": "system",
       "glyph": "nova",
       "tile": "#FFC9C9",
       "accent": "#F2453D",
@@ -4452,6 +4639,7 @@
     {
       "drawable": "ic_lawnchair",
       "label": "Lawnchair",
+      "category": "system",
       "glyph": "lawnchair",
       "tile": "#BDEBC3",
       "accent": "#4C9BF5",
@@ -4463,6 +4651,7 @@
     {
       "drawable": "ic_googlehome",
       "label": "Google Home",
+      "category": "google",
       "glyph": "googlehome",
       "tile": "#FBF4E2",
       "accent": "#6FA8FF",
@@ -4475,6 +4664,7 @@
     {
       "drawable": "ic_googlelens",
       "label": "Google Lens",
+      "category": "google",
       "glyph": "googlelens",
       "tile": "#FBF4E2",
       "accent": "#6FA8FF",
@@ -4486,6 +4676,7 @@
     {
       "drawable": "ic_googlefit",
       "label": "Google Fit",
+      "category": "health",
       "glyph": "googlefit",
       "tile": "#FBF4E2",
       "accent": "#F2554A",
@@ -4498,6 +4689,7 @@
     {
       "drawable": "ic_acrobat",
       "label": "Acrobat",
+      "category": "work",
       "glyph": "acrobat",
       "tile": "#FFC2B5",
       "accent": "#E8352E",
@@ -4509,6 +4701,7 @@
     {
       "drawable": "ic_nordvpn",
       "label": "NordVPN",
+      "category": "work",
       "glyph": "nordvpn",
       "tile": "#B5CCFF",
       "accent": "#4C7DF0",
@@ -4520,6 +4713,7 @@
     {
       "drawable": "ic_win95mode",
       "label": "Win95 Mode",
+      "category": "system",
       "glyph": "win95mode",
       "tile": "#7FCFC8",
       "accent": "#E3E1EC",
@@ -4531,6 +4725,7 @@
     {
       "drawable": "ic_tft",
       "label": "Teamfight Tactics",
+      "category": "games",
       "glyph": "tft",
       "tile": "#C2B3F5",
       "accent": "#4C5BD0",
@@ -4545,6 +4740,7 @@
     {
       "drawable": "ic_santander",
       "label": "Santander",
+      "category": "money",
       "glyph": "santander",
       "tile": "#FFA8A8",
       "accent": "#FF6B6B",
@@ -4557,6 +4753,7 @@
     {
       "drawable": "ic_miuisecurity",
       "label": "Security",
+      "category": "system",
       "glyph": "miuisecurity",
       "tile": "#A8E6B8",
       "accent": "#2DBE6C",
@@ -4568,6 +4765,7 @@
     {
       "drawable": "ic_deliveroo",
       "label": "Deliveroo",
+      "category": "food",
       "glyph": "deliveroo",
       "tile": "#A6EDE4",
       "accent": "#00B8A9",
@@ -4582,6 +4780,7 @@
     {
       "drawable": "ic_wallapop",
       "label": "Wallapop",
+      "category": "shopping",
       "glyph": "wallapop",
       "tile": "#B5F2E2",
       "accent": "#13C1AC",
@@ -4592,6 +4791,7 @@
     {
       "drawable": "ic_vinted",
       "label": "Vinted",
+      "category": "shopping",
       "glyph": "vinted",
       "tile": "#A6E3DC",
       "accent": "#FFFDF6",
@@ -4603,6 +4803,7 @@
     {
       "drawable": "ic_citymapper",
       "label": "Citymapper",
+      "category": "travel",
       "glyph": "citymapper",
       "tile": "#BDF099",
       "accent": "#37AB2E",
@@ -4624,6 +4825,7 @@
     {
       "drawable": "ic_n26",
       "label": "N26",
+      "category": "money",
       "glyph": "n26",
       "tile": "#B5E8DF",
       "accent": "#48AC98",
@@ -4640,6 +4842,7 @@
     {
       "drawable": "ic_fitbit",
       "label": "Fitbit",
+      "category": "health",
       "glyph": "fitbit",
       "tile": "#A6E6E0",
       "accent": "#00B0B9",
@@ -4654,6 +4857,7 @@
     {
       "drawable": "ic_myfitnesspal",
       "label": "MyFitnessPal",
+      "category": "health",
       "glyph": "myfitnesspal",
       "tile": "#A9C8FF",
       "accent": "#2F6BE8",
@@ -4668,6 +4872,7 @@
     {
       "drawable": "ic_calm",
       "label": "Calm",
+      "category": "health",
       "glyph": "calm",
       "tile": "#9CC8FF",
       "accent": "#FFD25E",
@@ -4679,6 +4884,7 @@
     {
       "drawable": "ic_obsidian",
       "label": "Obsidian",
+      "category": "work",
       "glyph": "obsidian",
       "tile": "#CDBEFF",
       "accent": "#7C5CE0",
@@ -4689,6 +4895,7 @@
     {
       "drawable": "ic_onenote",
       "label": "OneNote",
+      "category": "work",
       "glyph": "onenote",
       "tile": "#DDBEF7",
       "accent": "#7B3FC4",
@@ -4701,6 +4908,7 @@
     {
       "drawable": "ic_evernote",
       "label": "Evernote",
+      "category": "work",
       "glyph": "evernote",
       "tile": "#A8E6A0",
       "accent": "#2DBE60",
@@ -4716,6 +4924,7 @@
     {
       "drawable": "ic_camscanner",
       "label": "CamScanner",
+      "category": "work",
       "glyph": "camscanner",
       "tile": "#A6E3F5",
       "accent": "#1DB5A6",
@@ -4735,6 +4944,7 @@
     {
       "drawable": "ic_googletasks",
       "label": "Google Tasks",
+      "category": "google",
       "glyph": "googletasks",
       "tile": "#FBF4E2",
       "accent": "#4C8DF6",
@@ -4746,6 +4956,7 @@
     {
       "drawable": "ic_googlebooks",
       "label": "Play Books",
+      "category": "google",
       "glyph": "googlebooks",
       "tile": "#FBF4E2",
       "accent": "#4C8DF6",
@@ -4759,6 +4970,7 @@
     {
       "drawable": "ic_slides",
       "label": "Slides",
+      "category": "google",
       "glyph": "slides",
       "tile": "#FFE38F",
       "accent": "#F4B400",
@@ -4771,6 +4983,7 @@
     {
       "drawable": "ic_classroom",
       "label": "Classroom",
+      "category": "learning",
       "glyph": "classroom",
       "tile": "#A8E6B8",
       "accent": "#1E8E5A",
@@ -4784,6 +4997,7 @@
     {
       "drawable": "ic_msauthenticator",
       "label": "Microsoft Authenticator",
+      "category": "work",
       "glyph": "msauthenticator",
       "tile": "#B5D0FF",
       "accent": "#2F7FE0",
@@ -4795,6 +5009,7 @@
     {
       "drawable": "ic_protonmail",
       "label": "Proton Mail",
+      "category": "work",
       "glyph": "protonmail",
       "tile": "#CDBEFF",
       "accent": "#6D4AFF",
@@ -4812,6 +5027,7 @@
     {
       "drawable": "ic_pocketcasts",
       "label": "Pocket Casts",
+      "category": "media",
       "glyph": "pocketcasts",
       "tile": "#FFC2C2",
       "accent": "#F43E37",
@@ -4840,6 +5056,7 @@
     {
       "drawable": "ic_picsart",
       "label": "Picsart",
+      "category": "creative",
       "glyph": "picsart",
       "tile": "#E3C2FF",
       "accent": "#C43BF0",
@@ -4856,6 +5073,7 @@
     {
       "drawable": "ic_protonvpn",
       "label": "Proton VPN",
+      "category": "work",
       "glyph": "protonvpn",
       "tile": "#B8F0D8",
       "accent": "#3DAE8B",
@@ -4875,6 +5093,7 @@
     {
       "drawable": "ic_bitwarden",
       "label": "Bitwarden",
+      "category": "work",
       "glyph": "bitwarden",
       "tile": "#A9C4FF",
       "accent": "#175DDC",
@@ -4887,6 +5106,7 @@
     {
       "drawable": "ic_grindr",
       "label": "Grindr",
+      "category": "social",
       "glyph": "grindr",
       "tile": "#3A3648",
       "accent": "#F5C518",
@@ -4916,6 +5136,7 @@
     {
       "drawable": "ic_zara",
       "label": "Zara",
+      "category": "shopping",
       "glyph": "zara",
       "tile": "#E9E6DD",
       "accent": "#2F2A3A",
@@ -4929,6 +5150,7 @@
     {
       "drawable": "ic_justeat",
       "label": "Just Eat",
+      "category": "food",
       "glyph": "justeat",
       "tile": "#FFC8A0",
       "accent": "#FFFDF6",
@@ -4944,6 +5166,7 @@
     {
       "drawable": "ic_tgtg",
       "label": "Too Good To Go",
+      "category": "food",
       "glyph": "tgtg",
       "tile": "#A6DDD0",
       "accent": "#E6C08A",
@@ -4957,6 +5180,7 @@
     {
       "drawable": "ic_babbel",
       "label": "Babbel",
+      "category": "learning",
       "glyph": "babbel",
       "tile": "#FFD699",
       "accent": "#FF8A1F",
@@ -4970,6 +5194,7 @@
     {
       "drawable": "ic_quizlet",
       "label": "Quizlet",
+      "category": "learning",
       "glyph": "quizlet",
       "tile": "#C2C2FF",
       "accent": "#4255FF",
@@ -4983,6 +5208,7 @@
     {
       "drawable": "ic_clashofclans",
       "label": "Clash of Clans",
+      "category": "games",
       "glyph": "clashofclans",
       "tile": "#FFD699",
       "accent": "#C9853D",
@@ -4997,6 +5223,7 @@
     {
       "drawable": "ic_monopolygo",
       "label": "Monopoly GO!",
+      "category": "games",
       "glyph": "monopolygo",
       "tile": "#FFB8B8",
       "accent": "#2F2A3A",
@@ -5010,6 +5237,7 @@
     {
       "drawable": "ic_headspace",
       "label": "Headspace",
+      "category": "health",
       "glyph": "headspace",
       "tile": "#FFD9B8",
       "accent": "#F47D31",
@@ -5025,6 +5253,7 @@
     {
       "drawable": "ic_flo",
       "label": "Flo",
+      "category": "health",
       "glyph": "flo",
       "tile": "#FFC8D6",
       "accent": "#FF6F91",
@@ -5038,6 +5267,7 @@
     {
       "drawable": "ic_garmin",
       "label": "Garmin Connect",
+      "category": "health",
       "glyph": "garmin",
       "tile": "#A9C8FF",
       "accent": "#2F2A3A",
@@ -5049,6 +5279,7 @@
     {
       "drawable": "ic_lightroom",
       "label": "Lightroom",
+      "category": "creative",
       "glyph": "lightroom",
       "tile": "#2B3A5C",
       "accent": "#31A8FF",
@@ -5063,6 +5294,7 @@
     {
       "drawable": "ic_vsco",
       "label": "VSCO",
+      "category": "creative",
       "glyph": "vsco",
       "tile": "#E9E6DD",
       "accent": "#FFFDF6",
@@ -5078,6 +5310,7 @@
     {
       "drawable": "ic_tidal",
       "label": "TIDAL",
+      "category": "media",
       "glyph": "tidal",
       "tile": "#7FCBEA",
       "accent": "#FFFDF6",
@@ -5088,6 +5321,7 @@
     {
       "drawable": "ic_movistarplus",
       "label": "Movistar Plus+",
+      "category": "media",
       "glyph": "movistarplus",
       "tile": "#A9D8FF",
       "accent": "#019DF4",
@@ -5098,6 +5332,7 @@
     {
       "drawable": "ic_youtubekids",
       "label": "YouTube Kids",
+      "category": "media",
       "glyph": "youtubekids",
       "tile": "#FFE38F",
       "accent": "#FF4F45",
@@ -5111,6 +5346,7 @@
     {
       "drawable": "ic_googletv",
       "label": "Google TV",
+      "category": "media",
       "glyph": "googletv",
       "tile": "#FBF4E2",
       "accent": "#4C8DF6",
@@ -5132,6 +5368,7 @@
     {
       "drawable": "ic_ytstudio",
       "label": "YouTube Studio",
+      "category": "media",
       "glyph": "ytstudio",
       "tile": "#FFC8C8",
       "accent": "#FF4F45",
@@ -5144,6 +5381,7 @@
     {
       "drawable": "ic_doordash",
       "label": "DoorDash",
+      "category": "food",
       "glyph": "doordash",
       "tile": "#FFC2B8",
       "accent": "#FF3008",
@@ -5157,6 +5395,7 @@
     {
       "drawable": "ic_telepizza",
       "label": "Telepizza",
+      "category": "food",
       "glyph": "telepizza",
       "tile": "#FFC8BD",
       "accent": "#E8352E",
@@ -5168,6 +5407,7 @@
     {
       "drawable": "ic_moovit",
       "label": "Moovit",
+      "category": "travel",
       "glyph": "moovit",
       "tile": "#FFCBA6",
       "accent": "#F96A1B",
@@ -5179,6 +5419,7 @@
     {
       "drawable": "ic_trainline",
       "label": "Trainline",
+      "category": "travel",
       "glyph": "trainline",
       "tile": "#A6EDD8",
       "accent": "#00A88F",
@@ -5193,6 +5434,7 @@
     {
       "drawable": "ic_blablacar",
       "label": "BlaBlaCar",
+      "category": "travel",
       "glyph": "blablacar",
       "tile": "#B5E0FF",
       "accent": "#2DBEFF",
@@ -5206,6 +5448,7 @@
     {
       "drawable": "ic_iberia",
       "label": "Iberia",
+      "category": "travel",
       "glyph": "iberia",
       "tile": "#FFC2C2",
       "accent": "#D7192D",
@@ -5218,6 +5461,7 @@
     {
       "drawable": "ic_expedia",
       "label": "Expedia",
+      "category": "travel",
       "glyph": "expedia",
       "tile": "#FFE38F",
       "accent": "#1F2B5C",
@@ -5228,6 +5472,7 @@
     {
       "drawable": "ic_coinbase",
       "label": "Coinbase",
+      "category": "money",
       "glyph": "coinbase",
       "tile": "#A9C4FF",
       "accent": "#1652F0",
@@ -5241,6 +5486,7 @@
     {
       "drawable": "ic_klarna",
       "label": "Klarna",
+      "category": "money",
       "glyph": "klarna",
       "tile": "#FFC2DE",
       "accent": "#FFFDF6",
@@ -5255,6 +5501,7 @@
     {
       "drawable": "ic_openbank",
       "label": "Openbank",
+      "category": "money",
       "glyph": "openbank",
       "tile": "#FFB8B8",
       "accent": "#F2453D",
@@ -5265,6 +5512,7 @@
     {
       "drawable": "ic_sabadell",
       "label": "Sabadell",
+      "category": "money",
       "glyph": "sabadell",
       "tile": "#9CCBFA",
       "accent": "#FFC53D",
@@ -5275,6 +5523,7 @@
     {
       "drawable": "ic_wattpad",
       "label": "Wattpad",
+      "category": "media",
       "glyph": "wattpad",
       "tile": "#FFC8A0",
       "accent": "#FFFDF6",
@@ -5286,6 +5535,7 @@
     {
       "drawable": "ic_webtoon",
       "label": "WEBTOON",
+      "category": "media",
       "glyph": "webtoon",
       "tile": "#A8EFA0",
       "accent": "#00C853",
@@ -5297,6 +5547,7 @@
     {
       "drawable": "ic_medium",
       "label": "Medium",
+      "category": "news",
       "glyph": "medium",
       "tile": "#E9E6DD",
       "accent": "#2F2A3A",
@@ -5310,6 +5561,7 @@
     {
       "drawable": "ic_substack",
       "label": "Substack",
+      "category": "news",
       "glyph": "substack",
       "tile": "#FFCDAD",
       "accent": "#FF6719",
@@ -5320,6 +5572,7 @@
     {
       "drawable": "ic_patreon",
       "label": "Patreon",
+      "category": "social",
       "glyph": "patreon",
       "tile": "#FFC2B5",
       "accent": "#FF424D",
@@ -5333,6 +5586,7 @@
     {
       "drawable": "ic_badoo",
       "label": "Badoo",
+      "category": "social",
       "glyph": "badoo",
       "tile": "#CDBEFF",
       "accent": "#783BF9",
@@ -5343,6 +5597,7 @@
     {
       "drawable": "ic_truecaller",
       "label": "Truecaller",
+      "category": "social",
       "glyph": "truecaller",
       "tile": "#A9C8FF",
       "accent": "#1F8BFF",
@@ -5356,6 +5611,7 @@
     {
       "drawable": "ic_subwaysurfers",
       "label": "Subway Surfers",
+      "category": "games",
       "glyph": "subwaysurfers",
       "tile": "#FFD98A",
       "accent": "#FF5C8A",
@@ -5376,6 +5632,7 @@
     {
       "drawable": "ic_chess",
       "label": "Chess",
+      "category": "games",
       "glyph": "chess",
       "tile": "#CDE8A6",
       "accent": "#FFFDF6",
@@ -5388,6 +5645,7 @@
     {
       "drawable": "ic_genshin",
       "label": "Genshin Impact",
+      "category": "games",
       "glyph": "genshin",
       "tile": "#F7E9C8",
       "accent": "#7FA8FF",
@@ -5402,6 +5660,7 @@
     {
       "drawable": "ic_pubg",
       "label": "PUBG Mobile",
+      "category": "games",
       "glyph": "pubg",
       "tile": "#FFDD99",
       "accent": "#7A8499",
@@ -5414,6 +5673,7 @@
     {
       "drawable": "ic_nytgames",
       "label": "NYT Games",
+      "category": "games",
       "glyph": "nytgames",
       "tile": "#E9E6DD",
       "accent": "#F5C518",
@@ -5426,6 +5686,7 @@
     {
       "drawable": "ic_royalmatch",
       "label": "Royal Match",
+      "category": "games",
       "glyph": "royalmatch",
       "tile": "#A9C8FF",
       "accent": "#F2453D",
@@ -5438,6 +5699,7 @@
     {
       "drawable": "ic_pokemontcg",
       "label": "Pokémon TCG Pocket",
+      "category": "games",
       "glyph": "pokemontcg",
       "tile": "#FFE38F",
       "accent": "#3B6FD9",
@@ -5450,6 +5712,7 @@
     {
       "drawable": "ic_kahoot",
       "label": "Kahoot!",
+      "category": "learning",
       "glyph": "kahoot",
       "tile": "#CDBEFF",
       "accent": "#E21B3C",
@@ -5466,6 +5729,7 @@
     {
       "drawable": "ic_photomath",
       "label": "Photomath",
+      "category": "learning",
       "glyph": "photomath",
       "tile": "#FFC2C2",
       "accent": "#E8352E",
@@ -5479,6 +5743,7 @@
     {
       "drawable": "ic_busuu",
       "label": "Busuu",
+      "category": "learning",
       "glyph": "busuu",
       "tile": "#B5D0FF",
       "accent": "#116EEE",
@@ -5491,6 +5756,7 @@
     {
       "drawable": "ic_googleone",
       "label": "Google One",
+      "category": "google",
       "glyph": "googleone",
       "tile": "#FBF4E2",
       "accent": "#4C8DF6",
@@ -5503,6 +5769,7 @@
     {
       "drawable": "ic_googlenews",
       "label": "Google News",
+      "category": "news",
       "glyph": "googlenews",
       "tile": "#FBF4E2",
       "accent": "#4C8DF6",
@@ -5515,6 +5782,7 @@
     {
       "drawable": "ic_alexa",
       "label": "Alexa",
+      "category": "work",
       "glyph": "alexa",
       "tile": "#A6E3F5",
       "accent": "#31C4F3",
@@ -5527,6 +5795,7 @@
     {
       "drawable": "ic_mihome",
       "label": "Mi Home",
+      "category": "work",
       "glyph": "mihome",
       "tile": "#B5F2C8",
       "accent": "#FF6900",
@@ -5540,6 +5809,7 @@
     {
       "drawable": "ic_onepassword",
       "label": "1Password",
+      "category": "work",
       "glyph": "onepassword",
       "tile": "#B5D0FF",
       "accent": "#1A8CFF",
@@ -5550,6 +5820,7 @@
     {
       "drawable": "ic_bankinter",
       "label": "Bankinter",
+      "category": "money",
       "glyph": "bankinter",
       "tile": "#FFCDA6",
       "accent": "#FF7300",
@@ -5560,6 +5831,7 @@
     {
       "drawable": "ic_linear",
       "label": "Linear",
+      "category": "work",
       "glyph": "linear",
       "tile": "#CFCEFF",
       "accent": "#5E6AD2",
@@ -5570,6 +5842,7 @@
     {
       "drawable": "ic_splitwise",
       "label": "Splitwise",
+      "category": "money",
       "glyph": "splitwise",
       "tile": "#B5F2DE",
       "accent": "#1CC29F",
@@ -5581,6 +5854,7 @@
     {
       "drawable": "ic_tricount",
       "label": "Tricount",
+      "category": "money",
       "glyph": "tricount",
       "tile": "#C2E3FF",
       "accent": "#FF7A59",
@@ -5593,6 +5867,7 @@
     {
       "drawable": "ic_groupon",
       "label": "Groupon",
+      "category": "shopping",
       "glyph": "groupon",
       "tile": "#B8ECA6",
       "accent": "#53A318",
@@ -5605,6 +5880,7 @@
     {
       "drawable": "ic_psexpress",
       "label": "Photoshop Express",
+      "category": "creative",
       "glyph": "psexpress",
       "tile": "#2B3A5C",
       "accent": "#31A8FF",
@@ -5618,6 +5894,7 @@
     {
       "drawable": "ic_facetune",
       "label": "Facetune",
+      "category": "creative",
       "glyph": "facetune",
       "tile": "#E9E6DD",
       "accent": "#FF8FB8",
@@ -5628,6 +5905,7 @@
     {
       "drawable": "ic_safety",
       "label": "Personal Safety",
+      "category": "system",
       "glyph": "safety",
       "tile": "#D5E3FF",
       "accent": "#EA4335",
@@ -5639,6 +5917,7 @@
     {
       "drawable": "ic_nowplaying",
       "label": "Now Playing",
+      "category": "system",
       "glyph": "nowplaying",
       "tile": "#D5DCFF",
       "accent": "#2F2A3A",
@@ -5650,6 +5929,7 @@
     {
       "drawable": "ic_pixeltips",
       "label": "Pixel Tips",
+      "category": "system",
       "glyph": "pixeltips",
       "tile": "#FBF4E2",
       "accent": "#6FA8FF",
@@ -5672,6 +5952,7 @@
     {
       "drawable": "ic_chollometro",
       "label": "Chollometro",
+      "category": "shopping",
       "glyph": "chollometro",
       "tile": "#FFCDA6",
       "accent": "#FF5A1F",
@@ -5684,6 +5965,7 @@
     {
       "drawable": "ic_clave",
       "label": "Cl@ve",
+      "category": "work",
       "glyph": "clave",
       "tile": "#FFC2C2",
       "accent": "#C8102E",
@@ -5695,6 +5977,7 @@
     {
       "drawable": "ic_prequel",
       "label": "Prequel",
+      "category": "creative",
       "glyph": "prequel",
       "tile": "#2F2A3A",
       "accent": "#FFFDF6",
@@ -5707,6 +5990,7 @@
     {
       "drawable": "ic_luminar",
       "label": "Luminar",
+      "category": "creative",
       "glyph": "luminar",
       "tile": "#CDDAFF",
       "accent": "#FF6F8F",
@@ -5718,6 +6002,7 @@
     {
       "drawable": "ic_oldroll",
       "label": "OldRoll",
+      "category": "creative",
       "glyph": "oldroll",
       "tile": "#FFE3B0",
       "accent": "#FFC53D",
@@ -5731,6 +6016,7 @@
     {
       "drawable": "ic_olauncher",
       "label": "Olauncher",
+      "category": "system",
       "glyph": "olauncher",
       "tile": "#E9E6DD",
       "accent": "#2F2A3A",
@@ -5741,6 +6027,7 @@
     {
       "drawable": "ic_grab",
       "label": "Grab",
+      "category": "travel",
       "glyph": "grab",
       "tile": "#B5F2C2",
       "accent": "#00B14F",
@@ -5770,6 +6057,7 @@
     {
       "drawable": "ic_vk",
       "label": "VK",
+      "category": "social",
       "glyph": "vk",
       "tile": "#B5D0FF",
       "accent": "#0077FF",
@@ -5798,6 +6086,7 @@
     {
       "drawable": "ic_ticktick",
       "label": "TickTick",
+      "category": "work",
       "glyph": "ticktick",
       "tile": "#B5C8FF",
       "accent": "#4772FA",
@@ -5824,6 +6113,7 @@
     {
       "drawable": "ic_flipkart",
       "label": "Flipkart",
+      "category": "shopping",
       "glyph": "flipkart",
       "tile": "#FFE38F",
       "accent": "#2874F0",
@@ -5849,6 +6139,7 @@
     {
       "drawable": "ic_mercadolibre",
       "label": "Mercado Libre",
+      "category": "shopping",
       "glyph": "mercadolibre",
       "tile": "#FFE680",
       "accent": "#2D3277",
@@ -5869,6 +6160,7 @@
     {
       "drawable": "ic_mercadopago",
       "label": "Mercado Pago",
+      "category": "money",
       "glyph": "mercadopago",
       "tile": "#B5E0FF",
       "accent": "#00A5E0",
@@ -5882,6 +6174,7 @@
     {
       "drawable": "ic_accuweather",
       "label": "AccuWeather",
+      "category": "work",
       "glyph": "accuweather",
       "tile": "#FFDDB8",
       "accent": "#F26B1D",
@@ -5901,6 +6194,7 @@
     {
       "drawable": "ic_hillclimb",
       "label": "Hill Climb Racing",
+      "category": "games",
       "glyph": "hillclimb",
       "tile": "#B5E0FF",
       "accent": "#5BBF3B",
@@ -5919,6 +6213,7 @@
     {
       "drawable": "ic_mxplayer",
       "label": "MX Player",
+      "category": "media",
       "glyph": "mxplayer",
       "tile": "#B5D0FF",
       "accent": "#2F7FE0",
@@ -5942,6 +6237,7 @@
     {
       "drawable": "ic_expressvpn",
       "label": "ExpressVPN",
+      "category": "work",
       "glyph": "expressvpn",
       "tile": "#F2A8A8",
       "accent": "#FFFDF6",
@@ -5958,6 +6254,7 @@
     {
       "drawable": "ic_khanacademy",
       "label": "Khan Academy",
+      "category": "learning",
       "glyph": "khanacademy",
       "tile": "#B5ECD3",
       "accent": "#14BF96",
@@ -5973,6 +6270,7 @@
     {
       "drawable": "ic_windy",
       "label": "Windy",
+      "category": "work",
       "glyph": "windy",
       "tile": "#F2B0A8",
       "accent": "#FFFDF6",
@@ -5988,6 +6286,7 @@
     {
       "drawable": "ic_eightballpool",
       "label": "8 Ball Pool",
+      "category": "games",
       "glyph": "eightballpool",
       "tile": "#A8E6A0",
       "accent": "#2F2A3A",
@@ -6003,6 +6302,7 @@
     {
       "drawable": "ic_pvz",
       "label": "Plants vs. Zombies",
+      "category": "games",
       "glyph": "pvz",
       "tile": "#BDF099",
       "accent": "#FFC53D",
@@ -6019,6 +6319,7 @@
     {
       "drawable": "ic_yelp",
       "label": "Yelp",
+      "category": "food",
       "glyph": "yelp",
       "tile": "#FFC2C2",
       "accent": "#D32323",
@@ -6033,6 +6334,7 @@
     {
       "drawable": "ic_walmart",
       "label": "Walmart",
+      "category": "shopping",
       "glyph": "walmart",
       "tile": "#A9C8FF",
       "accent": "#FFC220",
@@ -6047,6 +6349,7 @@
     {
       "drawable": "ic_target",
       "label": "Target",
+      "category": "shopping",
       "glyph": "target",
       "tile": "#FFC2C2",
       "accent": "#CC0000",
@@ -6061,6 +6364,7 @@
     {
       "drawable": "ic_quora",
       "label": "Quora",
+      "category": "social",
       "glyph": "quora",
       "tile": "#FFC2C2",
       "accent": "#B92B27",
@@ -6075,6 +6379,7 @@
     {
       "drawable": "ic_talkingtom",
       "label": "My Talking Tom",
+      "category": "games",
       "glyph": "talkingtom",
       "tile": "#CDE6FF",
       "accent": "#9AA3AE",
@@ -6090,6 +6395,7 @@
     {
       "drawable": "ic_geforcenow",
       "label": "GeForce NOW",
+      "category": "games",
       "glyph": "geforcenow",
       "tile": "#C4F099",
       "accent": "#2F2A3A",
@@ -6105,6 +6411,7 @@
     {
       "drawable": "ic_dominos",
       "label": "Domino's",
+      "category": "food",
       "glyph": "dominos",
       "tile": "#B5D0FF",
       "accent": "#E31837",
@@ -6120,6 +6427,7 @@
     {
       "drawable": "ic_venmo",
       "label": "Venmo",
+      "category": "money",
       "glyph": "venmo",
       "tile": "#B5DAFF",
       "accent": "#008CFF",
@@ -6133,6 +6441,7 @@
     {
       "drawable": "ic_cashapp",
       "label": "Cash App",
+      "category": "money",
       "glyph": "cashapp",
       "tile": "#B5F2B5",
       "accent": "#00C244",
@@ -6143,6 +6452,7 @@
     {
       "drawable": "ic_mobilelegends",
       "label": "Mobile Legends",
+      "category": "games",
       "glyph": "mobilelegends",
       "tile": "#A9B8FF",
       "accent": "#FFC53D",
@@ -6157,6 +6467,7 @@
     {
       "drawable": "ic_templerun",
       "label": "Temple Run",
+      "category": "games",
       "glyph": "templerun",
       "tile": "#FFD699",
       "accent": "#E0A93B",
@@ -6170,6 +6481,7 @@
     {
       "drawable": "ic_familylink",
       "label": "Family Link",
+      "category": "google",
       "glyph": "familylink",
       "tile": "#FBF4E2",
       "accent": "#4C8DF6",
@@ -6184,6 +6496,7 @@
     {
       "drawable": "ic_adidas",
       "label": "adidas",
+      "category": "shopping",
       "glyph": "adidas",
       "tile": "#E6E2EC",
       "accent": "#2F2A3A",
@@ -6197,6 +6510,7 @@
     {
       "drawable": "ic_callofduty",
       "label": "Call of Duty",
+      "category": "games",
       "glyph": "callofduty",
       "tile": "#3A3648",
       "accent": "#B8C0CC",
@@ -6210,6 +6524,7 @@
     {
       "drawable": "ic_zillow",
       "label": "Zillow",
+      "category": "shopping",
       "glyph": "zillow",
       "tile": "#B5D0FF",
       "accent": "#006AFF",
@@ -6222,6 +6537,7 @@
     {
       "drawable": "ic_ted",
       "label": "TED",
+      "category": "media",
       "glyph": "ted",
       "tile": "#FFC2C2",
       "accent": "#E62B1E",
@@ -6234,6 +6550,7 @@
     {
       "drawable": "ic_subway",
       "label": "Subway",
+      "category": "food",
       "glyph": "subway",
       "tile": "#FFE38F",
       "accent": "#F5A04A",
@@ -6247,6 +6564,7 @@
     {
       "drawable": "ic_shopee",
       "label": "Shopee",
+      "category": "shopping",
       "glyph": "shopee",
       "tile": "#FFC8B0",
       "accent": "#EE4D2D",
@@ -6262,6 +6580,7 @@
     {
       "drawable": "ic_peacock",
       "label": "Peacock",
+      "category": "media",
       "glyph": "peacock",
       "tile": "#D5DCFF",
       "accent": "#05ACC1",
@@ -6275,6 +6594,7 @@
     {
       "drawable": "ic_nytimes",
       "label": "The New York Times",
+      "category": "news",
       "glyph": "nytimes",
       "tile": "#E9E6DD",
       "accent": "#B8B4C4",
@@ -6287,6 +6607,7 @@
     {
       "drawable": "ic_nike",
       "label": "Nike",
+      "category": "shopping",
       "glyph": "nike",
       "tile": "#FFD9B8",
       "accent": "#F26B1D",
@@ -6299,6 +6620,7 @@
     {
       "drawable": "ic_office",
       "label": "Microsoft 365",
+      "category": "work",
       "glyph": "office",
       "tile": "#FFCDBD",
       "accent": "#EB3C00",
@@ -6311,6 +6633,7 @@
     {
       "drawable": "ic_lazada",
       "label": "Lazada",
+      "category": "shopping",
       "glyph": "lazada",
       "tile": "#CFC2FF",
       "accent": "#F53D7A",
@@ -6323,6 +6646,7 @@
     {
       "drawable": "ic_kayak",
       "label": "KAYAK",
+      "category": "travel",
       "glyph": "kayak",
       "tile": "#FFCDA6",
       "accent": "#FF690F",
@@ -6335,6 +6659,7 @@
     {
       "drawable": "ic_paramount",
       "label": "Paramount+",
+      "category": "media",
       "glyph": "paramount",
       "tile": "#A9C0FF",
       "accent": "#0064FF",
@@ -6347,6 +6672,7 @@
     {
       "drawable": "ic_weatherchannel",
       "label": "The Weather Channel",
+      "category": "work",
       "glyph": "weatherchannel",
       "tile": "#A9C0FF",
       "accent": "#FFC53D",
@@ -6358,6 +6684,7 @@
     {
       "drawable": "ic_tubi",
       "label": "Tubi",
+      "category": "media",
       "glyph": "tubi",
       "tile": "#FFDD99",
       "accent": "#7408FF",
@@ -6369,6 +6696,7 @@
     {
       "drawable": "ic_hayday",
       "label": "Hay Day",
+      "category": "games",
       "glyph": "hayday",
       "tile": "#B5E0FF",
       "accent": "#E8352E",
@@ -6380,6 +6708,7 @@
     {
       "drawable": "ic_samsungwallet",
       "label": "Samsung Wallet",
+      "category": "money",
       "glyph": "samsungwallet",
       "tile": "#B5C0FF",
       "accent": "#3D5BE8",
@@ -6392,6 +6721,7 @@
     {
       "drawable": "ic_hulu",
       "label": "Hulu",
+      "category": "media",
       "glyph": "hulu",
       "tile": "#B5F2C2",
       "accent": "#12B866",
@@ -6403,6 +6733,7 @@
     {
       "drawable": "ic_freefire",
       "label": "Free Fire",
+      "category": "games",
       "glyph": "freefire",
       "tile": "#3A3648",
       "accent": "#FF7A1A",
@@ -6417,6 +6748,7 @@
     {
       "drawable": "ic_coinmaster",
       "label": "Coin Master",
+      "category": "games",
       "glyph": "coinmaster",
       "tile": "#FFE38F",
       "accent": "#FFC53D",
@@ -6427,6 +6759,7 @@
     {
       "drawable": "ic_robinhood",
       "label": "Robinhood",
+      "category": "money",
       "glyph": "robinhood",
       "tile": "#CDF2A6",
       "accent": "#FFFDF6",
@@ -6437,6 +6770,7 @@
     {
       "drawable": "ic_radio",
       "label": "Radio",
+      "category": "system",
       "glyph": "radio",
       "tile": "#FFD8A8",
       "accent": "#F09A5E",
@@ -6491,6 +6825,7 @@
     {
       "drawable": "ic_flashlight",
       "label": "Flashlight",
+      "category": "system",
       "glyph": "flashlight",
       "tile": "#FFE9A6",
       "accent": "#FFD23F",
@@ -6527,6 +6862,7 @@
     {
       "drawable": "ic_compass",
       "label": "Compass",
+      "category": "system",
       "glyph": "compass",
       "tile": "#FFC2C2",
       "accent": "#F0524A",
@@ -6553,6 +6889,7 @@
     {
       "drawable": "ic_scanner",
       "label": "QR scanner",
+      "category": "system",
       "glyph": "scanner",
       "tile": "#CDEFD8",
       "accent": "#2FBF71",
@@ -6626,6 +6963,7 @@
     {
       "drawable": "ic_simtoolkit",
       "label": "SIM toolkit",
+      "category": "system",
       "glyph": "simtoolkit",
       "tile": "#D9CEF7",
       "accent": "#8E78E6",
@@ -6701,6 +7039,7 @@
     {
       "drawable": "ic_keyboard",
       "label": "Keyboard",
+      "category": "system",
       "glyph": "keyboard",
       "tile": "#CFE3FF",
       "accent": "#8FB8FF",
@@ -6757,6 +7096,7 @@
     {
       "drawable": "ic_downloads",
       "label": "Downloads",
+      "category": "system",
       "glyph": "downloads",
       "tile": "#B5F2DE",
       "accent": "#35AFA2",
@@ -6796,6 +7136,7 @@
     {
       "drawable": "ic_browser",
       "label": "Browser",
+      "category": "system",
       "glyph": "browser",
       "tile": "#B5D0FF",
       "accent": "#4C8DF6",
@@ -6816,6 +7157,7 @@
     {
       "drawable": "ic_music",
       "label": "Music",
+      "category": "system",
       "glyph": "music",
       "tile": "#FFC2DD",
       "accent": "#FF6FA8",
@@ -6873,6 +7215,7 @@
     {
       "drawable": "ic_player",
       "label": "Video player",
+      "category": "system",
       "glyph": "player",
       "tile": "#D9CEF7",
       "accent": "#6B4FD8",
@@ -6977,6 +7320,7 @@
     {
       "drawable": "ic_pdf",
       "label": "PDF reader",
+      "category": "system",
       "glyph": "pdf",
       "tile": "#FFC2C2",
       "accent": "#E8352E",
@@ -7045,6 +7389,7 @@
     {
       "drawable": "ic_printer",
       "label": "Printer",
+      "category": "system",
       "glyph": "printer",
       "tile": "#CFE3FF",
       "accent": "#5F7ED0",
@@ -7080,6 +7425,7 @@
     {
       "drawable": "ic_search",
       "label": "Search",
+      "category": "system",
       "glyph": "search",
       "tile": "#FFE9A6",
       "accent": "#FFD23F",
@@ -7099,6 +7445,7 @@
     {
       "drawable": "ic_themes",
       "label": "Themes",
+      "category": "system",
       "glyph": "themes",
       "tile": "#FFC2DD",
       "accent": "#FF6FA8",
@@ -7114,6 +7461,7 @@
     {
       "drawable": "ic_remote",
       "label": "Remote",
+      "category": "system",
       "glyph": "remote",
       "tile": "#FFD8A8",
       "accent": "#FF6900",
@@ -7126,6 +7474,7 @@
     {
       "drawable": "ic_gamespace",
       "label": "Game space",
+      "category": "system",
       "glyph": "gamespace",
       "tile": "#D9CEF7",
       "accent": "#8E78E6",
@@ -7147,6 +7496,7 @@
     {
       "drawable": "ic_phoneclone",
       "label": "Phone clone",
+      "category": "system",
       "glyph": "phoneclone",
       "tile": "#B5F2DE",
       "accent": "#35AFA2",
@@ -7158,6 +7508,7 @@
     {
       "drawable": "ic_googleearth",
       "label": "Google Earth",
+      "category": "google",
       "glyph": "googleearth",
       "tile": "#B5D0FF",
       "accent": "#4C8DF6",
@@ -7172,6 +7523,7 @@
     {
       "drawable": "ic_googlechat",
       "label": "Google Chat",
+      "category": "google",
       "glyph": "googlechat",
       "tile": "#B5F2C8",
       "accent": "#34B36A",
@@ -7184,6 +7536,7 @@
     {
       "drawable": "ic_googlevoice",
       "label": "Google Voice",
+      "category": "google",
       "glyph": "googlevoice",
       "tile": "#B5E8E0",
       "accent": "#1FA78F",
@@ -7194,6 +7547,7 @@
     {
       "drawable": "ic_gpay",
       "label": "Google Pay",
+      "category": "money",
       "glyph": "gpay",
       "tile": "#FBF4E2",
       "accent": "#4C8DF6",
@@ -7207,6 +7561,7 @@
     {
       "drawable": "ic_androidauto",
       "label": "Android Auto",
+      "category": "google",
       "glyph": "androidauto",
       "tile": "#B5D0FF",
       "accent": "#4C8DF6",
@@ -7221,6 +7576,7 @@
     {
       "drawable": "ic_gboard",
       "label": "Gboard",
+      "category": "google",
       "glyph": "gboard",
       "tile": "#CFE3FF",
       "accent": "#4C8DF6",
@@ -7238,6 +7594,7 @@
     {
       "drawable": "ic_wellbeing",
       "label": "Digital Wellbeing",
+      "category": "google",
       "glyph": "wellbeing",
       "tile": "#B5F2C8",
       "accent": "#34B36A",
@@ -7251,6 +7608,7 @@
     {
       "drawable": "ic_youtubetv",
       "label": "YouTube TV",
+      "category": "media",
       "glyph": "youtubetv",
       "tile": "#FFC2C2",
       "accent": "#FF3B30",
@@ -7264,6 +7622,7 @@
     {
       "drawable": "ic_mstodo",
       "label": "Microsoft To Do",
+      "category": "work",
       "glyph": "mstodo",
       "tile": "#B5D0FF",
       "accent": "#2F7FE0",
@@ -7275,6 +7634,7 @@
     {
       "drawable": "ic_bing",
       "label": "Bing",
+      "category": "work",
       "glyph": "bing",
       "tile": "#B5E8E0",
       "accent": "#0C8484",
@@ -7298,6 +7658,7 @@
     {
       "drawable": "ic_gamepass",
       "label": "Game Pass",
+      "category": "games",
       "glyph": "gamepass",
       "tile": "#B5F2C8",
       "accent": "#107C10",
@@ -7309,6 +7670,7 @@
     {
       "drawable": "ic_mslens",
       "label": "Microsoft Lens",
+      "category": "work",
       "glyph": "mslens",
       "tile": "#FFC9B5",
       "accent": "#E8502E",
@@ -7320,6 +7682,7 @@
     {
       "drawable": "ic_fblite",
       "label": "Facebook Lite",
+      "category": "social",
       "glyph": "fblite",
       "tile": "#FBF4E2",
       "accent": "#3D6FE8",
@@ -7330,6 +7693,7 @@
     {
       "drawable": "ic_metaai",
       "label": "Meta AI",
+      "category": "ai",
       "glyph": "metaai",
       "tile": "#CFE3FF",
       "accent": "#0A7CFF",
@@ -7341,6 +7705,7 @@
     {
       "drawable": "ic_zalo",
       "label": "Zalo",
+      "category": "social",
       "glyph": "zalo",
       "tile": "#B5D0FF",
       "accent": "#0068FF",
@@ -7351,6 +7716,7 @@
     {
       "drawable": "ic_kakaotalk",
       "label": "KakaoTalk",
+      "category": "social",
       "glyph": "kakaotalk",
       "tile": "#FFE87A",
       "accent": "#3C1E1E",
@@ -7361,6 +7727,7 @@
     {
       "drawable": "ic_imo",
       "label": "imo",
+      "category": "social",
       "glyph": "imo",
       "tile": "#B5D0FF",
       "accent": "#0A8BFF",
@@ -7375,6 +7742,7 @@
     {
       "drawable": "ic_kik",
       "label": "Kik",
+      "category": "social",
       "glyph": "kik",
       "tile": "#D6F5A6",
       "accent": "#82BC23",
@@ -7385,6 +7753,7 @@
     {
       "drawable": "ic_likee",
       "label": "Likee",
+      "category": "social",
       "glyph": "likee",
       "tile": "#FFC2DD",
       "accent": "#FF3D7F",
@@ -7395,6 +7764,7 @@
     {
       "drawable": "ic_nextdoor",
       "label": "Nextdoor",
+      "category": "social",
       "glyph": "nextdoor",
       "tile": "#D6F5A6",
       "accent": "#7BC400",
@@ -7405,6 +7775,7 @@
     {
       "drawable": "ic_element",
       "label": "Element",
+      "category": "social",
       "glyph": "element",
       "tile": "#B5F2DE",
       "accent": "#0DBD8B",
@@ -7418,6 +7789,7 @@
     {
       "drawable": "ic_threema",
       "label": "Threema",
+      "category": "social",
       "glyph": "threema",
       "tile": "#C9F0C9",
       "accent": "#3FE669",
@@ -7431,6 +7803,7 @@
     {
       "drawable": "ic_samsungtvplus",
       "label": "Samsung TV Plus",
+      "category": "media",
       "glyph": "samsungtvplus",
       "tile": "#CFCEFF",
       "accent": "#5B5BE6",
@@ -7441,6 +7814,7 @@
     {
       "drawable": "ic_samsungpass",
       "label": "Samsung Pass",
+      "category": "system",
       "glyph": "samsungpass",
       "tile": "#B5D0FF",
       "accent": "#2F5FE0",
@@ -7456,6 +7830,7 @@
     {
       "drawable": "ic_mibrowser",
       "label": "Mi Browser",
+      "category": "work",
       "glyph": "mibrowser",
       "tile": "#B5D0FF",
       "accent": "#2F7FE0",
@@ -7470,6 +7845,7 @@
     {
       "drawable": "ic_getapps",
       "label": "GetApps",
+      "category": "system",
       "glyph": "getapps",
       "tile": "#B5F2C8",
       "accent": "#19C26B",
@@ -7484,6 +7860,7 @@
     {
       "drawable": "ic_mistore",
       "label": "Mi Store",
+      "category": "system",
       "glyph": "mistore",
       "tile": "#FFD8A8",
       "accent": "#FF6900",
@@ -7499,6 +7876,7 @@
     {
       "drawable": "ic_appletv",
       "label": "Apple TV",
+      "category": "media",
       "glyph": "appletv",
       "tile": "#D8D8E0",
       "accent": "#1D1D1F",
@@ -7509,6 +7887,7 @@
     {
       "drawable": "ic_plutotv",
       "label": "Pluto TV",
+      "category": "media",
       "glyph": "plutotv",
       "tile": "#3A3350",
       "accent": "#FFE033",
@@ -7521,6 +7900,7 @@
     {
       "drawable": "ic_kick",
       "label": "Kick",
+      "category": "media",
       "glyph": "kick",
       "tile": "#3A3350",
       "accent": "#53FC18",
@@ -7532,6 +7912,7 @@
     {
       "drawable": "ic_dazn",
       "label": "DAZN",
+      "category": "news",
       "glyph": "dazn",
       "tile": "#EEF58A",
       "accent": "#0C161C",
@@ -7543,6 +7924,7 @@
     {
       "drawable": "ic_espn",
       "label": "ESPN",
+      "category": "news",
       "glyph": "espn",
       "tile": "#FFC2C2",
       "accent": "#E0241B",
@@ -7556,6 +7938,7 @@
     {
       "drawable": "ic_atresplayer",
       "label": "atresplayer",
+      "category": "media",
       "glyph": "atresplayer",
       "tile": "#FFD8A8",
       "accent": "#FF5A00",
@@ -7566,6 +7949,7 @@
     {
       "drawable": "ic_letterboxd",
       "label": "Letterboxd",
+      "category": "media",
       "glyph": "letterboxd",
       "tile": "#C9D6E8",
       "accent": "#FF8000",
@@ -7582,6 +7966,7 @@
     {
       "drawable": "ic_imdb",
       "label": "IMDb",
+      "category": "media",
       "glyph": "imdb",
       "tile": "#FFE87A",
       "accent": "#F5C518",
@@ -7594,6 +7979,7 @@
     {
       "drawable": "ic_justwatch",
       "label": "JustWatch",
+      "category": "media",
       "glyph": "justwatch",
       "tile": "#FFE9A6",
       "accent": "#FBC500",
@@ -7604,6 +7990,7 @@
     {
       "drawable": "ic_kodi",
       "label": "Kodi",
+      "category": "media",
       "glyph": "kodi",
       "tile": "#B5E3F5",
       "accent": "#17B2E7",
@@ -7615,6 +8002,7 @@
     {
       "drawable": "ic_stremio",
       "label": "Stremio",
+      "category": "media",
       "glyph": "stremio",
       "tile": "#D9CEF7",
       "accent": "#7B5BF5",
@@ -7627,6 +8015,7 @@
     {
       "drawable": "ic_jellyfin",
       "label": "Jellyfin",
+      "category": "media",
       "glyph": "jellyfin",
       "tile": "#D9CEF7",
       "accent": "#AA5CC3",
@@ -7640,6 +8029,7 @@
     {
       "drawable": "ic_bilibili",
       "label": "Bilibili",
+      "category": "media",
       "glyph": "bilibili",
       "tile": "#FFC2DD",
       "accent": "#FB7299",
@@ -7660,6 +8050,7 @@
     {
       "drawable": "ic_vimeo",
       "label": "Vimeo",
+      "category": "media",
       "glyph": "vimeo",
       "tile": "#B5E8F5",
       "accent": "#1AB7EA",
@@ -7670,6 +8061,7 @@
     {
       "drawable": "ic_roku",
       "label": "Roku",
+      "category": "media",
       "glyph": "roku",
       "tile": "#E3C2FF",
       "accent": "#6F1AB1",
@@ -7685,6 +8077,7 @@
     {
       "drawable": "ic_pandora",
       "label": "Pandora",
+      "category": "media",
       "glyph": "pandora",
       "tile": "#B5D0FF",
       "accent": "#3668FF",
@@ -7696,6 +8089,7 @@
     {
       "drawable": "ic_tunein",
       "label": "TuneIn",
+      "category": "media",
       "glyph": "tunein",
       "tile": "#B5F2E8",
       "accent": "#14D8CC",
@@ -7720,6 +8114,7 @@
     {
       "drawable": "ic_bandcamp",
       "label": "Bandcamp",
+      "category": "media",
       "glyph": "bandcamp",
       "tile": "#B5E3F5",
       "accent": "#1DA0C3",
@@ -7732,6 +8127,7 @@
     {
       "drawable": "ic_audiomack",
       "label": "Audiomack",
+      "category": "media",
       "glyph": "audiomack",
       "tile": "#FFD8A8",
       "accent": "#FFA200",
@@ -7742,6 +8138,7 @@
     {
       "drawable": "ic_genius",
       "label": "Genius",
+      "category": "media",
       "glyph": "genius",
       "tile": "#FFF59A",
       "accent": "#241C31",
@@ -7753,6 +8150,7 @@
     {
       "drawable": "ic_musixmatch",
       "label": "Musixmatch",
+      "category": "media",
       "glyph": "musixmatch",
       "tile": "#FFC2C2",
       "accent": "#FF5A4E",
@@ -7766,6 +8164,7 @@
     {
       "drawable": "ic_lastfm",
       "label": "Last.fm",
+      "category": "media",
       "glyph": "lastfm",
       "tile": "#FFC2C2",
       "accent": "#D51007",
@@ -7777,6 +8176,7 @@
     {
       "drawable": "ic_podcastaddict",
       "label": "Podcast Addict",
+      "category": "media",
       "glyph": "podcastaddict",
       "tile": "#FFD8A8",
       "accent": "#F4842D",
@@ -7788,6 +8188,7 @@
     {
       "drawable": "ic_storytel",
       "label": "Storytel",
+      "category": "media",
       "glyph": "storytel",
       "tile": "#FFD0A8",
       "accent": "#FF501C",
@@ -7798,6 +8199,7 @@
     {
       "drawable": "ic_libby",
       "label": "Libby",
+      "category": "media",
       "glyph": "libby",
       "tile": "#C2E8E3",
       "accent": "#D2386C",
@@ -7808,6 +8210,7 @@
     {
       "drawable": "ic_kobo",
       "label": "Kobo",
+      "category": "media",
       "glyph": "kobo",
       "tile": "#FFC2C2",
       "accent": "#BF0000",
@@ -7821,6 +8224,7 @@
     {
       "drawable": "ic_mangaplus",
       "label": "MANGA Plus",
+      "category": "media",
       "glyph": "mangaplus",
       "tile": "#FFC2C2",
       "accent": "#E60012",
@@ -7831,6 +8235,7 @@
     {
       "drawable": "ic_bbcnews",
       "label": "BBC News",
+      "category": "news",
       "glyph": "bbcnews",
       "tile": "#FFC2C2",
       "accent": "#B80000",
@@ -7844,6 +8249,7 @@
     {
       "drawable": "ic_cnn",
       "label": "CNN",
+      "category": "news",
       "glyph": "cnn",
       "tile": "#FFC2C2",
       "accent": "#CC0000",
@@ -7855,6 +8261,7 @@
     {
       "drawable": "ic_guardian",
       "label": "The Guardian",
+      "category": "news",
       "glyph": "guardian",
       "tile": "#B5C9E8",
       "accent": "#052962",
@@ -7865,6 +8272,7 @@
     {
       "drawable": "ic_flipboard",
       "label": "Flipboard",
+      "category": "news",
       "glyph": "flipboard",
       "tile": "#FFC2C2",
       "accent": "#E12828",
@@ -7877,6 +8285,7 @@
     {
       "drawable": "ic_feedly",
       "label": "Feedly",
+      "category": "news",
       "glyph": "feedly",
       "tile": "#C2F0C9",
       "accent": "#2BB24C",
@@ -7888,6 +8297,7 @@
     {
       "drawable": "ic_economist",
       "label": "The Economist",
+      "category": "news",
       "glyph": "economist",
       "tile": "#FFC2C2",
       "accent": "#E3120B",
@@ -7900,6 +8310,7 @@
     {
       "drawable": "ic_bloomberg",
       "label": "Bloomberg",
+      "category": "news",
       "glyph": "bloomberg",
       "tile": "#D8D8E0",
       "accent": "#1D1D1F",
@@ -7911,6 +8322,7 @@
     {
       "drawable": "ic_onefootball",
       "label": "OneFootball",
+      "category": "news",
       "glyph": "onefootball",
       "tile": "#DFF58A",
       "accent": "#241C31",
@@ -7923,6 +8335,7 @@
     {
       "drawable": "ic_sofascore",
       "label": "Sofascore",
+      "category": "news",
       "glyph": "sofascore",
       "tile": "#B5C9FF",
       "accent": "#374DF5",
@@ -7935,6 +8348,7 @@
     {
       "drawable": "ic_flashscore",
       "label": "Flashscore",
+      "category": "news",
       "glyph": "flashscore",
       "tile": "#FFC2C9",
       "accent": "#FF0046",
@@ -7946,6 +8360,7 @@
     {
       "drawable": "ic_fotmob",
       "label": "FotMob",
+      "category": "news",
       "glyph": "fotmob",
       "tile": "#C2F0C9",
       "accent": "#00985F",
@@ -7962,6 +8377,7 @@
     {
       "drawable": "ic_f1",
       "label": "F1",
+      "category": "news",
       "glyph": "f1",
       "tile": "#FFC2C2",
       "accent": "#E10600",
@@ -7976,6 +8392,7 @@
     {
       "drawable": "ic_nba",
       "label": "NBA",
+      "category": "news",
       "glyph": "nba",
       "tile": "#FFD0A8",
       "accent": "#F58426",
@@ -7995,6 +8412,7 @@
     {
       "drawable": "ic_elpais",
       "label": "El País",
+      "category": "news",
       "glyph": "elpais",
       "tile": "#C9D6E8",
       "accent": "#1D3557",
@@ -8006,6 +8424,7 @@
     {
       "drawable": "ic_premierleague",
       "label": "Premier League",
+      "category": "news",
       "glyph": "premierleague",
       "tile": "#E3C2FF",
       "accent": "#3D195B",
@@ -8017,6 +8436,7 @@
     {
       "drawable": "ic_skyshowtime",
       "label": "SkyShowtime",
+      "category": "media",
       "glyph": "skyshowtime",
       "tile": "#E3C2FF",
       "accent": "#6A1FD0",
@@ -8030,6 +8450,7 @@
     {
       "drawable": "ic_uniqlo",
       "label": "UNIQLO",
+      "category": "shopping",
       "glyph": "uniqlo",
       "tile": "#FFC2C2",
       "accent": "#E60012",
@@ -8064,6 +8485,7 @@
     {
       "drawable": "ic_decathlon",
       "label": "Decathlon",
+      "category": "shopping",
       "glyph": "decathlon",
       "tile": "#B5D0FF",
       "accent": "#3643BA",
@@ -8082,6 +8504,7 @@
     {
       "drawable": "ic_carrefour",
       "label": "Carrefour",
+      "category": "shopping",
       "glyph": "carrefour",
       "tile": "#B5D0FF",
       "accent": "#1E5AA8",
@@ -8101,6 +8524,7 @@
     {
       "drawable": "ic_zalando",
       "label": "Zalando",
+      "category": "shopping",
       "glyph": "zalando",
       "tile": "#FFD8A8",
       "accent": "#FF6900",
@@ -8112,6 +8536,7 @@
     {
       "drawable": "ic_asos",
       "label": "ASOS",
+      "category": "shopping",
       "glyph": "asos",
       "tile": "#D8D8E0",
       "accent": "#2D2D2D",
@@ -8123,6 +8548,7 @@
     {
       "drawable": "ic_primark",
       "label": "Primark",
+      "category": "shopping",
       "glyph": "primark",
       "tile": "#B5E8F5",
       "accent": "#00AFDB",
@@ -8133,6 +8559,7 @@
     {
       "drawable": "ic_bershka",
       "label": "Bershka",
+      "category": "shopping",
       "glyph": "bershka",
       "tile": "#D8D8E0",
       "accent": "#2D2D2D",
@@ -8144,6 +8571,7 @@
     {
       "drawable": "ic_stradivarius",
       "label": "Stradivarius",
+      "category": "shopping",
       "glyph": "stradivarius",
       "tile": "#F5E6D8",
       "accent": "#E8A0B8",
@@ -8154,6 +8582,7 @@
     {
       "drawable": "ic_mango",
       "label": "MANGO",
+      "category": "shopping",
       "glyph": "mango",
       "tile": "#FFE9A6",
       "accent": "#FFB52E",
@@ -8165,6 +8594,7 @@
     {
       "drawable": "ic_leroymerlin",
       "label": "Leroy Merlin",
+      "category": "shopping",
       "glyph": "leroymerlin",
       "tile": "#C9F0A6",
       "accent": "#78BE20",
@@ -8176,6 +8606,7 @@
     {
       "drawable": "ic_mediamarkt",
       "label": "MediaMarkt",
+      "category": "shopping",
       "glyph": "mediamarkt",
       "tile": "#FFC2C2",
       "accent": "#DF0000",
@@ -8193,6 +8624,7 @@
     {
       "drawable": "ic_costco",
       "label": "Costco",
+      "category": "shopping",
       "glyph": "costco",
       "tile": "#FFC2C2",
       "accent": "#E31837",
@@ -8213,6 +8645,7 @@
     {
       "drawable": "ic_bestbuy",
       "label": "Best Buy",
+      "category": "shopping",
       "glyph": "bestbuy",
       "tile": "#C9D6FF",
       "accent": "#FFE000",
@@ -8227,6 +8660,7 @@
     {
       "drawable": "ic_alibaba",
       "label": "Alibaba",
+      "category": "shopping",
       "glyph": "alibaba",
       "tile": "#FFD8A8",
       "accent": "#FF6A00",
@@ -8237,6 +8671,7 @@
     {
       "drawable": "ic_olx",
       "label": "OLX",
+      "category": "shopping",
       "glyph": "olx",
       "tile": "#B5F2E8",
       "accent": "#23E5DB",
@@ -8314,6 +8749,7 @@
     {
       "drawable": "ic_milanuncios",
       "label": "Milanuncios",
+      "category": "shopping",
       "glyph": "milanuncios",
       "tile": "#D6F5A6",
       "accent": "#7AB800",
@@ -8324,6 +8760,7 @@
     {
       "drawable": "ic_idealista",
       "label": "idealista",
+      "category": "shopping",
       "glyph": "idealista",
       "tile": "#EDF7A0",
       "accent": "#C8E840",
@@ -8334,6 +8771,7 @@
     {
       "drawable": "ic_pullbear",
       "label": "Pull&Bear",
+      "category": "shopping",
       "glyph": "pullbear",
       "tile": "#E8DCCB",
       "accent": "#B08A62",
@@ -8345,6 +8783,7 @@
     {
       "drawable": "ic_sephora",
       "label": "Sephora",
+      "category": "shopping",
       "glyph": "sephora",
       "tile": "#F3D9E3",
       "accent": "#E0245E",
@@ -8355,6 +8794,7 @@
     {
       "drawable": "ic_kfc",
       "label": "KFC",
+      "category": "food",
       "glyph": "kfc",
       "tile": "#FFC2C2",
       "accent": "#E4002B",
@@ -8438,6 +8878,7 @@
     {
       "drawable": "ic_pizzahut",
       "label": "Pizza Hut",
+      "category": "food",
       "glyph": "pizzahut",
       "tile": "#FFC2C2",
       "accent": "#EE3124",
@@ -8511,6 +8952,7 @@
     {
       "drawable": "ic_tacobell",
       "label": "Taco Bell",
+      "category": "food",
       "glyph": "tacobell",
       "tile": "#E3C2FF",
       "accent": "#702082",
@@ -8529,6 +8971,7 @@
     {
       "drawable": "ic_dunkin",
       "label": "Dunkin'",
+      "category": "food",
       "glyph": "dunkin",
       "tile": "#FFD8C2",
       "accent": "#F0509A",
@@ -8543,6 +8986,7 @@
     {
       "drawable": "ic_zomato",
       "label": "Zomato",
+      "category": "food",
       "glyph": "zomato",
       "tile": "#FFC2C9",
       "accent": "#E23744",
@@ -8558,6 +9002,7 @@
     {
       "drawable": "ic_rappi",
       "label": "Rappi",
+      "category": "food",
       "glyph": "rappi",
       "tile": "#FFC9B5",
       "accent": "#FF441F",
@@ -8568,6 +9013,7 @@
     {
       "drawable": "ic_thefork",
       "label": "TheFork",
+      "category": "food",
       "glyph": "thefork",
       "tile": "#B5F2DE",
       "accent": "#1BA784",
@@ -8578,6 +9024,7 @@
     {
       "drawable": "ic_foodpanda",
       "label": "foodpanda",
+      "category": "food",
       "glyph": "foodpanda",
       "tile": "#FFC2DD",
       "accent": "#D70F64",
@@ -8590,6 +9037,7 @@
     {
       "drawable": "ic_instacart",
       "label": "Instacart",
+      "category": "food",
       "glyph": "instacart",
       "tile": "#C9F0C9",
       "accent": "#43B02A",
@@ -8601,6 +9049,7 @@
     {
       "drawable": "ic_lyft",
       "label": "Lyft",
+      "category": "travel",
       "glyph": "lyft",
       "tile": "#FFC2E8",
       "accent": "#FF00BF",
@@ -8611,6 +9060,7 @@
     {
       "drawable": "ic_easyjet",
       "label": "easyJet",
+      "category": "travel",
       "glyph": "easyjet",
       "tile": "#FFD8A8",
       "accent": "#FF6600",
@@ -8622,6 +9072,7 @@
     {
       "drawable": "ic_klm",
       "label": "KLM",
+      "category": "travel",
       "glyph": "klm",
       "tile": "#B5E3F5",
       "accent": "#00A1E4",
@@ -8632,6 +9083,7 @@
     {
       "drawable": "ic_airfrance",
       "label": "Air France",
+      "category": "travel",
       "glyph": "airfrance",
       "tile": "#C9D6E8",
       "accent": "#002157",
@@ -8644,6 +9096,7 @@
     {
       "drawable": "ic_britishairways",
       "label": "British Airways",
+      "category": "travel",
       "glyph": "britishairways",
       "tile": "#C9D6E8",
       "accent": "#075AAA",
@@ -8655,6 +9108,7 @@
     {
       "drawable": "ic_delta",
       "label": "Delta",
+      "category": "travel",
       "glyph": "delta",
       "tile": "#FFC2C2",
       "accent": "#C8102E",
@@ -8665,6 +9119,7 @@
     {
       "drawable": "ic_united",
       "label": "United",
+      "category": "travel",
       "glyph": "united",
       "tile": "#B5C9FF",
       "accent": "#0033A0",
@@ -8675,6 +9130,7 @@
     {
       "drawable": "ic_lufthansa",
       "label": "Lufthansa",
+      "category": "travel",
       "glyph": "lufthansa",
       "tile": "#C9D6E8",
       "accent": "#05164D",
@@ -8688,6 +9144,7 @@
     {
       "drawable": "ic_flixbus",
       "label": "FlixBus",
+      "category": "travel",
       "glyph": "flixbus",
       "tile": "#D6F5A6",
       "accent": "#73D700",
@@ -8699,6 +9156,7 @@
     {
       "drawable": "ic_renfe",
       "label": "Renfe",
+      "category": "travel",
       "glyph": "renfe",
       "tile": "#E3C2E8",
       "accent": "#8A0A5E",
@@ -8709,6 +9167,7 @@
     {
       "drawable": "ic_tripcom",
       "label": "Trip.com",
+      "category": "travel",
       "glyph": "tripcom",
       "tile": "#B5D0FF",
       "accent": "#2681FF",
@@ -8721,6 +9180,7 @@
     {
       "drawable": "ic_agoda",
       "label": "Agoda",
+      "category": "travel",
       "glyph": "agoda",
       "tile": "#D9CEF7",
       "accent": "#5392F9",
@@ -8732,6 +9192,7 @@
     {
       "drawable": "ic_hotelscom",
       "label": "Hotels.com",
+      "category": "travel",
       "glyph": "hotelscom",
       "tile": "#FFC2C9",
       "accent": "#EF3346",
@@ -8742,6 +9203,7 @@
     {
       "drawable": "ic_komoot",
       "label": "Komoot",
+      "category": "travel",
       "glyph": "komoot",
       "tile": "#C9F0A6",
       "accent": "#6AA127",
@@ -8757,6 +9219,7 @@
     {
       "drawable": "ic_alltrails",
       "label": "AllTrails",
+      "category": "travel",
       "glyph": "alltrails",
       "tile": "#C9F0C9",
       "accent": "#2C7A3F",
@@ -8768,6 +9231,7 @@
     {
       "drawable": "ic_flightradar",
       "label": "Flightradar24",
+      "category": "travel",
       "glyph": "flightradar",
       "tile": "#B5D0FF",
       "accent": "#FFC400",
@@ -8782,6 +9246,7 @@
     {
       "drawable": "ic_tesla",
       "label": "Tesla",
+      "category": "travel",
       "glyph": "tesla",
       "tile": "#FFC2C2",
       "accent": "#E82127",
@@ -8794,6 +9259,7 @@
     {
       "drawable": "ic_lime",
       "label": "Lime",
+      "category": "travel",
       "glyph": "lime",
       "tile": "#D6F5A6",
       "accent": "#32CD32",
@@ -8805,6 +9271,7 @@
     {
       "drawable": "ic_osmand",
       "label": "OsmAnd",
+      "category": "travel",
       "glyph": "osmand",
       "tile": "#FFD8A8",
       "accent": "#FF8800",
@@ -8817,6 +9284,7 @@
     {
       "drawable": "ic_imagin",
       "label": "imagin",
+      "category": "money",
       "glyph": "imagin",
       "tile": "#B5F2E8",
       "accent": "#00D7BE",
@@ -8830,6 +9298,7 @@
     {
       "drawable": "ic_traderepublic",
       "label": "Trade Republic",
+      "category": "money",
       "glyph": "traderepublic",
       "tile": "#D8D8E0",
       "accent": "#1D1D1F",
@@ -8841,6 +9310,7 @@
     {
       "drawable": "ic_etoro",
       "label": "eToro",
+      "category": "money",
       "glyph": "etoro",
       "tile": "#C9F0A6",
       "accent": "#6EBE1E",
@@ -8851,6 +9321,7 @@
     {
       "drawable": "ic_kraken",
       "label": "Kraken",
+      "category": "money",
       "glyph": "kraken",
       "tile": "#CDBEFF",
       "accent": "#7132F5",
@@ -8861,6 +9332,7 @@
     {
       "drawable": "ic_cryptocom",
       "label": "Crypto.com",
+      "category": "money",
       "glyph": "cryptocom",
       "tile": "#B5C9E8",
       "accent": "#03316C",
@@ -8873,6 +9345,7 @@
     {
       "drawable": "ic_metamask",
       "label": "MetaMask",
+      "category": "money",
       "glyph": "metamask",
       "tile": "#FFD8A8",
       "accent": "#F6851B",
@@ -8884,6 +9357,7 @@
     {
       "drawable": "ic_trustwallet",
       "label": "Trust Wallet",
+      "category": "money",
       "glyph": "trustwallet",
       "tile": "#B5D0FF",
       "accent": "#3375BB",
@@ -8899,6 +9373,7 @@
     {
       "drawable": "ic_bybit",
       "label": "Bybit",
+      "category": "money",
       "glyph": "bybit",
       "tile": "#FFE9A6",
       "accent": "#F7A600",
@@ -8910,6 +9385,7 @@
     {
       "drawable": "ic_chase",
       "label": "Chase",
+      "category": "money",
       "glyph": "chase",
       "tile": "#B5D0FF",
       "accent": "#117ACA",
@@ -8923,6 +9399,7 @@
     {
       "drawable": "ic_bankofamerica",
       "label": "Bank of America",
+      "category": "money",
       "glyph": "bankofamerica",
       "tile": "#C9D6E8",
       "accent": "#012169",
@@ -8938,6 +9415,7 @@
     {
       "drawable": "ic_capitalone",
       "label": "Capital One",
+      "category": "money",
       "glyph": "capitalone",
       "tile": "#C9D6E8",
       "accent": "#004977",
@@ -8954,6 +9432,7 @@
     {
       "drawable": "ic_amex",
       "label": "American Express",
+      "category": "money",
       "glyph": "amex",
       "tile": "#B5D0FF",
       "accent": "#006FCF",
@@ -8976,6 +9455,7 @@
     {
       "drawable": "ic_monzo",
       "label": "Monzo",
+      "category": "money",
       "glyph": "monzo",
       "tile": "#FFC9C2",
       "accent": "#FF4F40",
@@ -8990,6 +9470,7 @@
     {
       "drawable": "ic_nubank",
       "label": "Nubank",
+      "category": "money",
       "glyph": "nubank",
       "tile": "#E3C2FF",
       "accent": "#820AD1",
@@ -9008,6 +9489,7 @@
     {
       "drawable": "ic_paytm",
       "label": "Paytm",
+      "category": "money",
       "glyph": "paytm",
       "tile": "#B5E3F5",
       "accent": "#00BAF2",
@@ -9024,6 +9506,7 @@
     {
       "drawable": "ic_phonepe",
       "label": "PhonePe",
+      "category": "money",
       "glyph": "phonepe",
       "tile": "#E3C2FF",
       "accent": "#5F259F",
@@ -9041,6 +9524,7 @@
     {
       "drawable": "ic_alipay",
       "label": "Alipay",
+      "category": "money",
       "glyph": "alipay",
       "tile": "#B5D0FF",
       "accent": "#1677FF",
@@ -9053,6 +9537,7 @@
     {
       "drawable": "ic_abanca",
       "label": "ABANCA",
+      "category": "money",
       "glyph": "abanca",
       "tile": "#B5C9FF",
       "accent": "#5B87DA",
@@ -9063,6 +9548,7 @@
     {
       "drawable": "ic_unicaja",
       "label": "Unicaja",
+      "category": "money",
       "glyph": "unicaja",
       "tile": "#C9F0C9",
       "accent": "#00A859",
@@ -9074,6 +9560,7 @@
     {
       "drawable": "ic_tradingview",
       "label": "TradingView",
+      "category": "money",
       "glyph": "tradingview",
       "tile": "#B5D0FF",
       "accent": "#2962FF",
@@ -9084,6 +9571,7 @@
     {
       "drawable": "ic_yahoofinance",
       "label": "Yahoo Finance",
+      "category": "money",
       "glyph": "yahoofinance",
       "tile": "#E3C2FF",
       "accent": "#6001D2",
@@ -9095,6 +9583,7 @@
     {
       "drawable": "ic_coinmarketcap",
       "label": "CoinMarketCap",
+      "category": "money",
       "glyph": "coinmarketcap",
       "tile": "#B5C9FF",
       "accent": "#3861FB",
@@ -9105,6 +9594,7 @@
     {
       "drawable": "ic_bunq",
       "label": "bunq",
+      "category": "money",
       "glyph": "bunq",
       "tile": "#D8D8E0",
       "accent": "#1D1D1F",
@@ -9115,6 +9605,7 @@
     {
       "drawable": "ic_perplexity",
       "label": "Perplexity",
+      "category": "ai",
       "glyph": "perplexity",
       "tile": "#B5E8E0",
       "accent": "#20808D",
@@ -9127,6 +9618,7 @@
     {
       "drawable": "ic_deepseek",
       "label": "DeepSeek",
+      "category": "ai",
       "glyph": "deepseek",
       "tile": "#B5C9FF",
       "accent": "#4D6BFE",
@@ -9139,6 +9631,7 @@
     {
       "drawable": "ic_grok",
       "label": "Grok",
+      "category": "ai",
       "glyph": "grok",
       "tile": "#3A3350",
       "accent": "#FFFDF6",
@@ -9149,6 +9642,7 @@
     {
       "drawable": "ic_lechat",
       "label": "Le Chat",
+      "category": "ai",
       "glyph": "lechat",
       "tile": "#FFD8A8",
       "accent": "#FA520F",
@@ -9159,6 +9653,7 @@
     {
       "drawable": "ic_characterai",
       "label": "Character.AI",
+      "category": "ai",
       "glyph": "characterai",
       "tile": "#D8D8E0",
       "accent": "#2D2D2D",
@@ -9170,6 +9665,7 @@
     {
       "drawable": "ic_suno",
       "label": "Suno",
+      "category": "ai",
       "glyph": "suno",
       "tile": "#FFE9A6",
       "accent": "#FFB52E",
@@ -9180,6 +9676,7 @@
     {
       "drawable": "ic_asana",
       "label": "Asana",
+      "category": "work",
       "glyph": "asana",
       "tile": "#FFC9C2",
       "accent": "#F06A6A",
@@ -9191,6 +9688,7 @@
     {
       "drawable": "ic_jira",
       "label": "Jira",
+      "category": "work",
       "glyph": "jira",
       "tile": "#B5D0FF",
       "accent": "#2684FF",
@@ -9202,6 +9700,7 @@
     {
       "drawable": "ic_clickup",
       "label": "ClickUp",
+      "category": "work",
       "glyph": "clickup",
       "tile": "#E3C2FF",
       "accent": "#7B68EE",
@@ -9213,6 +9712,7 @@
     {
       "drawable": "ic_airtable",
       "label": "Airtable",
+      "category": "work",
       "glyph": "airtable",
       "tile": "#FFE9A6",
       "accent": "#FCB400",
@@ -9225,6 +9725,7 @@
     {
       "drawable": "ic_figma",
       "label": "Figma",
+      "category": "creative",
       "glyph": "figma",
       "tile": "#D8D8E0",
       "accent": "#A259FF",
@@ -9238,6 +9739,7 @@
     {
       "drawable": "ic_miro",
       "label": "Miro",
+      "category": "work",
       "glyph": "miro",
       "tile": "#FFF27A",
       "accent": "#FFD02F",
@@ -9248,6 +9750,7 @@
     {
       "drawable": "ic_forest",
       "label": "Forest",
+      "category": "work",
       "glyph": "forest",
       "tile": "#C9F0C9",
       "accent": "#6AAE5B",
@@ -9264,6 +9767,7 @@
     {
       "drawable": "ic_protondrive",
       "label": "Proton Drive",
+      "category": "work",
       "glyph": "protondrive",
       "tile": "#CDBEFF",
       "accent": "#6D4AFF",
@@ -9274,6 +9778,7 @@
     {
       "drawable": "ic_protonpass",
       "label": "Proton Pass",
+      "category": "work",
       "glyph": "protonpass",
       "tile": "#CDBEFF",
       "accent": "#6D4AFF",
@@ -9285,6 +9790,7 @@
     {
       "drawable": "ic_lastpass",
       "label": "LastPass",
+      "category": "work",
       "glyph": "lastpass",
       "tile": "#FFC2C2",
       "accent": "#D32D27",
@@ -9299,6 +9805,7 @@
     {
       "drawable": "ic_dashlane",
       "label": "Dashlane",
+      "category": "work",
       "glyph": "dashlane",
       "tile": "#B5E8E0",
       "accent": "#0E353D",
@@ -9314,6 +9821,7 @@
     {
       "drawable": "ic_mega",
       "label": "MEGA",
+      "category": "work",
       "glyph": "mega",
       "tile": "#FFC2C2",
       "accent": "#D9272E",
@@ -9332,6 +9840,7 @@
     {
       "drawable": "ic_box",
       "label": "Box",
+      "category": "work",
       "glyph": "box",
       "tile": "#B5D0FF",
       "accent": "#0061D5",
@@ -9351,6 +9860,7 @@
     {
       "drawable": "ic_wetransfer",
       "label": "WeTransfer",
+      "category": "work",
       "glyph": "wetransfer",
       "tile": "#D8D8E0",
       "accent": "#409FFF",
@@ -9361,6 +9871,7 @@
     {
       "drawable": "ic_adobescan",
       "label": "Adobe Scan",
+      "category": "work",
       "glyph": "adobescan",
       "tile": "#B5E8E0",
       "accent": "#00A19B",
@@ -9372,6 +9883,7 @@
     {
       "drawable": "ic_adobeexpress",
       "label": "Adobe Express",
+      "category": "creative",
       "glyph": "adobeexpress",
       "tile": "#E3C2FF",
       "accent": "#FF3366",
@@ -9384,6 +9896,7 @@
     {
       "drawable": "ic_inshot",
       "label": "InShot",
+      "category": "creative",
       "glyph": "inshot",
       "tile": "#FFC2C9",
       "accent": "#F5365C",
@@ -9396,6 +9909,7 @@
     {
       "drawable": "ic_remini",
       "label": "Remini",
+      "category": "creative",
       "glyph": "remini",
       "tile": "#FFC2C2",
       "accent": "#E8352E",
@@ -9411,6 +9925,7 @@
     {
       "drawable": "ic_ifttt",
       "label": "IFTTT",
+      "category": "work",
       "glyph": "ifttt",
       "tile": "#D8D8E0",
       "accent": "#2D2D2D",
@@ -9426,6 +9941,7 @@
     {
       "drawable": "ic_tasker",
       "label": "Tasker",
+      "category": "work",
       "glyph": "tasker",
       "tile": "#FFD8A8",
       "accent": "#F59B23",
@@ -9437,6 +9953,7 @@
     {
       "drawable": "ic_termux",
       "label": "Termux",
+      "category": "work",
       "glyph": "termux",
       "tile": "#D8D8E0",
       "accent": "#2D2D2D",
@@ -9461,6 +9978,7 @@
     {
       "drawable": "ic_homeassistant",
       "label": "Home Assistant",
+      "category": "work",
       "glyph": "homeassistant",
       "tile": "#B5E3F5",
       "accent": "#18BCF2",
@@ -9472,6 +9990,7 @@
     {
       "drawable": "ic_wireguard",
       "label": "WireGuard",
+      "category": "work",
       "glyph": "wireguard",
       "tile": "#FFC2C2",
       "accent": "#88171A",
@@ -9482,6 +10001,7 @@
     {
       "drawable": "ic_warp",
       "label": "1.1.1.1",
+      "category": "work",
       "glyph": "warp",
       "tile": "#FFD8A8",
       "accent": "#F6821F",
@@ -9493,6 +10013,7 @@
     {
       "drawable": "ic_surfshark",
       "label": "Surfshark",
+      "category": "work",
       "glyph": "surfshark",
       "tile": "#B5F2E8",
       "accent": "#1EBFBF",
@@ -9503,6 +10024,7 @@
     {
       "drawable": "ic_teamviewer",
       "label": "TeamViewer",
+      "category": "work",
       "glyph": "teamviewer",
       "tile": "#B5D0FF",
       "accent": "#0E8EE9",
@@ -9513,6 +10035,7 @@
     {
       "drawable": "ic_anydesk",
       "label": "AnyDesk",
+      "category": "work",
       "glyph": "anydesk",
       "tile": "#FFC2C2",
       "accent": "#EF443B",
@@ -9525,6 +10048,7 @@
     {
       "drawable": "ic_speedtest",
       "label": "Speedtest",
+      "category": "work",
       "glyph": "speedtest",
       "tile": "#D8D8E0",
       "accent": "#141526",
@@ -9539,6 +10063,7 @@
     {
       "drawable": "ic_fdroid",
       "label": "F-Droid",
+      "category": "work",
       "glyph": "fdroid",
       "tile": "#B5D0FF",
       "accent": "#1976D2",
@@ -9554,6 +10079,7 @@
     {
       "drawable": "ic_torbrowser",
       "label": "Tor Browser",
+      "category": "work",
       "glyph": "torbrowser",
       "tile": "#E3C2FF",
       "accent": "#7D4698",
@@ -9566,6 +10092,7 @@
     {
       "drawable": "ic_vivaldi",
       "label": "Vivaldi",
+      "category": "work",
       "glyph": "vivaldi",
       "tile": "#FFC2C2",
       "accent": "#EF3939",
@@ -9619,6 +10146,7 @@
     {
       "drawable": "ic_gitlab",
       "label": "GitLab",
+      "category": "work",
       "glyph": "gitlab",
       "tile": "#FFD8A8",
       "accent": "#FC6D26",
@@ -9629,6 +10157,7 @@
     {
       "drawable": "ic_coursera",
       "label": "Coursera",
+      "category": "learning",
       "glyph": "coursera",
       "tile": "#B5C9FF",
       "accent": "#0056D2",
@@ -9641,6 +10170,7 @@
     {
       "drawable": "ic_udemy",
       "label": "Udemy",
+      "category": "learning",
       "glyph": "udemy",
       "tile": "#E3C2FF",
       "accent": "#A435F0",
@@ -9652,6 +10182,7 @@
     {
       "drawable": "ic_memrise",
       "label": "Memrise",
+      "category": "learning",
       "glyph": "memrise",
       "tile": "#C9F0C9",
       "accent": "#FFC001",
@@ -9662,6 +10193,7 @@
     {
       "drawable": "ic_ankidroid",
       "label": "AnkiDroid",
+      "category": "learning",
       "glyph": "ankidroid",
       "tile": "#B5D0FF",
       "accent": "#2D9BF0",
@@ -9675,6 +10207,7 @@
     {
       "drawable": "ic_wolframalpha",
       "label": "WolframAlpha",
+      "category": "learning",
       "glyph": "wolframalpha",
       "tile": "#FFC2C2",
       "accent": "#DD1100",
@@ -9685,6 +10218,7 @@
     {
       "drawable": "ic_geogebra",
       "label": "GeoGebra",
+      "category": "learning",
       "glyph": "geogebra",
       "tile": "#D9CEF7",
       "accent": "#6557D2",
@@ -9696,6 +10230,7 @@
     {
       "drawable": "ic_brainly",
       "label": "Brainly",
+      "category": "learning",
       "glyph": "brainly",
       "tile": "#C9E8FF",
       "accent": "#FF9EC4",
@@ -9708,6 +10243,7 @@
     {
       "drawable": "ic_moodle",
       "label": "Moodle",
+      "category": "learning",
       "glyph": "moodle",
       "tile": "#FFD8A8",
       "accent": "#F98012",
@@ -9719,6 +10255,7 @@
     {
       "drawable": "ic_grammarly",
       "label": "Grammarly",
+      "category": "work",
       "glyph": "grammarly",
       "tile": "#B5F2DE",
       "accent": "#15C39A",
@@ -9734,6 +10271,7 @@
     {
       "drawable": "ic_deepl",
       "label": "DeepL",
+      "category": "work",
       "glyph": "deepl",
       "tile": "#B5C9E8",
       "accent": "#0F2B46",
@@ -9749,6 +10287,7 @@
     {
       "drawable": "ic_wordreference",
       "label": "WordReference",
+      "category": "learning",
       "glyph": "wordreference",
       "tile": "#D9CEF7",
       "accent": "#4A3FA0",
@@ -9759,6 +10298,7 @@
     {
       "drawable": "ic_nikerun",
       "label": "Nike Run Club",
+      "category": "health",
       "glyph": "nikerun",
       "tile": "#E0F58A",
       "accent": "#C6F432",
@@ -9769,6 +10309,7 @@
     {
       "drawable": "ic_adidasrunning",
       "label": "adidas Running",
+      "category": "health",
       "glyph": "adidasrunning",
       "tile": "#D8D8E0",
       "accent": "#2D2D2D",
@@ -9780,6 +10321,7 @@
     {
       "drawable": "ic_peloton",
       "label": "Peloton",
+      "category": "health",
       "glyph": "peloton",
       "tile": "#FFC2C2",
       "accent": "#DF1C2F",
@@ -9790,6 +10332,7 @@
     {
       "drawable": "ic_zwift",
       "label": "Zwift",
+      "category": "health",
       "glyph": "zwift",
       "tile": "#FFD8A8",
       "accent": "#FC6719",
@@ -9800,6 +10343,7 @@
     {
       "drawable": "ic_oura",
       "label": "Oura",
+      "category": "health",
       "glyph": "oura",
       "tile": "#D8D8E0",
       "accent": "#C9B27A",
@@ -9810,6 +10354,7 @@
     {
       "drawable": "ic_zepp",
       "label": "Zepp",
+      "category": "health",
       "glyph": "zepp",
       "tile": "#B5E8E0",
       "accent": "#1FA78F",
@@ -9820,6 +10365,7 @@
     {
       "drawable": "ic_mifitness",
       "label": "Mi Fitness",
+      "category": "health",
       "glyph": "mifitness",
       "tile": "#FFD8A8",
       "accent": "#FF6900",
@@ -9833,6 +10379,7 @@
     {
       "drawable": "ic_sleepcycle",
       "label": "Sleep Cycle",
+      "category": "health",
       "glyph": "sleepcycle",
       "tile": "#C9CCF5",
       "accent": "#F28C28",
@@ -9843,6 +10390,7 @@
     {
       "drawable": "ic_clue",
       "label": "Clue",
+      "category": "health",
       "glyph": "clue",
       "tile": "#FFC2C2",
       "accent": "#F0544F",
@@ -9854,6 +10402,7 @@
     {
       "drawable": "ic_yazio",
       "label": "YAZIO",
+      "category": "health",
       "glyph": "yazio",
       "tile": "#B5D0FF",
       "accent": "#5FCB7A",
@@ -9868,6 +10417,7 @@
     {
       "drawable": "ic_daylio",
       "label": "Daylio",
+      "category": "health",
       "glyph": "daylio",
       "tile": "#C9F0C9",
       "accent": "#4CAF50",
@@ -9879,6 +10429,7 @@
     {
       "drawable": "ic_finch",
       "label": "Finch",
+      "category": "health",
       "glyph": "finch",
       "tile": "#B5E8F5",
       "accent": "#5BC8E8",
@@ -9890,6 +10441,7 @@
     {
       "drawable": "ic_yuka",
       "label": "Yuka",
+      "category": "health",
       "glyph": "yuka",
       "tile": "#C9F0C9",
       "accent": "#38B07A",
@@ -9901,6 +10453,7 @@
     {
       "drawable": "ic_fortnite",
       "label": "Fortnite",
+      "category": "games",
       "glyph": "fortnite",
       "tile": "#CDBEFF",
       "accent": "#7B3FE4",
@@ -9913,6 +10466,7 @@
     {
       "drawable": "ic_stardew",
       "label": "Stardew Valley",
+      "category": "games",
       "glyph": "stardew",
       "tile": "#C9F0A6",
       "accent": "#9B6BD8",
@@ -9929,6 +10483,7 @@
     {
       "drawable": "ic_starrail",
       "label": "Honkai: Star Rail",
+      "category": "games",
       "glyph": "starrail",
       "tile": "#C9CCF5",
       "accent": "#2B3A80",
@@ -9945,6 +10500,7 @@
     {
       "drawable": "ic_zzz",
       "label": "Zenless Zone Zero",
+      "category": "games",
       "glyph": "zzz",
       "tile": "#F5F58A",
       "accent": "#2D2D2D",
@@ -9961,6 +10517,7 @@
     {
       "drawable": "ic_pokemonunite",
       "label": "Pokémon UNITE",
+      "category": "games",
       "glyph": "pokemonunite",
       "tile": "#E3C2FF",
       "accent": "#7B3FE4",
@@ -9974,6 +10531,7 @@
     {
       "drawable": "ic_pokemonsleep",
       "label": "Pokémon Sleep",
+      "category": "games",
       "glyph": "pokemonsleep",
       "tile": "#B5D0FF",
       "accent": "#3E6C7A",
@@ -9985,6 +10543,7 @@
     {
       "drawable": "ic_mariokart",
       "label": "Mario Kart Tour",
+      "category": "games",
       "glyph": "mariokart",
       "tile": "#FFC2C2",
       "accent": "#E60012",
@@ -9998,6 +10557,7 @@
     {
       "drawable": "ic_mariorun",
       "label": "Super Mario Run",
+      "category": "games",
       "glyph": "mariorun",
       "tile": "#FFC2C2",
       "accent": "#FFD23F",
@@ -10009,6 +10569,7 @@
     {
       "drawable": "ic_eafc",
       "label": "EA SPORTS FC",
+      "category": "games",
       "glyph": "eafc",
       "tile": "#C9F0C9",
       "accent": "#1D1D1F",
@@ -10021,6 +10582,7 @@
     {
       "drawable": "ic_efootball",
       "label": "eFootball",
+      "category": "games",
       "glyph": "efootball",
       "tile": "#B5C9FF",
       "accent": "#0A2A8C",
@@ -10032,6 +10594,7 @@
     {
       "drawable": "ic_geometrydash",
       "label": "Geometry Dash",
+      "category": "games",
       "glyph": "geometrydash",
       "tile": "#B5E3F5",
       "accent": "#FFD23F",
@@ -10067,6 +10630,7 @@
     {
       "drawable": "ic_angrybirds",
       "label": "Angry Birds 2",
+      "category": "games",
       "glyph": "angrybirds",
       "tile": "#FFC2C2",
       "accent": "#E0241B",
@@ -10081,6 +10645,7 @@
     {
       "drawable": "ic_fruitninja",
       "label": "Fruit Ninja",
+      "category": "games",
       "glyph": "fruitninja",
       "tile": "#C9F0A6",
       "accent": "#FF4D6D",
@@ -10100,6 +10665,7 @@
     {
       "drawable": "ic_cuttherope",
       "label": "Cut the Rope",
+      "category": "games",
       "glyph": "cuttherope",
       "tile": "#FFE9A6",
       "accent": "#6CC417",
@@ -10112,6 +10678,7 @@
     {
       "drawable": "ic_g2048",
       "label": "2048",
+      "category": "games",
       "glyph": "g2048",
       "tile": "#F5E6D8",
       "accent": "#EDC22E",
@@ -10144,6 +10711,7 @@
     {
       "drawable": "ic_uno",
       "label": "UNO!",
+      "category": "games",
       "glyph": "uno",
       "tile": "#FFE9A6",
       "accent": "#ED1C24",
@@ -10156,6 +10724,7 @@
     {
       "drawable": "ic_ludoking",
       "label": "Ludo King",
+      "category": "games",
       "glyph": "ludoking",
       "tile": "#FFE9A6",
       "accent": "#E8352E",
@@ -10170,6 +10739,7 @@
     {
       "drawable": "ic_gardenscapes",
       "label": "Gardenscapes",
+      "category": "games",
       "glyph": "gardenscapes",
       "tile": "#C9F0C9",
       "accent": "#FF6FA8",
@@ -10182,6 +10752,7 @@
     {
       "drawable": "ic_blockblast",
       "label": "Block Blast!",
+      "category": "games",
       "glyph": "blockblast",
       "tile": "#B5D0FF",
       "accent": "#4C8DF6",
@@ -10196,6 +10767,7 @@
     {
       "drawable": "ic_tetris",
       "label": "Tetris",
+      "category": "games",
       "glyph": "tetris",
       "tile": "#E3C2FF",
       "accent": "#A259FF",
@@ -10206,6 +10778,7 @@
     {
       "drawable": "ic_crossyroad",
       "label": "Crossy Road",
+      "category": "games",
       "glyph": "crossyroad",
       "tile": "#B5E8F5",
       "accent": "#FFFDF6",
@@ -10219,6 +10792,7 @@
     {
       "drawable": "ic_monumentvalley",
       "label": "Monument Valley",
+      "category": "games",
       "glyph": "monumentvalley",
       "tile": "#FFD8C2",
       "accent": "#F08A7A",
@@ -10234,6 +10808,7 @@
     {
       "drawable": "ic_stumbleguys",
       "label": "Stumble Guys",
+      "category": "games",
       "glyph": "stumbleguys",
       "tile": "#FFE9A6",
       "accent": "#FF7A2E",
@@ -10248,6 +10823,7 @@
     {
       "drawable": "ic_terraria",
       "label": "Terraria",
+      "category": "games",
       "glyph": "terraria",
       "tile": "#C9F0A6",
       "accent": "#4CAF50",
@@ -10263,6 +10839,7 @@
     {
       "drawable": "ic_balatro",
       "label": "Balatro",
+      "category": "games",
       "glyph": "balatro",
       "tile": "#FFC2C2",
       "accent": "#E8352E",
@@ -10278,6 +10855,7 @@
     {
       "drawable": "ic_marvelsnap",
       "label": "MARVEL SNAP",
+      "category": "games",
       "glyph": "marvelsnap",
       "tile": "#E3C2FF",
       "accent": "#7B3FE4",
@@ -10291,6 +10869,7 @@
     {
       "drawable": "ic_hearthstone",
       "label": "Hearthstone",
+      "category": "games",
       "glyph": "hearthstone",
       "tile": "#FFE0A8",
       "accent": "#2F6FD0",
@@ -10302,6 +10881,7 @@
     {
       "drawable": "ic_lichess",
       "label": "Lichess",
+      "category": "games",
       "glyph": "lichess",
       "tile": "#D8D8E0",
       "accent": "#2D2D2D",
@@ -10315,6 +10895,7 @@
     {
       "drawable": "ic_epicgames",
       "label": "Epic Games",
+      "category": "games",
       "glyph": "epicgames",
       "tile": "#D8D8E0",
       "accent": "#2D2D2D",
@@ -10328,6 +10909,7 @@
     {
       "drawable": "ic_retroarch",
       "label": "RetroArch",
+      "category": "games",
       "glyph": "retroarch",
       "tile": "#3A3350",
       "accent": "#7CF29C",
@@ -10340,6 +10922,7 @@
     {
       "drawable": "ic_nintendomusic",
       "label": "Nintendo Music",
+      "category": "media",
       "glyph": "nintendomusic",
       "tile": "#FFC2C2",
       "accent": "#E60012",
@@ -10351,6 +10934,7 @@
     {
       "drawable": "ic_poweramp",
       "label": "Poweramp",
+      "category": "media",
       "glyph": "poweramp",
       "tile": "#B5D0FF",
       "accent": "#2F7FE0",
@@ -10391,6 +10975,7 @@
     {
       "drawable": "ic_swiftkey",
       "label": "SwiftKey",
+      "category": "system",
       "glyph": "swiftkey",
       "tile": "#B5E8E0",
       "accent": "#2BB3A3",
@@ -10410,6 +10995,7 @@
     {
       "drawable": "ic_notebooklm",
       "label": "NotebookLM",
+      "category": "ai",
       "glyph": "notebooklm",
       "tile": "#D8D8E0",
       "accent": "#2D2D2D",
@@ -10421,6 +11007,7 @@
     {
       "drawable": "ic_authy",
       "label": "Authy",
+      "category": "work",
       "glyph": "authy",
       "tile": "#FFC2C2",
       "accent": "#EC1C24",
@@ -10432,6 +11019,7 @@
     {
       "drawable": "ic_investing",
       "label": "Investing.com",
+      "category": "money",
       "glyph": "investing",
       "tile": "#FFD8A8",
       "accent": "#F5A623",
@@ -10445,6 +11033,7 @@
     {
       "drawable": "ic_okcupid",
       "label": "OkCupid",
+      "category": "social",
       "glyph": "okcupid",
       "tile": "#C2C9FF",
       "accent": "#0500BE",
@@ -10457,6 +11046,7 @@
     {
       "drawable": "ic_whoop",
       "label": "WHOOP",
+      "category": "health",
       "glyph": "whoop",
       "tile": "#D8D8E0",
       "accent": "#2D2D2D",
@@ -10467,6 +11057,7 @@
     {
       "drawable": "ic_calendly",
       "label": "Calendly",
+      "category": "work",
       "glyph": "calendly",
       "tile": "#B5D0FF",
       "accent": "#006BFF",

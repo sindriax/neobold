@@ -8,7 +8,26 @@ import androidx.compose.ui.graphics.asImageBitmap
 import androidx.core.graphics.drawable.toBitmap
 import org.xmlpull.v1.XmlPullParser
 
-class PackIcon(val drawable: String, val label: String, val resId: Int)
+class PackIcon(val drawable: String, val label: String, val resId: Int, val category: IconCategory?)
+
+/** The groups drawable.xml sorts the icons into. Launchers show [title] in their pickers; the app shows [label]. */
+enum class IconCategory(val title: String, val label: Int) {
+    System("System", R.string.cat_system),
+    Google("Google", R.string.cat_google),
+    Social("Social", R.string.cat_social),
+    Media("Film & music", R.string.cat_media),
+    Creative("Photo & creative", R.string.cat_creative),
+    Games("Games", R.string.cat_games),
+    Shopping("Shopping", R.string.cat_shopping),
+    Food("Food", R.string.cat_food),
+    Travel("Travel", R.string.cat_travel),
+    Money("Money", R.string.cat_money),
+    Work("Work & tools", R.string.cat_work),
+    Ai("AI", R.string.cat_ai),
+    Learning("Learning", R.string.cat_learning),
+    Health("Health", R.string.cat_health),
+    News("News & sport", R.string.cat_news),
+}
 
 class InstalledApp(
     val label: String,
@@ -39,18 +58,23 @@ class Catalog private constructor(
         fun load(context: Context): Catalog {
             val res = context.resources
             val mappings = mutableMapOf<String, String>()
-            forEachItem(res.getXml(R.xml.appfilter)) { p ->
+            forEachTag(res.getXml(R.xml.appfilter)) { p ->
                 val component = p.getAttributeValue(null, "component")
                 val drawable = p.getAttributeValue(null, "drawable")
-                if (component != null && drawable != null) mappings[component] = drawable
+                if (p.name == "item" && component != null && drawable != null) mappings[component] = drawable
             }
             val pack = IconPack(mappings)
 
             val icons = mutableListOf<PackIcon>()
-            forEachItem(res.getXml(R.xml.drawable)) { p ->
-                val name = p.getAttributeValue(null, "drawable") ?: return@forEachItem
+            var category: IconCategory? = null
+            forEachTag(res.getXml(R.xml.drawable)) { p ->
+                if (p.name == "category") {
+                    val title = p.getAttributeValue(null, "title")
+                    category = IconCategory.entries.firstOrNull { it.title == title }
+                }
+                val name = p.getAttributeValue(null, "drawable")?.takeIf { p.name == "item" } ?: return@forEachTag
                 val id = res.getIdentifier(name, "drawable", context.packageName)
-                if (id != 0) icons += PackIcon(name, p.getAttributeValue(null, "name") ?: name, id)
+                if (id != 0) icons += PackIcon(name, p.getAttributeValue(null, "name") ?: name, id, category)
             }
             val byName = icons.associateBy { it.drawable }
 
@@ -78,9 +102,9 @@ class Catalog private constructor(
             return Catalog(pack, icons, themed, unthemed)
         }
 
-        private fun forEachItem(parser: XmlPullParser, block: (XmlPullParser) -> Unit) {
+        private fun forEachTag(parser: XmlPullParser, block: (XmlPullParser) -> Unit) {
             while (parser.next() != XmlPullParser.END_DOCUMENT) {
-                if (parser.eventType == XmlPullParser.START_TAG && parser.name == "item") block(parser)
+                if (parser.eventType == XmlPullParser.START_TAG) block(parser)
             }
         }
     }
