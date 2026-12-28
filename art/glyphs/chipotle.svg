@@ -1,0 +1,6 @@
+<g transform="rotate(-24 50 50)">
+<rect x="12" y="32" width="50" height="36" rx="6" fill="#E3E3EC"/>
+<path d="M62 32h10a18 18 0 0 1 0 36H62z" fill="#E8B27A"/>
+<g stroke="none"><circle cx="74" cy="42" r="4" fill="#5FCB7A"/><circle cx="80" cy="52" r="4" fill="@accent"/><circle cx="73" cy="60" r="4" fill="#FFD23F"/></g>
+<path d="M62 32h10a18 18 0 0 1 0 36H62zM24 32v36M38 32v36" fill="none" stroke-width="4"/>
+</g>

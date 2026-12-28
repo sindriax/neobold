@@ -12986,6 +12986,1378 @@
         "ComponentInfo{my.com.sevenelevenmy.app/my.com.seveneleven.presentation.activity.SplashActivity}",
         "ComponentInfo{my.com.sevenelevenmy.app/my.com.sevenelevenmy.app.MainActivity}"
       ]
+    },
+    {
+      "drawable": "ic_bigolive",
+      "label": "Bigo Live",
+      "category": "social",
+      "glyph": "bigolive",
+      "tile": "#B5F2E8",
+      "accent": "#1CC8C0",
+      "components": [
+        "ComponentInfo{sg.bigo.live/sg.bigo.live.home.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_groupme",
+      "label": "GroupMe",
+      "category": "social",
+      "glyph": "groupme",
+      "tile": "#B5E3F5",
+      "accent": "#00AFF0",
+      "components": [
+        "ComponentInfo{com.groupme.android/com.groupme.android.core.app.activity.HomeActivity}",
+        "ComponentInfo{com.groupme.android/com.groupme.android.core.app.activity.ShareToGroupMeActivity}",
+        "ComponentInfo{com.groupme.android/com.groupme.android.HomeActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_happn",
+      "label": "happn",
+      "category": "social",
+      "glyph": "happn",
+      "tile": "#FFC2DD",
+      "accent": "#FF4E8A",
+      "extra": "#35C4E8",
+      "components": [
+        "ComponentInfo{com.ftw_and_co.happn/com.ftw_and_co.happn.ui.splash.SplashActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_mubi",
+      "label": "MUBI",
+      "category": "media",
+      "glyph": "mubi",
+      "tile": "#D8D8E0",
+      "accent": "#B01E2E",
+      "components": [
+        "ComponentInfo{com.mubi/com.mubi.ui.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_viki",
+      "label": "Viki",
+      "category": "media",
+      "glyph": "viki",
+      "tile": "#B5E3F5",
+      "accent": "#0C9BFF",
+      "components": [
+        "ComponentInfo{com.viki.android/com.viki.android.ui.splash.SplashActivity}",
+        "ComponentInfo{com.viki.android/com.viki.android.SplashActivity}",
+        "ComponentInfo{com.viki.android/com.viki.android.tv.activity.SplashActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_dailymotion",
+      "label": "Dailymotion",
+      "category": "media",
+      "glyph": "dailymotion",
+      "tile": "#B5C9FF",
+      "accent": "#0066DC",
+      "components": [
+        "ComponentInfo{com.dailymotion.dailymotion/com.dailymotion.dailymotion.ui.activity.LandingActivity}",
+        "ComponentInfo{com.dailymotion.dailymotion/com.dailymotion.dailymotion.mobile.activity.InterstitialActivity}",
+        "ComponentInfo{com.dailymotion.dailymotion/com.dailymotion.dailymotion.ui.activity.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_castbox",
+      "label": "Castbox",
+      "category": "media",
+      "glyph": "castbox",
+      "tile": "#FFD8A8",
+      "accent": "#F55B23",
+      "components": [
+        "ComponentInfo{fm.castbox.audiobook.radio.podcast/fm.castbox.audio.radio.podcast.ui.main.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_mihon",
+      "label": "Mihon",
+      "category": "media",
+      "glyph": "mihon",
+      "tile": "#B5D0FF",
+      "accent": "#2E5FD8",
+      "components": [
+        "ComponentInfo{app.mihon/eu.kanade.tachiyomi.ui.main.MainActivity}",
+        "ComponentInfo{app.mihon.foss/eu.kanade.tachiyomi.ui.main.MainActivity}",
+        "ComponentInfo{app.mihon.debug/eu.kanade.tachiyomi.ui.main.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_depop",
+      "label": "Depop",
+      "category": "shopping",
+      "glyph": "depop",
+      "tile": "#FFC2C2",
+      "accent": "#FF2300",
+      "components": [
+        "ComponentInfo{com.depop/com.depop._v2.splash.app.SplashActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_taobao",
+      "label": "Taobao",
+      "category": "shopping",
+      "glyph": "taobao",
+      "tile": "#FFD8A8",
+      "accent": "#FF5000",
+      "extra": "#FFD25E",
+      "components": [
+        "ComponentInfo{com.taobao.taobao/com.taobao.tao.Welcome}",
+        "ComponentInfo{com.taobao.taobao/com.androlua.Welcome}",
+        "ComponentInfo{com.taobao.taobao/com.taobao.tao.welcome.Welcome}"
+      ]
+    },
+    {
+      "drawable": "ic_tokopedia",
+      "label": "Tokopedia",
+      "category": "shopping",
+      "glyph": "tokopedia",
+      "tile": "#C9F0C9",
+      "accent": "#42B549",
+      "components": [
+        "ComponentInfo{com.tokopedia.tkpd/com.tokopedia.core.SplashScreen}",
+        "ComponentInfo{com.tokopedia.tkpd/com.tokopedia.tkpd.ConsumerSplashScreen}",
+        "ComponentInfo{com.tokopedia.tkpd/com.tokopedia.tkpd.SplashScreen}",
+        "ComponentInfo{com.tokopedia.tkpd/com.tokopedia.tkpd.CunsumerSplashScreen}",
+        "ComponentInfo{com.tokopedia.tkpd/com.tokopedia.customer_mid_app.DynamicIconTkpdDefault}",
+        "ComponentInfo{com.tokopedia.tkpd/com.ss.android.ugc.aweme.splash.SplashActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_myntra",
+      "label": "Myntra",
+      "category": "shopping",
+      "glyph": "myntra",
+      "tile": "#FFC2DD",
+      "accent": "#FF3F6C",
+      "components": [
+        "ComponentInfo{com.myntra.android/com.myntra.android.activities.LoginRegisterActivity}",
+        "ComponentInfo{com.myntra.android/com.myntra.android.activities.react.ReactActivity}",
+        "ComponentInfo{com.myntra.android/com.myntra.android.SplashActivity}",
+        "ComponentInfo{com.myntra.android/com.myntra.android.activities.react.ReactActivity.EORS_DEC_WINTER}",
+        "ComponentInfo{com.myntra.android/com.myntra.android.activities.react.ReactActivity.MBB_PRIMARY}",
+        "ComponentInfo{com.myntra.android/com.myntra.android.activities.react.ReactActivity.EORS_JUNE_2026}",
+        "ComponentInfo{com.myntra.android/com.myntra.android.activities.react.ReactActivity.BFF_PRIMARY}",
+        "ComponentInfo{com.myntra.android/com.myntra.android.activities.react.ReactActivity.DIWALI_PRIMARY}"
+      ]
+    },
+    {
+      "drawable": "ic_shop",
+      "label": "Shop",
+      "category": "shopping",
+      "glyph": "shop",
+      "tile": "#D9CEF7",
+      "accent": "#5A31F4",
+      "components": [
+        "ComponentInfo{com.shopify.arrive/com.shopify.arrive.MainActivity}",
+        "ComponentInfo{com.shopify.arrive/com.shopify.shopnativeandroid.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_chipotle",
+      "label": "Chipotle",
+      "category": "food",
+      "glyph": "chipotle",
+      "tile": "#E8C9B5",
+      "accent": "#A81612",
+      "components": [
+        "ComponentInfo{com.chipotle.ordering/com.chipotle.ordering.ui.activity.intro.IntroActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_opentable",
+      "label": "OpenTable",
+      "category": "food",
+      "glyph": "opentable",
+      "tile": "#FFC2C9",
+      "accent": "#DA3743",
+      "components": [
+        "ComponentInfo{com.opentable/com.opentable.activities.search.SearchResults}"
+      ]
+    },
+    {
+      "drawable": "ic_swiggy",
+      "label": "Swiggy",
+      "category": "food",
+      "glyph": "swiggy",
+      "tile": "#FFD8A8",
+      "accent": "#FC8019",
+      "components": [
+        "ComponentInfo{in.swiggy.android.instamart/in.swiggy.android.HomeIcon}",
+        "ComponentInfo{in.swiggy.android/in.swiggy.android.activities.IMLauncherActivity}",
+        "ComponentInfo{in.swiggy.android/in.swiggy.android.activities.HomeActivityChristmas}",
+        "ComponentInfo{in.swiggy.android/in.swiggy.android.activities.HomeActivity}",
+        "ComponentInfo{in.swiggy.android/in.swiggy.android.activities.HomeActivityNewYear}",
+        "ComponentInfo{in.swiggy.android/in.swiggy.android.activities.SplashActivity}",
+        "ComponentInfo{in.swiggy.android/in.swiggy.android.HomeIcon}"
+      ]
+    },
+    {
+      "drawable": "ic_gojek",
+      "label": "Gojek",
+      "category": "travel",
+      "glyph": "gojek",
+      "tile": "#C9F0C9",
+      "accent": "#00AA13",
+      "components": [
+        "ComponentInfo{com.gojek.app/com.gojek.app.Splash}",
+        "ComponentInfo{com.gojek.app/com.gojek.home.GojekSplash}",
+        "ComponentInfo{com.gojek.app/com.gojek.home.splash.GojekSplashActivity}",
+        "ComponentInfo{com.gojek.app/com.gojek.home.splash.GojekSplash}",
+        "ComponentInfo{com.gojek.app/com.gojek.home.splash.GojekSplashActivitySolvIconAlias}",
+        "ComponentInfo{com.gojek.app/com.gojek.app.home.GojekHomeActivityAlias}"
+      ]
+    },
+    {
+      "drawable": "ic_blinkit",
+      "label": "Blinkit",
+      "category": "food",
+      "glyph": "blinkit",
+      "tile": "#FFF27A",
+      "accent": "#F8CB46",
+      "extra": "#0C831F",
+      "components": [
+        "ComponentInfo{com.grofers.customerapp/com.grofers.customerapp.DEEPAWALI}",
+        "ComponentInfo{com.grofers.customerapp/com.grofers.customerapp.RAKHI}",
+        "ComponentInfo{com.grofers.customerapp/com.grofers.customerapp.INDEPENDENCE_DAY}",
+        "ComponentInfo{com.grofers.customerapp/com.grofers.customerapp.activities.ActivitySplashScreen}",
+        "ComponentInfo{com.grofers.customerapp/com.grofers.customerapp.DIWALI}",
+        "ComponentInfo{com.grofers.customerapp/com.grofers.customerapp.HFS}",
+        "ComponentInfo{com.grofers.customerapp/com.grofers.customerapp.HOLI}",
+        "ComponentInfo{com.grofers.customerapp/com.grofers.customerapp.NAVRATRI}",
+        "ComponentInfo{com.grofers.customerapp/com.grofers.customerapp.NEW_YEAR}",
+        "ComponentInfo{com.grofers.customerapp/com.grofers.customerapp.REPUBLIC_DAY}",
+        "ComponentInfo{com.grofers.customerapp/com.grofers.customerapp.ui.screens.splash.SplashActivity}",
+        "ComponentInfo{com.grofers.customerapp/com.grofers.customerapp.DEFAULT}",
+        "ComponentInfo{com.grofers.customerapp/com.grofers.customerapp.VALENTINES}",
+        "ComponentInfo{com.grofers.customerapp/com.grofers.customerapp.VALENTINE}",
+        "ComponentInfo{com.grofers.customerapp.lit/com.grofers.customerapp.DEFAULT}",
+        "ComponentInfo{com.grofers.customerapp/com.grofers.customerapp.CHRISTMAS}"
+      ]
+    },
+    {
+      "drawable": "ic_emirates",
+      "label": "Emirates",
+      "category": "travel",
+      "glyph": "emirates",
+      "tile": "#FFE0B5",
+      "accent": "#D71921",
+      "extra": "#FFD25E",
+      "components": [
+        "ComponentInfo{com.emirates.ek.android/com.emirates.startup.StartupActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_qatar",
+      "label": "Qatar Airways",
+      "category": "travel",
+      "glyph": "qatar",
+      "tile": "#E8C2D6",
+      "accent": "#5C0632",
+      "components": [
+        "ComponentInfo{com.m.qr/com.m.qr.home.onboarding.ui.MainActivityLauncher}",
+        "ComponentInfo{com.m.qr/com.m.qr.home.onboarding.ui.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_wizzair",
+      "label": "Wizz Air",
+      "category": "travel",
+      "glyph": "wizzair",
+      "tile": "#F5C2E8",
+      "accent": "#C6007E",
+      "components": [
+        "ComponentInfo{com.wizzair.WizzAirApp/com.wizzair.app.MainActivityV2}"
+      ]
+    },
+    {
+      "drawable": "ic_americanairlines",
+      "label": "American Airlines",
+      "category": "travel",
+      "glyph": "americanairlines",
+      "tile": "#C9D6E8",
+      "accent": "#0078D2",
+      "extra": "#C8102E",
+      "components": [
+        "ComponentInfo{com.aa.android/com.aa.android.view.SplashActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_hostelworld",
+      "label": "Hostelworld",
+      "category": "travel",
+      "glyph": "hostelworld",
+      "tile": "#FFD8A8",
+      "accent": "#F25621",
+      "components": [
+        "ComponentInfo{com.hostelworld.app/com.hostelworld.app.features.launcher.view.LauncherActivity}",
+        "ComponentInfo{com.hostelworld.app/com.hostelworld.app.controller.ExploreActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_omio",
+      "label": "Omio",
+      "category": "travel",
+      "glyph": "omio",
+      "tile": "#B5D0FF",
+      "accent": "#425486",
+      "extra": "#FA6B6B",
+      "components": [
+        "ComponentInfo{com.goeuro.rosie/com.goeuro.rosie.app.TopLevelActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_mapsme",
+      "label": "MAPS.ME",
+      "category": "travel",
+      "glyph": "mapsme",
+      "tile": "#C9F0C9",
+      "accent": "#3BB273",
+      "components": [
+        "ComponentInfo{com.mapswithme.maps.pro/com.mapswithme.maps.pro.BlueIcon}",
+        "ComponentInfo{com.mapswithme.maps.pro/com.mapswithme.maps.DownloadResourcesActivity}",
+        "ComponentInfo{com.mapswithme.maps.pro/com.mapswithme.maps.MainActivity}",
+        "ComponentInfo{com.mapswithme.maps.pro/com.mapswithme.maps.pro.DefaultIcon}"
+      ]
+    },
+    {
+      "drawable": "ic_organicmaps",
+      "label": "Organic Maps",
+      "category": "travel",
+      "glyph": "organicmaps",
+      "tile": "#C9F0C9",
+      "accent": "#006C35",
+      "components": [
+        "ComponentInfo{app.organicmaps/app.organicmaps.DownloadResourcesActivity}",
+        "ComponentInfo{app.organicmaps.web/app.organicmaps.DownloadResourcesActivity}",
+        "ComponentInfo{app.organicmaps/com.mapswithme.maps.DownloadResourcesActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_didi",
+      "label": "DiDi",
+      "category": "travel",
+      "glyph": "didi",
+      "tile": "#FFD8A8",
+      "accent": "#FC9153",
+      "components": [
+        "ComponentInfo{com.didiglobal.passenger/com.didi.sdk.splash.SplashActivity}",
+        "ComponentInfo{com.sdu.didi.psnger/com.didi.sdk.splash.SplashActivity}",
+        "ComponentInfo{com.sdu.didi.psnger/com.didi.sdk.app.launch.DidiLoadDexActivity}",
+        "ComponentInfo{com.sdu.didi.psnger/com.didi.sdk.app.DidiLoadDexActivity}",
+        "ComponentInfo{com.didiglobal.passenger/com.didi.sdk.app.DidiLoadDexActivity}",
+        "ComponentInfo{com.sdu.didi.psnger/com.didi.sdk.app.launch.splash.SplashActivity}",
+        "ComponentInfo{com.didi.global.rider/com.didi.rider.business.main.SplashActivity}",
+        "ComponentInfo{com.didiglobal.driver/com.didichuxing.driver.sdk.LauncherActivity}",
+        "ComponentInfo{com.didiglobal.cashloan/com.didiglobal.loan.launcher.SplashActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_indrive",
+      "label": "inDrive",
+      "category": "travel",
+      "glyph": "indrive",
+      "tile": "#E6F58A",
+      "accent": "#C1F11D",
+      "components": [
+        "ComponentInfo{sinet.startup.inDriver/sinet.startup.inDriver.MainActivity}",
+        "ComponentInfo{sinet.startup.inDriver/sinet.startup.inDriver.ui.splash.SplashActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_herewego",
+      "label": "HERE WeGo",
+      "category": "travel",
+      "glyph": "herewego",
+      "tile": "#B5F2E8",
+      "accent": "#00AFAA",
+      "components": [
+        "ComponentInfo{com.here.app.maps/com.here.app.OneAppLauncherAlias}",
+        "ComponentInfo{com.here.app.maps/com.here.app.MainActivity}",
+        "ComponentInfo{com.here.app.maps/com.here.app.wego.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_instapaper",
+      "label": "Instapaper",
+      "category": "news",
+      "glyph": "instapaper",
+      "tile": "#E8E8EE",
+      "accent": "#241C31",
+      "components": [
+        "ComponentInfo{com.instapaper.android/com.instapaper.android.activity.HomeActivity}",
+        "ComponentInfo{com.instapaper.android/com.instapaper.android.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_readwise",
+      "label": "Readwise",
+      "category": "news",
+      "glyph": "readwise",
+      "tile": "#FFF59A",
+      "accent": "#FFD23F",
+      "components": [
+        "ComponentInfo{com.readermobile/com.readermobile.MainActivity}",
+        "ComponentInfo{com.readwise/com.readwise.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_inoreader",
+      "label": "Inoreader",
+      "category": "news",
+      "glyph": "inoreader",
+      "tile": "#B5D0FF",
+      "accent": "#1875F3",
+      "components": [
+        "ComponentInfo{com.innologica.inoreader/com.innologica.inoreader.activities.BootstrapActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_reuters",
+      "label": "Reuters",
+      "category": "news",
+      "glyph": "reuters",
+      "tile": "#FFD8A8",
+      "accent": "#FF8000",
+      "components": [
+        "ComponentInfo{com.thomsonreuters.reuters/com.thomsonreuters.reuters.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_phantom",
+      "label": "Phantom",
+      "category": "money",
+      "glyph": "phantom",
+      "tile": "#D9CEF7",
+      "accent": "#AB9FF2",
+      "components": [
+        "ComponentInfo{app.phantom/app.phantom.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_kucoin",
+      "label": "KuCoin",
+      "category": "money",
+      "glyph": "kucoin",
+      "tile": "#B5F2DE",
+      "accent": "#24AE8F",
+      "components": [
+        "ComponentInfo{com.kubi.kucoin/com.kubi.kucoin.feature.SplashActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_degiro",
+      "label": "DEGIRO",
+      "category": "money",
+      "glyph": "degiro",
+      "tile": "#B5D0FF",
+      "accent": "#009FDF",
+      "components": [
+        "ComponentInfo{nl.degiro.trader/nl.degiro.trader.MainActivity}",
+        "ComponentInfo{nl.degiro.trader/com.degiro.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_starling",
+      "label": "Starling",
+      "category": "money",
+      "glyph": "starling",
+      "tile": "#D9CEF7",
+      "accent": "#6935D3",
+      "extra": "#26D9C0",
+      "components": [
+        "ComponentInfo{com.starlingbank.android/com.starlingbank.android.TEAL}",
+        "ComponentInfo{com.starlingbank.android/com.starlingbank.android.PRIDEFLAG}",
+        "ComponentInfo{com.starlingbank.android/com.starlingbank.android.BLACKHISTORYS}",
+        "ComponentInfo{com.starlingbank.android/com.starlingbank.android.BLACKHISTORY}",
+        "ComponentInfo{com.starlingbank.android/com.starlingbank.android.DEFAULT}",
+        "ComponentInfo{com.starlingbank.android/com.starlingbank.startup.StartupActivity}",
+        "ComponentInfo{com.starlingbank.android/com.starlingbank.android.LOGO_2025}"
+      ]
+    },
+    {
+      "drawable": "ic_zelle",
+      "label": "Zelle",
+      "category": "money",
+      "glyph": "zelle",
+      "tile": "#E3C2FF",
+      "accent": "#6D1ED4",
+      "components": [
+        "ComponentInfo{com.zellepay.zelle/com.earlywarning.zelle.prelogin.ui.views.SplashActivity}",
+        "ComponentInfo{com.zellepay.zelle/com.earlywarning.zelle.ui.SplashActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_chime",
+      "label": "Chime",
+      "category": "money",
+      "glyph": "chime",
+      "tile": "#C9F0C9",
+      "accent": "#1EC677",
+      "components": [
+        "ComponentInfo{com.onedebit.chime/com.onedebit.chime.MainActivity}",
+        "ComponentInfo{com.onedebit.chime/com.zoontek.rnbootsplash.RNBootSplashActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_stripe",
+      "label": "Stripe",
+      "category": "money",
+      "glyph": "stripe",
+      "tile": "#D9CEF7",
+      "accent": "#635BFF",
+      "components": [
+        "ComponentInfo{com.stripe.android.dashboard/com.stripe.dashboard.ui.launch.MainActivity}",
+        "ComponentInfo{com.stripe.android.dashboard/com.stripe.android.dashboard.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_sumup",
+      "label": "SumUp",
+      "category": "money",
+      "glyph": "sumup",
+      "tile": "#B5D0FF",
+      "accent": "#3063E9",
+      "components": [
+        "ComponentInfo{com.kaching.merchant/com.kaching.merchant.Activities.RegisterActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_ledgerlive",
+      "label": "Ledger Live",
+      "category": "money",
+      "glyph": "ledgerlive",
+      "tile": "#D8D8E0",
+      "accent": "#2D2D2D",
+      "components": [
+        "ComponentInfo{com.ledger.live/com.ledger.live.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_bhim",
+      "label": "BHIM",
+      "category": "money",
+      "glyph": "bhim",
+      "tile": "#FFE9C2",
+      "accent": "#F47B20",
+      "extra": "#0F9D58",
+      "components": [
+        "ComponentInfo{in.org.npci.upiapp/hqxlwjuqh.a}",
+        "ComponentInfo{in.org.npci.upiapp/stuejoy.x}",
+        "ComponentInfo{in.org.npci.upiapp/ikua.D}",
+        "ComponentInfo{in.org.npci.upiapp/pqzfrpu.ae}",
+        "ComponentInfo{in.org.npci.upiapp/uuqkxbixh.J}",
+        "ComponentInfo{in.org.npci.upiapp/butqc.l}",
+        "ComponentInfo{in.org.npci.upiapp/bnbcpjyhd.ac}",
+        "ComponentInfo{in.org.npci.upiapp/ivblrrunn.J}",
+        "ComponentInfo{in.org.npci.upiapp/mpacjhvlt.n}",
+        "ComponentInfo{in.org.npci.upiapp/wxobe.N}",
+        "ComponentInfo{in.org.npci.upiapp/yilrfu.s}",
+        "ComponentInfo{in.org.npci.upiapp/in.org.npci.upiapp.HomeActivity}",
+        "ComponentInfo{in.org.npci.upiapp/mygztrk.b}",
+        "ComponentInfo{in.org.npci.upiapp/snw.m}",
+        "ComponentInfo{in.org.npci.upiapp/fhvgo.w}",
+        "ComponentInfo{in.org.npci.upiapp/r.O}",
+        "ComponentInfo{in.org.npci.upiapp/lbs.N}",
+        "ComponentInfo{in.org.npci.upiapp/btfkj.y}",
+        "ComponentInfo{in.org.npci.upiapp/vzzyrza.O}",
+        "ComponentInfo{in.org.npci.upiapp/n.aa}",
+        "ComponentInfo{in.org.npci.upiapp/zrgvwqive.Z}"
+      ]
+    },
+    {
+      "drawable": "ic_westernunion",
+      "label": "Western Union",
+      "category": "money",
+      "glyph": "westernunion",
+      "tile": "#FFF27A",
+      "accent": "#FFDD00",
+      "components": [
+        "ComponentInfo{com.westernunion.moneytransferr3app.ph/com.wurnmobile.MainActivity}",
+        "ComponentInfo{com.westernunion.moneytransferr3app.nz/com.wurnmobile.MainActivity}",
+        "ComponentInfo{com.westernunion.moneytransferr3app.au/com.wurnmobile.MainActivity}",
+        "ComponentInfo{com.westernunion.moneytransferr3app.th/com.wurnmobile.MainActivity}",
+        "ComponentInfo{com.westernunion.moneytransferr3app.bh/com.wurnmobile.MainActivity}",
+        "ComponentInfo{com.westernunion.moneytransferr3app.eu/com.westernunion.moneytransferr3app.MainActivity}",
+        "ComponentInfo{com.westernunion.android.mtapp/com.westernunion.moneytransferr3app.MainActivity}",
+        "ComponentInfo{com.westernunion.moneytransferr3app.ca/com.wurnmobile.MainActivity}",
+        "ComponentInfo{com.westernunion.moneytransferr3app.nl/com.westernunion.moneytransferr3app.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_confluence",
+      "label": "Confluence",
+      "category": "work",
+      "glyph": "confluence",
+      "tile": "#B5D0FF",
+      "accent": "#1868DB",
+      "components": [
+        "ComponentInfo{com.atlassian.android.confluence.core/com.atlassian.confluence.LauncherActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_monday",
+      "label": "monday.com",
+      "category": "work",
+      "glyph": "monday",
+      "tile": "#FFE9A6",
+      "accent": "#6161FF",
+      "components": [
+        "ComponentInfo{com.monday.monday/com.dapulse.dapulse.refactor.starter.context.StarterActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_habitica",
+      "label": "Habitica",
+      "category": "games",
+      "glyph": "habitica",
+      "tile": "#D9CEF7",
+      "accent": "#6133B4",
+      "components": [
+        "ComponentInfo{com.habitrpg.android.habitica/com.habitrpg.android.habitica.ui.activities.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_protoncalendar",
+      "label": "Proton Calendar",
+      "category": "work",
+      "glyph": "protoncalendar",
+      "tile": "#CDBEFF",
+      "accent": "#6D4AFF",
+      "components": [
+        "ComponentInfo{me.proton.android.calendar/me.proton.android.calendar.presentation.MainActivity}",
+        "ComponentInfo{me.proton.android.calendar/me.proton.android.calendar.presentation.main.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_keepassdx",
+      "label": "KeePassDX",
+      "category": "work",
+      "glyph": "keepassdx",
+      "tile": "#C9F0C9",
+      "accent": "#4CAF50",
+      "components": [
+        "ComponentInfo{com.kunzisoft.keepass.free/com.kunzisoft.keepass.activities.FileDatabaseSelectActivity}",
+        "ComponentInfo{com.kunzisoft.keepass.libre/com.kunzisoft.keepass.activities.FileDatabaseSelectActivity}",
+        "ComponentInfo{com.kunzisoft.keepass.libre/com.kunzisoft.keepass.fileselect.FilePickerStylishActivity}",
+        "ComponentInfo{com.kunzisoft.keepass.libre/com.kunzisoft.keepass.fileselect.FileSelectActivity}",
+        "ComponentInfo{com.kunzisoft.keepass.libre/com.kunzisoft.keepass.KeePass}",
+        "ComponentInfo{com.kunzisoft.keepass.libre/com.kunzisoft.keepass.password.PasswordActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_aegis",
+      "label": "Aegis",
+      "category": "work",
+      "glyph": "aegis",
+      "tile": "#B5D0FF",
+      "accent": "#1565C0",
+      "components": [
+        "ComponentInfo{com.beemdevelopment.aegis/com.beemdevelopment.aegis.ui.AuthActivity}",
+        "ComponentInfo{com.beemdevelopment.aegis/com.beemdevelopment.aegis.ui.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_pcloud",
+      "label": "pCloud",
+      "category": "work",
+      "glyph": "pcloud",
+      "tile": "#B5E8F5",
+      "accent": "#17BED0",
+      "components": [
+        "ComponentInfo{com.pcloud.pcloud/com.pcloud.screens.Main}"
+      ]
+    },
+    {
+      "drawable": "ic_vn",
+      "label": "VN",
+      "category": "creative",
+      "glyph": "vn",
+      "tile": "#D8D8E0",
+      "accent": "#FFD23F",
+      "components": [
+        "ComponentInfo{com.frontrow.vlog/com.frontrow.vlog.ui.splash.SplashActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_kinemaster",
+      "label": "KineMaster",
+      "category": "creative",
+      "glyph": "kinemaster",
+      "tile": "#FFC2C2",
+      "accent": "#E8352E",
+      "components": [
+        "ComponentInfo{com.nexstreaming.app.kinemasterfree/com.kinemaster.app.screen.splash.SplashActivity}",
+        "ComponentInfo{com.nexstreaming.app.kinemasterfree/com.duapps.ad.DuAd}",
+        "ComponentInfo{com.nexstreaming.app.kinemasterfree/com.nexstreaming.kinemaster.ui.splash.SplashActivity}",
+        "ComponentInfo{com.nexstreaming.app.kinemasterfree/com.nextreaming.nexeditorui.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_sketchbook",
+      "label": "Sketchbook",
+      "category": "creative",
+      "glyph": "sketchbook",
+      "tile": "#FFC9B5",
+      "accent": "#E8502E",
+      "components": [
+        "ComponentInfo{com.adsk.sketchbook/com.adsk.sketchbook.SketchBook}"
+      ]
+    },
+    {
+      "drawable": "ic_krita",
+      "label": "Krita",
+      "category": "creative",
+      "glyph": "krita",
+      "tile": "#E3C2FF",
+      "accent": "#C43BF0",
+      "components": [
+        "ComponentInfo{org.krita/org.krita.android.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_tailscale",
+      "label": "Tailscale",
+      "category": "work",
+      "glyph": "tailscale",
+      "tile": "#D8D8E0",
+      "accent": "#2D2D2D",
+      "components": [
+        "ComponentInfo{com.tailscale.ipn/com.tailscale.ipn.MainActivity}",
+        "ComponentInfo{com.tailscale.ipn/org.gioui.GioActivity}",
+        "ComponentInfo{com.tailscale.ipn/com.tailscale.ipn.IPNActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_openvpn",
+      "label": "OpenVPN",
+      "category": "work",
+      "glyph": "openvpn",
+      "tile": "#FFD8A8",
+      "accent": "#EA7E20",
+      "components": [
+        "ComponentInfo{net.openvpn.openvpn/net.openvpn.openvpn.OpenVPNClient}",
+        "ComponentInfo{net.openvpn.openvpn/net.openvpn.unified.MainActivity}",
+        "ComponentInfo{de.blinkt.openvpn/de.blinkt.openvpn.activities.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_mullvad",
+      "label": "Mullvad VPN",
+      "category": "work",
+      "glyph": "mullvad",
+      "tile": "#FFE9A6",
+      "accent": "#B08A62",
+      "extra": "#FFD524",
+      "components": [
+        "ComponentInfo{net.mullvad.mullvadvpn/net.mullvad.mullvadvpn.ui.MainActivity}",
+        "ComponentInfo{net.mullvad.mullvadvpn/net.mullvad.mullvadvpn.ui.obfuscation.MainActivityAltDefault}",
+        "ComponentInfo{net.mullvad.mullvadvpn/net.mullvad.mullvadvpn.feature.appearance.impl.obfuscation.MainActivityAltDefault}"
+      ]
+    },
+    {
+      "drawable": "ic_fing",
+      "label": "Fing",
+      "category": "work",
+      "glyph": "fing",
+      "tile": "#B5D0FF",
+      "accent": "#1E88E5",
+      "components": [
+        "ComponentInfo{com.overlook.android.fing/com.overlook.android.fing.SplashActivity}",
+        "ComponentInfo{com.overlook.android.fing/com.overlook.android.fing.ui.main.SplashActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_shizuku",
+      "label": "Shizuku",
+      "category": "system",
+      "glyph": "shizuku",
+      "tile": "#CFCEFF",
+      "accent": "#5B5BE6",
+      "components": [
+        "ComponentInfo{moe.shizuku.privileged.api/moe.shizuku.manager.MainActivity}",
+        "ComponentInfo{moe.shizuku.privileged.api/af.shizuku.manager.LauncherAlias}"
+      ]
+    },
+    {
+      "drawable": "ic_aurorastore",
+      "label": "Aurora Store",
+      "category": "system",
+      "glyph": "aurorastore",
+      "tile": "#B5D0FF",
+      "accent": "#4C8DF6",
+      "components": [
+        "ComponentInfo{com.aurora.store/com.aurora.store.view.ui.onboarding.OnboardingActivity}",
+        "ComponentInfo{com.aurora.store/com.aurora.store.ui.single.activity.SplashActivity}",
+        "ComponentInfo{com.aurora.store/com.aurora.store.activity.AuroraActivity}",
+        "ComponentInfo{com.aurora.store/com.aurora.store.MainActivity}",
+        "ComponentInfo{com.aurora.store/com.aurora.store.ComposeActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_operagx",
+      "label": "Opera GX",
+      "category": "work",
+      "glyph": "operagx",
+      "tile": "#3A3350",
+      "accent": "#FA1E4E",
+      "components": [
+        "ComponentInfo{com.opera.gx/com.opera.gx.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_kiwibrowser",
+      "label": "Kiwi Browser",
+      "category": "work",
+      "glyph": "kiwibrowser",
+      "tile": "#C9F0A6",
+      "accent": "#8BC34A",
+      "components": [
+        "ComponentInfo{com.kiwibrowser.browser/com.google.android.apps.chrome.Main}"
+      ]
+    },
+    {
+      "drawable": "ic_poe",
+      "label": "Poe",
+      "category": "ai",
+      "glyph": "poe",
+      "tile": "#D9CEF7",
+      "accent": "#5D5CDE",
+      "components": [
+        "ComponentInfo{com.poe.android/com.poe.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_replika",
+      "label": "Replika",
+      "category": "ai",
+      "glyph": "replika",
+      "tile": "#F5E6D8",
+      "accent": "#FF7A6B",
+      "components": [
+        "ComponentInfo{ai.replika.app/ai.replika.app.ui.activity.onboarding.LauncherActivity}",
+        "ComponentInfo{ai.replika.app/ai.replika.app.home.ui.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_elevenlabs",
+      "label": "ElevenLabs",
+      "category": "ai",
+      "glyph": "elevenlabs",
+      "tile": "#E8E8EE",
+      "accent": "#241C31",
+      "components": [
+        "ComponentInfo{io.elevenlabs.coreapp/io.elevenlabs.coreapp.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_sololearn",
+      "label": "Sololearn",
+      "category": "learning",
+      "glyph": "sololearn",
+      "tile": "#B5D0FF",
+      "accent": "#149EF2",
+      "components": [
+        "ComponentInfo{com.sololearn/com.sololearn.app.activities.LauncherActivity}",
+        "ComponentInfo{com.sololearn/com.sololearn.app.ui.launcher.LauncherActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_skillshare",
+      "label": "Skillshare",
+      "category": "learning",
+      "glyph": "skillshare",
+      "tile": "#C9F7E0",
+      "accent": "#00C46A",
+      "components": [
+        "ComponentInfo{com.skillshare.Skillshare/com.skillshare.Skillshare.client.main.view.MainActivity}",
+        "ComponentInfo{com.skillshare.Skillshare/com.skillshare.Skillshare.client.onboarding.onboarding.view.SplashActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_desmos",
+      "label": "Desmos",
+      "category": "learning",
+      "glyph": "desmos",
+      "tile": "#C9F0C9",
+      "accent": "#2D8F4E",
+      "components": [
+        "ComponentInfo{com.desmos.calculator/com.desmos.calculator.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_canvasstudent",
+      "label": "Canvas Student",
+      "category": "learning",
+      "glyph": "canvasstudent",
+      "tile": "#FFC2C2",
+      "accent": "#E72429",
+      "components": [
+        "ComponentInfo{com.instructure.candroid/com.instructure.student.activity.NavigationActivity}",
+        "ComponentInfo{com.instructure.candroid/com.instructure.candroid.activity.LoginActivity}",
+        "ComponentInfo{com.instructure.candroid/com.instructure.student.activity.LoginActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_zotero",
+      "label": "Zotero",
+      "category": "learning",
+      "glyph": "zotero",
+      "tile": "#FFC2C2",
+      "accent": "#CC2936",
+      "components": [
+        "ComponentInfo{org.zotero.android/org.zotero.android.screens.root.RootActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_pleco",
+      "label": "Pleco",
+      "category": "learning",
+      "glyph": "pleco",
+      "tile": "#B5D0FF",
+      "accent": "#2A74C6",
+      "components": [
+        "ComponentInfo{com.pleco.chinesesystem/com.pleco.chinesesystem.PlecoDroidMainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_tandem",
+      "label": "Tandem",
+      "category": "learning",
+      "glyph": "tandem",
+      "tile": "#FFC2DD",
+      "accent": "#E9257A",
+      "extra": "#4C8DF6",
+      "components": [
+        "ComponentInfo{net.tandem/net.tandem.ui.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_withings",
+      "label": "Withings",
+      "category": "health",
+      "glyph": "withings",
+      "tile": "#D8D8E0",
+      "accent": "#2D2D2D",
+      "components": [
+        "ComponentInfo{com.withings.wiscale2/com.withings.wiscale2.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_sleepasandroid",
+      "label": "Sleep as Android",
+      "category": "health",
+      "glyph": "sleepasandroid",
+      "tile": "#C9CCF5",
+      "accent": "#3F51B5",
+      "components": [
+        "ComponentInfo{com.urbandroid.sleep/com.urbandroid.sleep.alarmclock.AlarmClock}"
+      ]
+    },
+    {
+      "drawable": "ic_lifesum",
+      "label": "Lifesum",
+      "category": "health",
+      "glyph": "lifesum",
+      "tile": "#C9F0C9",
+      "accent": "#5FCB7A",
+      "extra": "#8A5A3A",
+      "components": [
+        "ComponentInfo{com.lifesum.madeforsamsung/com.lifesum.android.main.MainActivity}",
+        "ComponentInfo{com.sillens.shapeupclub/com.lifesum.android.main.MainActivity}",
+        "ComponentInfo{com.sillens.shapeupclub/com.sillens.shapeupclub.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_loseit",
+      "label": "Lose It!",
+      "category": "health",
+      "glyph": "loseit",
+      "tile": "#FFD8A8",
+      "accent": "#FF7B00",
+      "components": [
+        "ComponentInfo{com.fitnow.loseit/com.fitnow.loseit.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_strong",
+      "label": "Strong",
+      "category": "health",
+      "glyph": "strong",
+      "tile": "#B5D0FF",
+      "accent": "#1E88E5",
+      "components": [
+        "ComponentInfo{io.strongapp.strong/io.strongapp.strong.ui.main.MainActivity}",
+        "ComponentInfo{io.strongapp.strong/io.strongapp.strong.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_hevy",
+      "label": "Hevy",
+      "category": "health",
+      "glyph": "hevy",
+      "tile": "#B5C9FF",
+      "accent": "#1F6FEB",
+      "components": [
+        "ComponentInfo{com.hevy/com.hevy.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_freeletics",
+      "label": "Freeletics",
+      "category": "health",
+      "glyph": "freeletics",
+      "tile": "#D8D8E0",
+      "accent": "#2D2D2D",
+      "extra": "#FF6B5E",
+      "components": [
+        "ComponentInfo{com.freeletics.lite/com.freeletics.activities.StartActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_insighttimer",
+      "label": "Insight Timer",
+      "category": "health",
+      "glyph": "insighttimer",
+      "tile": "#FFE0B5",
+      "accent": "#C89B5A",
+      "components": [
+        "ComponentInfo{com.spotlightsix.zentimerlite2/co.insight.timer2.LauncherActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_doctolib",
+      "label": "Doctolib",
+      "category": "health",
+      "glyph": "doctolib",
+      "tile": "#B5D0FF",
+      "accent": "#107ACA",
+      "components": [
+        "ComponentInfo{fr.doctolib.www/fr.doctolib.www.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_picturethis",
+      "label": "PictureThis",
+      "category": "health",
+      "glyph": "picturethis",
+      "tile": "#C9F0C9",
+      "accent": "#1DB954",
+      "components": [
+        "ComponentInfo{cn.danatech.xingseus/com.glority.picturethis.app.kt.view.home.SplashActivity}",
+        "ComponentInfo{cn.danatech.xingseus/com.glority.android.modules.launch.SplashActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_pokemonhome",
+      "label": "Pokémon HOME",
+      "category": "games",
+      "glyph": "pokemonhome",
+      "tile": "#C9F0E0",
+      "accent": "#2BC4A0",
+      "components": [
+        "ComponentInfo{jp.pokemon.pokemonhome/com.unity3d.player.UnityPlayerActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_wordscapes",
+      "label": "Wordscapes",
+      "category": "games",
+      "glyph": "wordscapes",
+      "tile": "#B5E3F5",
+      "accent": "#E8B27A",
+      "components": [
+        "ComponentInfo{com.peoplefun.wordcross/com.peoplefun.wordcross.MonkeyGame}",
+        "ComponentInfo{com.peoplefun.wordcross/com.peoplefun.wordscapesunity.MonkeyGame}"
+      ]
+    },
+    {
+      "drawable": "ic_altosodyssey",
+      "label": "Alto's Odyssey",
+      "category": "games",
+      "glyph": "altosodyssey",
+      "tile": "#FFD8C2",
+      "accent": "#F08A5E",
+      "extra": "#FFD23F",
+      "components": [
+        "ComponentInfo{com.noodlecake.altosodyssey/com.unity3d.player.UnityPlayerActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_deadcells",
+      "label": "Dead Cells",
+      "category": "games",
+      "glyph": "deadcells",
+      "tile": "#3A3350",
+      "accent": "#35E0D0",
+      "components": [
+        "ComponentInfo{com.playdigious.deadcells.mobile/com.fiveplay.mod.RMS.Recovery}",
+        "ComponentInfo{com.playdigious.deadcells.mobile/com.playdigious.deadcells.mobile.DeadCellsLoading}",
+        "ComponentInfo{com.netflix.NGP.DeadCellsReturnToCastlevania/com.playdigious.deadcells.mobile.DeadCellsLoading}",
+        "ComponentInfo{com.tencent.tmgp.bilibili.deadcells.mobile/com.bilibili.deadcells.mobile.SplashActivity}",
+        "ComponentInfo{com.netflix.NGP.DeadCellsReturnToCastlevania/com.fiveplay.mod.RMS.Recovery}",
+        "ComponentInfo{com.playdigious.deadcells.epic/com.playdigious.deadcells.mobile.DeadCells}",
+        "ComponentInfo{com.playdigious.deadcells.mobile/com.an1.unpackdata.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_vampiresurvivors",
+      "label": "Vampire Survivors",
+      "category": "games",
+      "glyph": "vampiresurvivors",
+      "tile": "#FFC2C2",
+      "accent": "#241C31",
+      "extra": "#FFE08A",
+      "components": [
+        "ComponentInfo{com.poncle.vampiresurvivors/com.google.android.archive.ReactivateActivity}",
+        "ComponentInfo{com.poncle.vampiresurvivors/com.unity3d.player.UnityPlayerActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_squadbusters",
+      "label": "Squad Busters",
+      "category": "games",
+      "glyph": "squadbusters",
+      "tile": "#FFE08A",
+      "accent": "#B0703A",
+      "extra": "#FFD23F",
+      "components": [
+        "ComponentInfo{com.supercell.squad/com.supercell.squad.GameApp}"
+      ]
+    },
+    {
+      "drawable": "ic_arknights",
+      "label": "Arknights",
+      "category": "games",
+      "glyph": "arknights",
+      "tile": "#D8D8E0",
+      "accent": "#2D2D2D",
+      "extra": "#FF9E2E",
+      "components": [
+        "ComponentInfo{com.YoStarEN.Arknights/com.u8.sdk.U8UnityContext}",
+        "ComponentInfo{com.YoStarJP.Arknights/com.u8.sdk.U8UnityContext}",
+        "ComponentInfo{com.hypergryph.arknights/com.u8.sdk.U8UnityContext}",
+        "ComponentInfo{com.hypergryph.arknights.bilibili/com.u8.sdk.U8UnityContext}",
+        "ComponentInfo{tw.txwy.and.arknights/com.u8.sdk.U8UnityContext}",
+        "ComponentInfo{com.YoStarKR.Arknights/com.u8.sdk.U8UnityContext}"
+      ]
+    },
+    {
+      "drawable": "ic_bluearchive",
+      "label": "Blue Archive",
+      "category": "games",
+      "glyph": "bluearchive",
+      "tile": "#B5E3F5",
+      "accent": "#1289F4",
+      "components": [
+        "ComponentInfo{com.YostarJP.BlueArchive/com.yostarjp.bluearchive.MxUnityPlayerActivity}",
+        "ComponentInfo{com.nexon.bluearchive/com.nexon.bluearchive.MxUnityPlayerActivity}",
+        "ComponentInfo{com.nexon.bluearchivegalaxy/com.nexon.bluearchivegalaxy.MxUnityPlayerActivity}",
+        "ComponentInfo{com.nexon.bluearchiveteen/com.nexon.bluearchiveteen.MxUnityPlayerActivity}",
+        "ComponentInfo{com.RoamingStar.BlueArchive/com.yostar.supersdk.activity.YoStarSplashActivity}",
+        "ComponentInfo{com.RoamingStar.BlueArchive.bilibili/com.yostar.supersdk.activity.YoStarSplashActivity}",
+        "ComponentInfo{com.RoamingStar.BlueArchive/com.tech.core.TechSplashActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_steamlink",
+      "label": "Steam Link",
+      "category": "games",
+      "glyph": "steamlink",
+      "tile": "#C9D6E8",
+      "accent": "#1B2838",
+      "components": [
+        "ComponentInfo{com.valvesoftware.steamlink/com.valvesoftware.steamlink.SteamShellActivity}",
+        "ComponentInfo{com.valvesoftware.steamlink/com.google.android.archive.ReactivateActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_moonlight",
+      "label": "Moonlight",
+      "category": "games",
+      "glyph": "moonlight",
+      "tile": "#C9CCF5",
+      "accent": "#FFFDF6",
+      "components": [
+        "ComponentInfo{com.limelight/com.limelight.PcView}",
+        "ComponentInfo{com.limelight.root/com.limelight.PcView}"
+      ]
+    },
+    {
+      "drawable": "ic_dolphin",
+      "label": "Dolphin",
+      "category": "games",
+      "glyph": "dolphin",
+      "tile": "#B5E3F5",
+      "accent": "#2FA8E0",
+      "components": [
+        "ComponentInfo{org.dolphinemu.dolphinemu/org.dolphinemu.dolphinemu.DolphinEmulator}",
+        "ComponentInfo{org.dolphinemu.dolphinemu/org.dolphinemu.dolphinemu.ui.main.MainActivity}",
+        "ComponentInfo{org.dolphinemu.mmjr/org.dolphinemu.dolphinemu.ui.main.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_ppsspp",
+      "label": "PPSSPP",
+      "category": "games",
+      "glyph": "ppsspp",
+      "tile": "#B5D0FF",
+      "accent": "#2D2D2D",
+      "extra": "#4C8DF6",
+      "components": [
+        "ComponentInfo{com.damonplay.damonps2.free/com.damonplay.damonps2.SplashActivity}",
+        "ComponentInfo{org.ppsspp.ppsspp/com.google.android.archive.ReactivateActivity}",
+        "ComponentInfo{org.ppsspp.ppsspp/org.ppsspp.ppsspp.PpssppActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_sonic",
+      "label": "Sonic",
+      "category": "games",
+      "glyph": "sonic",
+      "tile": "#B5C9FF",
+      "accent": "#FFC62E",
+      "components": [
+        "ComponentInfo{org.eukaryot.sonic3air/org.eukaryot.sonic3air.GameActivity}",
+        "ComponentInfo{com.sega.sonic4epi/com.sega.f2fdownloader.f2fDownloaderActivity}",
+        "ComponentInfo{com.rovio.blitz/com.unity3d.player.UnityPlayerActivity}",
+        "ComponentInfo{com.sega.soniccd.classic/com.sega.sonicCD.SonicCDActivity}",
+        "ComponentInfo{com.sega.soniccd.classic/com.sega.f2fdownloader.f2fDownloaderActivity}",
+        "ComponentInfo{com.sega.sonicdash/com.hardlightstudio.dev.sonicdash.downloader.StartupActivity}",
+        "ComponentInfo{com.sega.sonicdash/com.hardlightstudio.dev.sonicdash.plugin.DashActivity}",
+        "ComponentInfo{com.sega.sonicdash/com.sega.gamelib.ActivityGame}",
+        "ComponentInfo{com.sega.sonicboomandroid/com.sega.sonicboomandroid.plugin.ActivityGame}",
+        "ComponentInfo{com.sega.sprint/com.sega.gamelib.ActivityGame}",
+        "ComponentInfo{com.sonicjump.sonicjump/com.sonicjump.sonicjump.Loader}",
+        "ComponentInfo{com.netflix.NGP.SonicMania/com.netflix.NGP.SonicMania.MainActivity}",
+        "ComponentInfo{com.netflix.NGP.SonicDash/com.sega.gamelib.ActivityGame}",
+        "ComponentInfo{com.sega.sonicrumble/com.sega.sxc.sxccommon.SxcActivity}",
+        "ComponentInfo{com.gameloft.android.ANMP.GloftICHM/com.gameloft.android.ANMP.GloftICHM.MainActivity}",
+        "ComponentInfo{com.gameloft.android.GloftSOMP/com.gameloft.android.GloftSOMP.MainActivity}",
+        "ComponentInfo{com.sonicrunners.revival/com.unity3d.player.UnityPlayerNativeActivity}",
+        "ComponentInfo{com.sega.sonic2.runner/com.sega.sonic2px.MainActivity}",
+        "ComponentInfo{com.sega.sonic4episode2/com.sega.f2fdownloader.f2fDownloaderActivity}",
+        "ComponentInfo{com.sega.sonic1px/com.sega.sonic1.SplashscreenActivity}",
+        "ComponentInfo{com.sega.sonic1px/com.sega.sonic2px.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_township",
+      "label": "Township",
+      "category": "games",
+      "glyph": "township",
+      "tile": "#C9F0C9",
+      "accent": "#E8352E",
+      "components": [
+        "ComponentInfo{com.playrix.township/com.playrix.township.Launcher}"
+      ]
+    },
+    {
+      "drawable": "ic_diablo",
+      "label": "Diablo Immortal",
+      "category": "games",
+      "glyph": "diablo",
+      "tile": "#3A3350",
+      "accent": "#E8352E",
+      "components": [
+        "ComponentInfo{com.blizzard.diablo.immortal/com.netease.game.MessiahNativeActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_asphalt",
+      "label": "Asphalt",
+      "category": "games",
+      "glyph": "asphalt",
+      "tile": "#FFC2C2",
+      "accent": "#E8352E",
+      "components": [
+        "ComponentInfo{com.gameloft.android.ANMP.GloftA9HM/com.gameloft.android.ANMP.GloftA9HM.MainActivity}",
+        "ComponentInfo{com.gameloft.android.ANMP.GloftA9HM/com.google.android.archive.ReactivateActivity}",
+        "ComponentInfo{com.gameloft.android.ANMP.GloftA8HM/com.gameloft.android.ANMP.GloftA8HM.MainActivity}",
+        "ComponentInfo{com.gameloft.android.ANMP.GloftA8HM/com.game.killer.gamesActivity}",
+        "ComponentInfo{com.gameloft.android.ANMP.GloftA8HM/com.restoretogame.RestoreActivity}",
+        "ComponentInfo{com.gameloft.android.ANMP.GloftA8HM/com.byfen.archiver.MainActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_psremoteplay",
+      "label": "PS Remote Play",
+      "category": "games",
+      "glyph": "psremoteplay",
+      "tile": "#B5C9FF",
+      "accent": "#0070D1",
+      "components": [
+        "ComponentInfo{com.playstation.remoteplay/com.playstation.remoteplay.RpActivityMain}"
+      ]
+    },
+    {
+      "drawable": "ic_sky",
+      "label": "Sky",
+      "category": "games",
+      "glyph": "sky",
+      "tile": "#C9E8FF",
+      "accent": "#FFB52E",
+      "components": [
+        "ComponentInfo{com.tgc.sky.android/com.google.android.gms.security.ProviderInstall}",
+        "ComponentInfo{com.tgc.sky.android/com.tgc.sky.GameActivity}",
+        "ComponentInfo{com.tgc.sky.android/com.tgc.sky.TGCBootActivity}",
+        "ComponentInfo{com.netease.sky/com.tgc.sky.netease.GameActivity_Netease}",
+        "ComponentInfo{com.netease.sky/com.tgc.sky.TGCBootActivity}",
+        "ComponentInfo{com.netease.sky/com.netease.ntunisdk.external.protocol.ProtocolLauncher}",
+        "ComponentInfo{com.netease.sky.bilibili/com.netease.ntunisdk.external.protocol.ProtocolLauncher}",
+        "ComponentInfo{com.netease.sky.vivo/com.netease.ntunisdk.external.protocol.ProtocolLauncher}"
+      ]
+    },
+    {
+      "drawable": "ic_threes",
+      "label": "Threes!",
+      "category": "games",
+      "glyph": "threes",
+      "tile": "#E8E8EE",
+      "accent": "#35C4E8",
+      "extra": "#FF6FA8",
+      "components": [
+        "ComponentInfo{vo.threes.exclaim/com.unity3d.player.UnityPlayerActivity}",
+        "ComponentInfo{vo.threes.exclaim/com.unity3d.player.UnityPlayerNativeActivity}",
+        "ComponentInfo{vo.threes.exclaim/vo.threes.exclaim.UnityPlayerActivity}",
+        "ComponentInfo{vo.threes.free/com.unity3d.player.UnityPlayerActivity}",
+        "ComponentInfo{vo.threes.free/com.unity3d.player.UnityPlayerNativeActivity}",
+        "ComponentInfo{vo.threes.free/vo.threes.free.UnityPlayerActivity}"
+      ]
+    },
+    {
+      "drawable": "ic_osu",
+      "label": "osu!",
+      "category": "games",
+      "glyph": "osu",
+      "tile": "#FFC2DD",
+      "accent": "#FF66AA",
+      "components": [
+        "ComponentInfo{sh.ppy.osulazer/crc64f3e94a995e5d9e96.OsuGameActivity}",
+        "ComponentInfo{sh.ppy.osulazer/md59c875562ee5070384021e1e981f7bd4e.OsuGameActivity}",
+        "ComponentInfo{ru.nsu.ccfit.zuev.osu/ru.nsu.ccfit.zuev.osu.menu.MainMenuActivity}",
+        "ComponentInfo{ru.nsu.ccfit.zuev.osuplus/ru.nsu.ccfit.zuev.osu.MainActivity}",
+        "ComponentInfo{ru.nsu.ccfit.zuev.osuplus.gles/ru.nsu.ccfit.zuev.osu.MainActivity}",
+        "ComponentInfo{sh.ppy.osustream/crc6484b8820ed7fe2f2b.Application}"
+      ]
+    },
+    {
+      "drawable": "ic_battlecats",
+      "label": "The Battle Cats",
+      "category": "games",
+      "glyph": "battlecats",
+      "tile": "#FFE9A6",
+      "accent": "#FFFDF6",
+      "components": [
+        "ComponentInfo{jp.co.ponos.battlecatsen/com.releasedata.ReleaseDataActivity.SplashActivityKing}",
+        "ComponentInfo{jp.co.ponos.battlecatsen/jp.co.ponos.battlecatsen.MyActivity}",
+        "ComponentInfo{jp.co.ponos.battlecatsen/jp.co.ponos.battlecats.MyActivity}",
+        "ComponentInfo{jp.co.ponos.battlecats/jp.co.ponos.battlecats.MyActivity}",
+        "ComponentInfo{jp.co.ponos.battlecatstw/jp.co.ponos.battlecats.MyActivity}",
+        "ComponentInfo{jp.co.ponos.battlecatskr/jp.co.ponos.battlecats.MyActivity}"
+      ]
     }
   ]
 }

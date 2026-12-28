@@ -1,0 +1,7 @@
+<path d="M14 12v76M86 12v76" fill="none"/>
+<rect x="14" y="30" width="72" height="12" rx="4" fill="@paper"/>
+<rect x="14" y="66" width="72" height="12" rx="4" fill="@paper"/>
+<rect x="36" y="16" width="50" height="16" rx="7" fill="@accent"/>
+<rect x="36" y="52" width="50" height="16" rx="7" fill="@accent"/>
+<rect x="18" y="20" width="14" height="11" rx="5" fill="@paper" stroke-width="3.500"/>
+<rect x="18" y="56" width="14" height="11" rx="5" fill="@paper" stroke-width="3.500"/>

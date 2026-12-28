@@ -1,0 +1,3 @@
+<circle cx="50" cy="50" r="33" fill="@extra"/>
+<circle cx="50" cy="50" r="24" fill="none" stroke="@accent" stroke-width="4"/>
+<rect x="40" y="40" width="20" height="20" rx="2" fill="@tile" stroke-width="4.500"/>

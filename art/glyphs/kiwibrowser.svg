@@ -1,0 +1,4 @@
+<circle cx="50" cy="50" r="33" fill="#8A5A3A"/>
+<circle cx="50" cy="50" r="26" fill="@accent" stroke-width="3.500"/>
+<circle cx="50" cy="50" r="10" fill="#F5F0C8" stroke="none"/>
+<g fill="@ink" stroke="none"><circle cx="50" cy="33" r="2.200"/><circle cx="62" cy="38" r="2.200"/><circle cx="67" cy="50" r="2.200"/><circle cx="62" cy="62" r="2.200"/><circle cx="50" cy="67" r="2.200"/><circle cx="38" cy="62" r="2.200"/><circle cx="33" cy="50" r="2.200"/><circle cx="38" cy="38" r="2.200"/></g>
