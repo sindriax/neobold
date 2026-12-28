@@ -29,7 +29,10 @@ android {
 
     buildTypes {
         release {
-            isMinifyEnabled = false
+            // Code only. Never shrinkResources: launchers load the icons by
+            // name, so to the shrinker every one of them looks unused.
+            isMinifyEnabled = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
             // CI provides the release keystore via env; local builds without
             // one fall back to debug signing so assembleRelease still works.
             signingConfig = if (System.getenv("KEYSTORE_FILE") != null)
