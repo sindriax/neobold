@@ -1,0 +1,6 @@
+<g transform="rotate(-30 50 50)">
+<rect x="10" y="38" width="62" height="24" rx="6" fill="@accent"/>
+<rect x="20" y="44" width="28" height="12" rx="2" fill="#7CF29C" stroke="none"/>
+<path d="M54 32h30a6 6 0 0 1 6 6v24a6 6 0 0 1-6 6H54" fill="none" stroke-width="7"/>
+<circle cx="72" cy="50" r="4" fill="@ink" stroke="none"/>
+</g>

@@ -1,0 +1,7 @@
+<circle cx="50" cy="50" r="33" fill="#FFD23F"/>
+<path d="M50 50L50 17a33 33 0 0 1 28.600 16.500z" fill="#F0524A" stroke-width="3"/>
+<path d="M50 50l28.600-16.500a33 33 0 0 1 0 33z" fill="@accent" stroke-width="3"/>
+<path d="M50 50l28.600 16.500A33 33 0 0 1 50 83z" fill="#4C8DF6" stroke-width="3"/>
+<path d="M50 50v33a33 33 0 0 1-28.600-16.500z" fill="#35D0E0" stroke-width="3"/>
+<path d="M50 50L21.400 66.500a33 33 0 0 1 0-33z" fill="#5FCB7A" stroke-width="3"/>
+<circle cx="50" cy="50" r="15" fill="@paper"/>

@@ -1,0 +1,4 @@
+<path d="M26 14v24a14 14 0 0 0 28 0V14M40 52v12a16 16 0 0 0 32 0v-4" fill="none"/>
+<path d="M22 14h8M50 14h8" fill="none"/>
+<circle cx="72" cy="52" r="10" fill="@accent"/>
+<circle cx="72" cy="52" r="3" fill="@paper" stroke="none"/>

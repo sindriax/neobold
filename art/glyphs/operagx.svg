@@ -1,0 +1,2 @@
+<ellipse cx="50" cy="50" rx="22" ry="29" fill="none" stroke="@accent" stroke-width="11"/>
+<path d="M50 40v20M40 50h20" fill="none" stroke="@paper" stroke-width="5"/>

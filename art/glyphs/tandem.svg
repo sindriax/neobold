@@ -1,0 +1,3 @@
+<circle cx="38" cy="50" r="25" fill="@accent"/>
+<circle cx="62" cy="50" r="25" fill="@extra" fill-opacity="0.850"/>
+<circle cx="38" cy="50" r="25" fill="none"/>

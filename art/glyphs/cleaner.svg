@@ -1,0 +1,4 @@
+<path d="M40 24v-7h20v7" fill="none"/>
+<path d="M25 30h50l-5 56H30z" fill="@paper"/>
+<path d="M40 42v32M50 42v32M60 42v32" fill="none" stroke-width="4"/>
+<rect x="18" y="23" width="64" height="10" rx="4" fill="@accent"/>

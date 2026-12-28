@@ -59,6 +59,16 @@
     <item drawable="ic_getapps" name="GetApps" />
     <item drawable="ic_mistore" name="Mi Store" />
     <item drawable="ic_swiftkey" name="SwiftKey" />
+    <item drawable="ic_level" name="Level" />
+    <item drawable="ic_voicemail" name="Voicemail" />
+    <item drawable="ic_lock" name="Lock" />
+    <item drawable="ic_cleaner" name="Cleaner" />
+    <item drawable="ic_bluetooth" name="Bluetooth" />
+    <item drawable="ic_applauncher" name="App launcher" />
+    <item drawable="ic_aptoide" name="Aptoide" />
+    <item drawable="ic_mslauncher" name="Microsoft Launcher" />
+    <item drawable="ic_shizuku" name="Shizuku" />
+    <item drawable="ic_aurorastore" name="Aurora Store" />
     <category title="Google" />
     <item drawable="ic_chrome" name="Chrome" />
     <item drawable="ic_playstore" name="Play Store" />
@@ -83,6 +93,9 @@
     <item drawable="ic_androidauto" name="Android Auto" />
     <item drawable="ic_gboard" name="Gboard" />
     <item drawable="ic_wellbeing" name="Digital Wellbeing" />
+    <item drawable="ic_googleanalytics" name="Google Analytics" />
+    <item drawable="ic_googlearts" name="Arts &amp; Culture" />
+    <item drawable="ic_opinionrewards" name="Opinion Rewards" />
     <category title="Social" />
     <item drawable="ic_whatsapp" name="WhatsApp" />
     <item drawable="ic_instagram" name="Instagram" />
@@ -126,6 +139,10 @@
     <item drawable="ic_element" name="Element" />
     <item drawable="ic_threema" name="Threema" />
     <item drawable="ic_okcupid" name="OkCupid" />
+    <item drawable="ic_textra" name="Textra" />
+    <item drawable="ic_bigolive" name="Bigo Live" />
+    <item drawable="ic_groupme" name="GroupMe" />
+    <item drawable="ic_happn" name="happn" />
     <category title="Film &amp; music" />
     <item drawable="ic_youtube" name="YouTube" />
     <item drawable="ic_spotify" name="Spotify" />
@@ -191,6 +208,16 @@
     <item drawable="ic_skyshowtime" name="SkyShowtime" />
     <item drawable="ic_nintendomusic" name="Nintendo Music" />
     <item drawable="ic_poweramp" name="Poweramp" />
+    <item drawable="ic_piano" name="Piano" />
+    <item drawable="ic_dolby" name="Dolby" />
+    <item drawable="ic_libretube" name="LibreTube" />
+    <item drawable="ic_newpipe" name="NewPipe" />
+    <item drawable="ic_guitartuna" name="GuitarTuna" />
+    <item drawable="ic_mubi" name="MUBI" />
+    <item drawable="ic_viki" name="Viki" />
+    <item drawable="ic_dailymotion" name="Dailymotion" />
+    <item drawable="ic_castbox" name="Castbox" />
+    <item drawable="ic_mihon" name="Mihon" />
     <category title="Photo &amp; creative" />
     <item drawable="ic_airbrush" name="AirBrush" />
     <item drawable="ic_creativestudio" name="Creative Studio" />
@@ -213,6 +240,13 @@
     <item drawable="ic_adobeexpress" name="Adobe Express" />
     <item drawable="ic_inshot" name="InShot" />
     <item drawable="ic_remini" name="Remini" />
+    <item drawable="ic_zedge" name="Zedge" />
+    <item drawable="ic_entephotos" name="Ente Photos" />
+    <item drawable="ic_dji" name="DJI" />
+    <item drawable="ic_vn" name="VN" />
+    <item drawable="ic_kinemaster" name="KineMaster" />
+    <item drawable="ic_sketchbook" name="Sketchbook" />
+    <item drawable="ic_krita" name="Krita" />
     <category title="Games" />
     <item drawable="ic_playgames" name="Play Games" />
     <item drawable="ic_braintest" name="Brain Test" />
@@ -289,6 +323,34 @@
     <item drawable="ic_lichess" name="Lichess" />
     <item drawable="ic_epicgames" name="Epic Games" />
     <item drawable="ic_retroarch" name="RetroArch" />
+    <item drawable="ic_sudoku" name="Sudoku" />
+    <item drawable="ic_solitaire" name="Solitaire" />
+    <item drawable="ic_mahjong" name="Mahjong" />
+    <item drawable="ic_minesweeper" name="Minesweeper" />
+    <item drawable="ic_checkers" name="Checkers" />
+    <item drawable="ic_bubbleshooter" name="Bubble shooter" />
+    <item drawable="ic_habitica" name="Habitica" />
+    <item drawable="ic_pokemonhome" name="Pokémon HOME" />
+    <item drawable="ic_wordscapes" name="Wordscapes" />
+    <item drawable="ic_altosodyssey" name="Alto's Odyssey" />
+    <item drawable="ic_deadcells" name="Dead Cells" />
+    <item drawable="ic_vampiresurvivors" name="Vampire Survivors" />
+    <item drawable="ic_squadbusters" name="Squad Busters" />
+    <item drawable="ic_arknights" name="Arknights" />
+    <item drawable="ic_bluearchive" name="Blue Archive" />
+    <item drawable="ic_steamlink" name="Steam Link" />
+    <item drawable="ic_moonlight" name="Moonlight" />
+    <item drawable="ic_dolphin" name="Dolphin" />
+    <item drawable="ic_ppsspp" name="PPSSPP" />
+    <item drawable="ic_sonic" name="Sonic" />
+    <item drawable="ic_township" name="Township" />
+    <item drawable="ic_diablo" name="Diablo Immortal" />
+    <item drawable="ic_asphalt" name="Asphalt" />
+    <item drawable="ic_psremoteplay" name="PS Remote Play" />
+    <item drawable="ic_sky" name="Sky" />
+    <item drawable="ic_threes" name="Threes!" />
+    <item drawable="ic_osu" name="osu!" />
+    <item drawable="ic_battlecats" name="The Battle Cats" />
     <category title="Shopping" />
     <item drawable="ic_amazon" name="Amazon" />
     <item drawable="ic_lidl" name="Lidl Plus" />
@@ -331,6 +393,14 @@
     <item drawable="ic_idealista" name="idealista" />
     <item drawable="ic_pullbear" name="Pull&amp;Bear" />
     <item drawable="ic_sephora" name="Sephora" />
+    <item drawable="ic_dhl" name="DHL" />
+    <item drawable="ic_dpd" name="DPD" />
+    <item drawable="ic_samsungshop" name="Samsung Shop" />
+    <item drawable="ic_depop" name="Depop" />
+    <item drawable="ic_taobao" name="Taobao" />
+    <item drawable="ic_tokopedia" name="Tokopedia" />
+    <item drawable="ic_myntra" name="Myntra" />
+    <item drawable="ic_shop" name="Shop" />
     <category title="Food" />
     <item drawable="ic_ubereats" name="Uber Eats" />
     <item drawable="ic_mcdonalds" name="McDonald's" />
@@ -354,6 +424,11 @@
     <item drawable="ic_thefork" name="TheFork" />
     <item drawable="ic_foodpanda" name="foodpanda" />
     <item drawable="ic_instacart" name="Instacart" />
+    <item drawable="ic_seveneleven" name="7-Eleven" />
+    <item drawable="ic_chipotle" name="Chipotle" />
+    <item drawable="ic_opentable" name="OpenTable" />
+    <item drawable="ic_swiggy" name="Swiggy" />
+    <item drawable="ic_blinkit" name="Blinkit" />
     <category title="Travel" />
     <item drawable="ic_uber" name="Uber" />
     <item drawable="ic_waze" name="Waze" />
@@ -394,6 +469,20 @@
     <item drawable="ic_tesla" name="Tesla" />
     <item drawable="ic_lime" name="Lime" />
     <item drawable="ic_osmand" name="OsmAnd" />
+    <item drawable="ic_life360" name="Life360" />
+    <item drawable="ic_yandexgo" name="Yandex Go" />
+    <item drawable="ic_gojek" name="Gojek" />
+    <item drawable="ic_emirates" name="Emirates" />
+    <item drawable="ic_qatar" name="Qatar Airways" />
+    <item drawable="ic_wizzair" name="Wizz Air" />
+    <item drawable="ic_americanairlines" name="American Airlines" />
+    <item drawable="ic_hostelworld" name="Hostelworld" />
+    <item drawable="ic_omio" name="Omio" />
+    <item drawable="ic_mapsme" name="MAPS.ME" />
+    <item drawable="ic_organicmaps" name="Organic Maps" />
+    <item drawable="ic_didi" name="DiDi" />
+    <item drawable="ic_indrive" name="inDrive" />
+    <item drawable="ic_herewego" name="HERE WeGo" />
     <category title="Money" />
     <item drawable="ic_paypal" name="PayPal" />
     <item drawable="ic_googlewallet" name="Google Wallet" />
@@ -445,6 +534,23 @@
     <item drawable="ic_coinmarketcap" name="CoinMarketCap" />
     <item drawable="ic_bunq" name="bunq" />
     <item drawable="ic_investing" name="Investing.com" />
+    <item drawable="ic_hsbc" name="HSBC" />
+    <item drawable="ic_barclays" name="Barclays" />
+    <item drawable="ic_citibank" name="Citi" />
+    <item drawable="ic_wellsfargo" name="Wells Fargo" />
+    <item drawable="ic_pluxee" name="Pluxee" />
+    <item drawable="ic_edenred" name="Edenred" />
+    <item drawable="ic_phantom" name="Phantom" />
+    <item drawable="ic_kucoin" name="KuCoin" />
+    <item drawable="ic_degiro" name="DEGIRO" />
+    <item drawable="ic_starling" name="Starling" />
+    <item drawable="ic_zelle" name="Zelle" />
+    <item drawable="ic_chime" name="Chime" />
+    <item drawable="ic_stripe" name="Stripe" />
+    <item drawable="ic_sumup" name="SumUp" />
+    <item drawable="ic_ledgerlive" name="Ledger Live" />
+    <item drawable="ic_bhim" name="BHIM" />
+    <item drawable="ic_westernunion" name="Western Union" />
     <category title="Work &amp; tools" />
     <item drawable="ic_slack" name="Slack" />
     <item drawable="ic_firefox" name="Firefox" />
@@ -528,6 +634,35 @@
     <item drawable="ic_deepl" name="DeepL" />
     <item drawable="ic_authy" name="Authy" />
     <item drawable="ic_calendly" name="Calendly" />
+    <item drawable="ic_code" name="Code editor" />
+    <item drawable="ic_obd" name="Car diagnostics" />
+    <item drawable="ic_tasks" name="Tasks" />
+    <item drawable="ic_vodafone" name="My Vodafone" />
+    <item drawable="ic_movistar" name="Movistar" />
+    <item drawable="ic_o2" name="O2" />
+    <item drawable="ic_tmobile" name="T-Mobile" />
+    <item drawable="ic_airtel" name="Airtel" />
+    <item drawable="ic_magisk" name="Magisk" />
+    <item drawable="ic_antutu" name="AnTuTu" />
+    <item drawable="ic_blokada" name="Blokada" />
+    <item drawable="ic_syncthing" name="Syncthing" />
+    <item drawable="ic_wpsoffice" name="WPS Office" />
+    <item drawable="ic_adguard" name="AdGuard" />
+    <item drawable="ic_windscribe" name="Windscribe" />
+    <item drawable="ic_tunnelbear" name="TunnelBear" />
+    <item drawable="ic_utorrent" name="µTorrent" />
+    <item drawable="ic_confluence" name="Confluence" />
+    <item drawable="ic_monday" name="monday.com" />
+    <item drawable="ic_protoncalendar" name="Proton Calendar" />
+    <item drawable="ic_keepassdx" name="KeePassDX" />
+    <item drawable="ic_aegis" name="Aegis" />
+    <item drawable="ic_pcloud" name="pCloud" />
+    <item drawable="ic_tailscale" name="Tailscale" />
+    <item drawable="ic_openvpn" name="OpenVPN" />
+    <item drawable="ic_mullvad" name="Mullvad VPN" />
+    <item drawable="ic_fing" name="Fing" />
+    <item drawable="ic_operagx" name="Opera GX" />
+    <item drawable="ic_kiwibrowser" name="Kiwi Browser" />
     <category title="AI" />
     <item drawable="ic_chatgpt" name="ChatGPT" />
     <item drawable="ic_gemini" name="Gemini" />
@@ -541,6 +676,9 @@
     <item drawable="ic_characterai" name="Character.AI" />
     <item drawable="ic_suno" name="Suno" />
     <item drawable="ic_notebooklm" name="NotebookLM" />
+    <item drawable="ic_poe" name="Poe" />
+    <item drawable="ic_replika" name="Replika" />
+    <item drawable="ic_elevenlabs" name="ElevenLabs" />
     <category title="Learning" />
     <item drawable="ic_duolingo" name="Duolingo" />
     <item drawable="ic_wikipedia" name="Wikipedia" />
@@ -560,6 +698,13 @@
     <item drawable="ic_brainly" name="Brainly" />
     <item drawable="ic_moodle" name="Moodle" />
     <item drawable="ic_wordreference" name="WordReference" />
+    <item drawable="ic_sololearn" name="Sololearn" />
+    <item drawable="ic_skillshare" name="Skillshare" />
+    <item drawable="ic_desmos" name="Desmos" />
+    <item drawable="ic_canvasstudent" name="Canvas Student" />
+    <item drawable="ic_zotero" name="Zotero" />
+    <item drawable="ic_pleco" name="Pleco" />
+    <item drawable="ic_tandem" name="Tandem" />
     <category title="Health" />
     <item drawable="ic_alan" name="Alan" />
     <item drawable="ic_samsunghealth" name="Samsung Health" />
@@ -586,6 +731,18 @@
     <item drawable="ic_finch" name="Finch" />
     <item drawable="ic_yuka" name="Yuka" />
     <item drawable="ic_whoop" name="WHOOP" />
+    <item drawable="ic_firstaid" name="First aid" />
+    <item drawable="ic_doctoralia" name="Doctoralia" />
+    <item drawable="ic_withings" name="Withings" />
+    <item drawable="ic_sleepasandroid" name="Sleep as Android" />
+    <item drawable="ic_lifesum" name="Lifesum" />
+    <item drawable="ic_loseit" name="Lose It!" />
+    <item drawable="ic_strong" name="Strong" />
+    <item drawable="ic_hevy" name="Hevy" />
+    <item drawable="ic_freeletics" name="Freeletics" />
+    <item drawable="ic_insighttimer" name="Insight Timer" />
+    <item drawable="ic_doctolib" name="Doctolib" />
+    <item drawable="ic_picturethis" name="PictureThis" />
     <category title="News &amp; sport" />
     <item drawable="ic_medium" name="Medium" />
     <item drawable="ic_substack" name="Substack" />
@@ -608,4 +765,8 @@
     <item drawable="ic_nba" name="NBA" />
     <item drawable="ic_elpais" name="El País" />
     <item drawable="ic_premierleague" name="Premier League" />
+    <item drawable="ic_instapaper" name="Instapaper" />
+    <item drawable="ic_readwise" name="Readwise" />
+    <item drawable="ic_inoreader" name="Inoreader" />
+    <item drawable="ic_reuters" name="Reuters" />
 </resources>

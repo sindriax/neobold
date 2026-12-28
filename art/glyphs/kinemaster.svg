@@ -1,0 +1,4 @@
+<g fill="@paper"><circle cx="32" cy="30" r="13"/><circle cx="60" cy="30" r="13"/></g>
+<path d="M72 54l18-10v32l-18-10z" fill="@paper"/>
+<rect x="16" y="42" width="58" height="42" rx="8" fill="@accent"/>
+<g fill="@ink" stroke="none"><circle cx="32" cy="30" r="4"/><circle cx="60" cy="30" r="4"/></g>

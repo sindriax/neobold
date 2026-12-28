@@ -1,0 +1,4 @@
+<path d="M12 84V54a38 38 0 0 1 76 0v30z" fill="@accent"/>
+<path d="M32 84V56a18 18 0 0 1 36 0v28z" fill="@ink"/>
+<path d="M50 62v6M50 74v8" fill="none" stroke="@paper" stroke-width="3.500"/>
+<path d="M6 84h88" fill="none"/>

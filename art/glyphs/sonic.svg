@@ -1,0 +1,4 @@
+<circle cx="46" cy="54" r="24" fill="none" stroke-width="17"/>
+<circle cx="46" cy="54" r="24" fill="none" stroke="@accent" stroke-width="11"/>
+<path d="M30 40a24 24 0 0 1 16-10" fill="none" stroke="@paper" stroke-width="4"/>
+<path d="M50 14q5 31 36 36-31 5-36 36-5-31-36-36 31-5 36-36z" transform="translate(78 22) scale(.3) translate(-50 -50)" fill="@paper" stroke-width="12"/>
