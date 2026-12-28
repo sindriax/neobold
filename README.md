@@ -1,7 +1,36 @@
 # Neo Bold
 
-A bold pastel icon pack for Android, in the neobrutalist style: pastel tiles,
-thick ink outlines and hard shadows. Work in progress.
+A pastel icon pack for Android: chunky tiles, thick ink outlines and hard
+shadows. Every app gets a small drawing of its own instead of a logo: a
+cassette for Bandcamp, a jellyfish for Jellyfin, a whale for DeepSeek.
+
+<p align="center">
+  <img src="screenshots/home.png" width="200" alt="A home screen with Neo Bold icons, widgets and a pixel-art wallpaper" />
+  <img src="screenshots/app.png" width="200" alt="The Home tab" />
+  <img src="screenshots/icons.png" width="200" alt="The Icons tab" />
+  <img src="screenshots/wallpapers.png" width="200" alt="The Wallpapers tab" />
+</p>
+
+## What's in it
+
+- 752 icons for more than 2,200 apps, including the system apps of most phone makers
+- Apps without an icon yet keep their own, set inside a Neo Bold tile
+- A calendar icon that shows today's date
+- 33 wallpapers: pixel-art scenes, a set in black with one neon accent, patterns, and six flat classics
+- Five widgets (two clocks, a greeting, a calendar and shortcuts), each in eight looks
+- Icons sorted into categories, in the app and in your launcher's icon picker
+- English and Spanish
+
+Missing an app? Open Neo Bold, go to **Request** and send the list.
+
+## Installing
+
+Install the APK and open Neo Bold. The Home tab checks your launcher and helps
+you put the icons on.
+
+You'll need a launcher that supports icon packs, like Nova, Lawnchair, Smart
+Launcher, Niagara, Hyperion, Action or Apex. The stock Pixel launcher doesn't,
+but the app will point you to a free one.
 
 ## Making icons
 
@@ -44,8 +73,7 @@ JDK 17 and the Android SDK:
 ./gradlew assembleDebug testDebugUnitTest
 ```
 
-Works on Android 7 and up, with launchers that support icon packs (Nova,
-Lawnchair, Smart Launcher, Niagara, Hyperion, Action, Apex and others).
+Built with Kotlin and Jetpack Compose; works on Android 7 and up.
 
 ## Credits
 

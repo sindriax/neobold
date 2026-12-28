@@ -1,0 +1,2 @@
+# The wallpaper scenes are drawings that happen to be written as code; keep them out of the language bar.
+scripts/pixelwalls/scenes/** linguist-detectable=false
