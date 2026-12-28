@@ -1,3 +1,4 @@
-<path d="M42 40V24l16-9v25z" fill="@accent"/>
-<rect x="40" y="38" width="20" height="16" fill="@paper"/>
-<rect x="35" y="52" width="30" height="34" rx="5" fill="@ink"/>
+<rect x="41" y="12" width="18" height="13" rx="3" fill="@ink"/>
+<rect x="45" y="25" width="10" height="10" fill="@paper"/>
+<rect x="25" y="34" width="50" height="52" rx="11" fill="@accent"/>
+<rect x="35" y="50" width="30" height="20" rx="4" fill="@paper" stroke-width="4"/>

@@ -1,3 +1,5 @@
-<path d="M50 20c-6-8-20-6-24 4-10 2-14 14-8 22-6 10 0 22 12 24 4 10 16 10 20 2z" fill="@accent"/>
-<path d="M50 20c6-8 20-6 24 4 10 2 14 14 8 22 6 10 0 22-12 24-4 10-16 10-20 2z" fill="@accent"/>
-<path d="M36 34c6 0 8 4 8 8M30 54c6-2 10 0 12 4M64 34c-6 0-8 4-8 8M70 54c-6-2-10 0-12 4" fill="none" stroke-width="3.500"/>
+<rect x="14" y="16" width="62" height="58" rx="11" fill="@paper"/>
+<path d="M36 38a9 9 0 1 1 13 8c-3 2-4 3-4 7" fill="none" stroke-width="5.500"/>
+<circle cx="45" cy="63" r="3.300" fill="@ink" stroke="none"/>
+<circle cx="74" cy="70" r="15" fill="@accent"/>
+<path d="M66 70l6 6 10-11" fill="none" stroke="@paper" stroke-width="4.500"/>

@@ -1,3 +1,4 @@
-<path d="M26 46v28M42 46v28M58 46v28M74 46v28" fill="none" stroke-width="8"/>
-<path d="M12 42l38-26 38 26z" fill="@accent"/>
-<rect x="12" y="72" width="76" height="12" rx="4" fill="@accent"/>
+<rect x="11" y="26" width="78" height="48" rx="7" fill="@paper"/>
+<path d="M21 40h28M21 51h18" fill="none" stroke-width="4"/>
+<rect x="64" y="35" width="16" height="11" rx="2" fill="@accent" stroke-width="3.500"/>
+<path d="M44 64c4-9 8 6 12-2s8 6 14-2 6 2 10 0" fill="none" stroke="@accent" stroke-width="4.500"/>

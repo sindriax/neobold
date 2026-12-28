@@ -7323,8 +7323,8 @@
       "label": "PDF reader",
       "category": "system",
       "glyph": "pdf",
-      "tile": "#FFC2C2",
-      "accent": "#E8352E",
+      "tile": "#D8E3F5",
+      "accent": "#8FA6C8",
       "components": [
         "ComponentInfo{com.pdf.editor.viewer.pdfreader.pdfviewer/com.pdf.editor.viewer.pdfreader.pdfviewer.ui.splash.SplashActivity}",
         "ComponentInfo{pdfreader.pdfviewer.free.officetool/pdfreader.pdfviewer.free.officetool.ui.R3WelcomeActivity}",
@@ -10234,7 +10234,7 @@
       "category": "learning",
       "glyph": "brainly",
       "tile": "#C9E8FF",
-      "accent": "#FF9EC4",
+      "accent": "#4FB3F6",
       "components": [
         "ComponentInfo{co.brainly/com.google.android.archive.ReactivateActivity}",
         "ComponentInfo{co.brainly/co.brainly.feature.splash.impl.SplashActivity}",

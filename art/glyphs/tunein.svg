@@ -1,3 +1,4 @@
-<path d="M50 44L36 86M50 44l14 42M41 70h18" fill="none"/>
-<path d="M31 24a24 24 0 0 0 0 32M69 24a24 24 0 0 1 0 32" fill="none" stroke-width="4.500"/>
-<circle cx="50" cy="40" r="8" fill="@accent"/>
+<path d="M30 28V14M70 28V14" fill="none" stroke-width="4"/>
+<rect x="12" y="28" width="76" height="44" rx="9" fill="@accent"/>
+<circle cx="32" cy="50" r="9" fill="#F0524A" stroke-width="4"/>
+<path d="M50 43h28M50 57h18" fill="none" stroke="@paper" stroke-width="5.500"/>
