@@ -22,6 +22,11 @@
         <package android:name="ch.deletescape.lawnchair.plah" />
         <package android:name="com.anddoes.launcher" />
         <package android:name="com.actionlauncher.playstore" />
+        <package android:name="bitpit.launcher" />
+        <package android:name="projekt.launcher" />
+        <package android:name="com.microsoft.launcher" />
+        <package android:name="com.mi.android.globallauncher" />
+        <package android:name="de.mm20.launcher2.release" />
         <package android:name="ginlemon.flowerfree" />
         <package android:name="ginlemon.flowerpro" />
     </queries>
@@ -75,6 +80,19 @@
 
             <intent-filter>
                 <action android:name="com.gau.go.launcherex.theme" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+
+            <!-- Older and smaller launchers each look for icon packs under their own action. -->
+            <intent-filter>
+                <action android:name="com.teslacoilsw.launcher.THEME" />
+                <action android:name="com.dlto.atom.launcher.THEME" />
+                <action android:name="home.solo.launcher.free.THEMES" />
+                <action android:name="com.lge.launcher2.THEME" />
+                <action android:name="com.sonymobile.home.ICON_PACK" />
+                <action android:name="com.fede.launcher.THEME_ICONPACK" />
+                <action android:name="com.tsf.shell.themes" />
+                <action android:name="mobi.bbase.ahome.THEME" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
 
