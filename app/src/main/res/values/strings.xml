@@ -159,4 +159,30 @@
     <string name="greet_night">Good night!</string>
     <string name="greet_sample">It\'s Saturday</string>
     <string name="greet_day">It\'s %1$s</string>
+
+    <string name="help_open">Help</string>
+    <string name="help_title">Help</string>
+    <string name="help_subtitle">The usual questions, answered.</string>
+    <string name="help_back">Back</string>
+    <string name="help_contact_q">Still stuck?</string>
+    <string name="help_contact">Email the maker</string>
+    <string name="help_apply_q">How do I put the icons on?</string>
+    <string name="help_apply_a">In your launcher\'s settings, look for Icon pack (sometimes under Look and feel) and choose Neo Bold. With Nova and Smart Launcher, the Apply button on the Home tab does it for you.</string>
+    <string name="help_missing_q">Some apps kept their own icon</string>
+    <string name="help_missing_a">The pack has no drawing for them yet. Most launchers show the app\'s own icon inside a Neo Bold tile meanwhile. Ask for a proper one from the Request tab.</string>
+    <string name="help_stale_q">I updated and still see the old icons</string>
+    <string name="help_stale_a">Launchers remember icons. Switch to another icon pack and back to Neo Bold, or restart the launcher.</string>
+    <string name="help_single_q">Can I change one icon only?</string>
+    <string name="help_single_a">Long-press the app on your home screen, choose Edit, tap its icon and pick any drawing from Neo Bold.</string>
+    <string name="help_widgets_q">Where are the widgets?</string>
+    <string name="help_widgets_a">Add one from the Home tab, or long-press an empty spot on your home screen, choose Widgets and look for Neo Bold. Long-press a widget to change its look.</string>
+    <string name="help_calendar_q">The calendar icon has no date on it</string>
+    <string name="help_calendar_a">Showing today\'s date is up to the launcher, and not all of them do it. Those show the plain calendar.</string>
+    <string name="help_launchers_q">Which launchers work?</string>
+    <string name="help_launchers_a">Any that takes icon packs: Nova, Lawnchair, Smart Launcher, Niagara, Hyperion, Action, Apex, Microsoft Launcher and more. The stock Pixel home screen does not. On Samsung phones, Theme Park in Good Lock can apply a pack to the stock one.</string>
+    <string name="welcome_title">Welcome</string>
+    <string name="welcome_icons">Put the icons on from the Home tab.</string>
+    <string name="welcome_wallpaper">Pick a wallpaper to go with them.</string>
+    <string name="welcome_widgets">Add a clock or a calendar widget.</string>
+    <string name="welcome_go">Let\'s go</string>
 </resources>

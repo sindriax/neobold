@@ -35,7 +35,7 @@ import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.unit.dp
 
 @Composable
-fun HomeScreen(state: LauncherState?, catalog: Catalog?, open: (Tab) -> Unit) {
+fun HomeScreen(state: LauncherState?, catalog: Catalog?, onHelp: () -> Unit, open: (Tab) -> Unit) {
     LazyColumn(
         Modifier.fillMaxSize(),
         contentPadding = PaddingValues(start = 20.dp, end = 20.dp, top = 12.dp, bottom = 20.dp),
@@ -46,6 +46,7 @@ fun HomeScreen(state: LauncherState?, catalog: Catalog?, open: (Tab) -> Unit) {
         item { PhoneCard(catalog, open) }
         item { WallpaperCard(open) }
         item { WidgetsCard() }
+        item { BrutalButton(stringResource(R.string.help_open), onHelp, color = Brutal.Raised) }
         item { Colophon() }
     }
 }

@@ -45,7 +45,7 @@ JDK 17 and the Android SDK:
 ```
 
 Works on Android 7 and up, with launchers that support icon packs (Nova,
-Lawnchair, Smart Launcher, Action, Apex).
+Lawnchair, Smart Launcher, Niagara, Hyperion, Action, Apex and others).
 
 ## Credits
 

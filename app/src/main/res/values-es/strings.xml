@@ -160,4 +160,30 @@
     <string name="greet_night">¡Buenas noches!</string>
     <string name="greet_sample">Hoy es sábado</string>
     <string name="greet_day">Hoy es %1$s</string>
+
+    <string name="help_open">Ayuda</string>
+    <string name="help_title">Ayuda</string>
+    <string name="help_subtitle">Las preguntas de siempre, respondidas.</string>
+    <string name="help_back">Volver</string>
+    <string name="help_contact_q">¿Sigues con dudas?</string>
+    <string name="help_contact">Escribir al autor</string>
+    <string name="help_apply_q">¿Cómo pongo los iconos?</string>
+    <string name="help_apply_a">En los ajustes de tu launcher, busca Pack de iconos (a veces dentro de Apariencia) y elige Neo Bold. Con Nova y Smart Launcher, el botón Aplicar de la pestaña Inicio lo hace por ti.</string>
+    <string name="help_missing_q">Algunas apps siguen con su icono</string>
+    <string name="help_missing_a">El pack aún no tiene dibujo para ellas. Mientras tanto, casi todos los launchers muestran el icono de la app dentro de una ficha Neo Bold. Pide uno de verdad desde la pestaña Pedir.</string>
+    <string name="help_stale_q">He actualizado y sigo viendo los iconos antiguos</string>
+    <string name="help_stale_a">Los launchers recuerdan los iconos. Cambia a otro pack y vuelve a Neo Bold, o reinicia el launcher.</string>
+    <string name="help_single_q">¿Puedo cambiar un solo icono?</string>
+    <string name="help_single_a">Mantén pulsada la app en la pantalla de inicio, elige Editar, toca su icono y escoge cualquier dibujo de Neo Bold.</string>
+    <string name="help_widgets_q">¿Dónde están los widgets?</string>
+    <string name="help_widgets_a">Añade uno desde la pestaña Inicio, o mantén pulsado un hueco de la pantalla de inicio, elige Widgets y busca Neo Bold. Mantén pulsado un widget para cambiar su estilo.</string>
+    <string name="help_calendar_q">El icono del calendario no muestra la fecha</string>
+    <string name="help_calendar_a">Mostrar la fecha de hoy depende del launcher, y no todos lo hacen. Esos muestran el calendario normal.</string>
+    <string name="help_launchers_q">¿Con qué launchers funciona?</string>
+    <string name="help_launchers_a">Con cualquiera que acepte packs de iconos: Nova, Lawnchair, Smart Launcher, Niagara, Hyperion, Action, Apex, Microsoft Launcher y más. La pantalla de inicio de los Pixel no. En móviles Samsung, Theme Park de Good Lock puede aplicar un pack a la de serie.</string>
+    <string name="welcome_title">Te damos la bienvenida</string>
+    <string name="welcome_icons">Pon los iconos desde la pestaña Inicio.</string>
+    <string name="welcome_wallpaper">Elige un fondo que combine.</string>
+    <string name="welcome_widgets">Añade un widget de reloj o de calendario.</string>
+    <string name="welcome_go">Vamos</string>
 </resources>

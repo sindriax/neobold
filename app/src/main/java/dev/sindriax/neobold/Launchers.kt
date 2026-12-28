@@ -38,6 +38,11 @@ object Launchers {
                 .putExtra("com.anddoes.launcher.THEME_PACKAGE_NAME", pack)
         },
         LauncherTarget("Action Launcher", "com.actionlauncher.playstore"),
+        LauncherTarget("Niagara Launcher", "bitpit.launcher"),
+        LauncherTarget("Hyperion", "projekt.launcher"),
+        LauncherTarget("Microsoft Launcher", "com.microsoft.launcher"),
+        LauncherTarget("POCO Launcher", "com.mi.android.globallauncher"),
+        LauncherTarget("Kvaesitso", "de.mm20.launcher2.release"),
         LauncherTarget("Smart Launcher", "ginlemon.flowerfree") { pack ->
             Intent("ginlemon.smartlauncher.setGSLTHEME")
                 .setPackage("ginlemon.flowerfree")

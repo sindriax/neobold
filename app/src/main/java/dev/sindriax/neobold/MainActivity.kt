@@ -1,5 +1,6 @@
 package dev.sindriax.neobold
 
+import android.content.Context
 import android.graphics.Color as AndroidColor
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -35,6 +36,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicText
 import androidx.compose.runtime.Composable
@@ -56,12 +58,25 @@ import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.StrokeJoin
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
+import androidx.core.content.edit
 import kotlinx.coroutines.delay
+
+/** Whether the one-time hello has been shown. */
+object Welcome {
+    private fun prefs(context: Context) = context.getSharedPreferences("app", Context.MODE_PRIVATE)
+
+    fun seen(context: Context) = prefs(context).getBoolean("welcomed", false)
+
+    fun markSeen(context: Context) = prefs(context).edit { putBoolean("welcomed", true) }
+}
 
 enum class Tab(val label: Int, val color: Color) {
     Home(R.string.tab_home, Brutal.Green),
@@ -95,12 +110,16 @@ class MainActivity : ComponentActivity() {
 
 @Composable
 private fun App(state: LauncherState?, catalog: Catalog?) {
+    val context = LocalContext.current
     var tab by rememberSaveable { mutableStateOf(Tab.Home) }
+    var help by rememberSaveable { mutableStateOf(false) }
+    var welcome by rememberSaveable { mutableStateOf(!Welcome.seen(context)) }
     var preselect by remember { mutableStateOf(emptySet<String>()) }
     var banner by remember { mutableStateOf<BannerMessage?>(null) }
     val sheets = remember { SheetHost() }
     val typing = WindowInsets.ime.getBottom(LocalDensity.current) > 0
     BackHandler(enabled = tab != Tab.Home) { tab = Tab.Home }
+    BackHandler(enabled = help) { help = false }
     LaunchedEffect(banner) {
         if (banner != null) {
             delay(2600)
@@ -118,19 +137,35 @@ private fun App(state: LauncherState?, catalog: Catalog?) {
                     .then(if (sheets.sheet != null) Modifier.clearAndSetSemantics { } else Modifier),
             ) {
                 AnimatedContent(
-                    tab,
+                    if (help) null else tab,
                     Modifier.weight(1f),
                     transitionSpec = { fadeIn(tween(160)) togetherWith fadeOut(tween(90)) },
                     label = "tab",
                 ) { current ->
                     when (current) {
-                        Tab.Home -> HomeScreen(state, catalog) { preselect = emptySet(); tab = it }
+                        null -> HelpScreen { help = false }
+                        Tab.Home -> HomeScreen(state, catalog, { help = true }) { preselect = emptySet(); tab = it }
                         Tab.Icons -> IconsScreen(catalog) { preselect = setOf(it.component); tab = Tab.Request }
                         Tab.Wallpapers -> WallpapersScreen(catalog)
                         Tab.Request -> RequestScreen(catalog, preselect)
                     }
                 }
-                if (!typing) BottomBar(tab) { preselect = emptySet(); tab = it }
+                if (!typing) BottomBar(tab) { preselect = emptySet(); help = false; tab = it }
+            }
+            if (welcome) {
+                val done = { Welcome.markSeen(context); welcome = false }
+                BrutalSheet(done) {
+                    BasicText(stringResource(R.string.welcome_title), Modifier.semantics { heading() }, style = Brutal.display)
+                    listOf(R.string.welcome_icons, R.string.welcome_wallpaper, R.string.welcome_widgets).forEachIndexed { i, step ->
+                        Row(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = Alignment.CenterVertically) {
+                            Box(Modifier.size(32.dp).background(Tab.entries[i].color, CircleShape).border(2.5.dp, Brutal.Ink, CircleShape), Alignment.Center) {
+                                BasicText("${i + 1}", style = Brutal.label)
+                            }
+                            BasicText(stringResource(step), Modifier.weight(1f), style = Brutal.body)
+                        }
+                    }
+                    BrutalButton(stringResource(R.string.welcome_go), done)
+                }
             }
             SheetLayer(sheets)
             Banner(banner, Modifier.align(Alignment.BottomCenter).navigationBarsPadding().padding(bottom = 90.dp))
