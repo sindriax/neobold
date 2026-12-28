@@ -62,6 +62,15 @@ class IconPackResourcesTest {
     }
 
     @Test
+    fun `a dated calendar icon exists for every day of the month`() {
+        val doc = DocumentBuilderFactory.newInstance().newDocumentBuilder().parse(File(resDir, "xml/appfilter.xml"))
+        val nodes = doc.getElementsByTagName("calendar")
+        val prefixes = (0 until nodes.length).map { (nodes.item(it) as Element).getAttribute("prefix") }.toSet()
+        val missing = prefixes.flatMap { prefix -> (1..31).map { "$prefix$it" } }.filterNot(::drawableExists)
+        assertTrue("calendar days without a drawable: $missing", prefixes.isNotEmpty() && missing.isEmpty())
+    }
+
+    @Test
     fun `every pack icon themes at least one app`() {
         val mapped = items("appfilter.xml").map { it.getAttribute("drawable") }.toSet()
         val unmapped = items("drawable.xml").map { it.getAttribute("drawable") }.filterNot { it in mapped }

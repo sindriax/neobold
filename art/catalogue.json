@@ -1389,6 +1389,7 @@
       "glyph": "calendar",
       "tile": "#FFB3C7",
       "accent": "#FF6F8F",
+      "days": "calendar_day",
       "components": [
         "ComponentInfo{com.google.android.calendar/com.android.calendar.AllInOneActivity}",
         "ComponentInfo{com.samsung.android.calendar/com.android.calendar.AllInOneActivity}",

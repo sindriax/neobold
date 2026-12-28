@@ -81,8 +81,36 @@ def load_catalogue():
     return icons
 
 
-def icon_svg(icon):
-    glyph = (GLYPHS / f"{icon['glyph']}.svg").read_text()
+# The numbers on the calendar icon: strokes in a 12x20 box, drawn like the glyphs, so no font is needed.
+DIGITS = {
+    "0": "M6 0a6 6 0 0 1 6 6v8a6 6 0 0 1-12 0V6a6 6 0 0 1 6-6z",
+    "1": "M2 5l5-5v20",
+    "2": "M1 5a5.500 5.500 0 0 1 11 1c0 5-11 9-11 14h11",
+    "3": "M1 3c3-5 10-3 10 2s-5 5-5 5 6 0 6 5-8 7-11 2",
+    "4": "M9 20V0L0 14h12",
+    "5": "M11 0H2L1 9c3-3 11-2 11 5s-8 7-11 3",
+    "6": "M10 0C4 3 1 8 1 14a5.500 5.500 0 0 0 11 0 5.500 5.500 0 0 0-11-1",
+    "7": "M0 0h12L5 20",
+    "8": "M6 9a4.500 4.500 0 1 1 0-9 4.500 4.500 0 1 1 0 9 5.500 5.500 0 1 0 0 11 5.500 5.500 0 1 0 0-11z",
+    "9": "M11 7a5.500 5.500 0 1 1-11 0 5.500 5.500 0 0 1 11 0v3c0 6-3 9-9 10",
+}
+DIGIT_SCALE, DIGIT_GAP = 1.2, 5
+
+
+def day_number(day):
+    """A day of the month, centred on the page of the calendar glyph."""
+    digits = str(day)
+    width = len(digits) * 12 + (len(digits) - 1) * DIGIT_GAP
+    paths = "".join(f'<path transform="translate({i * (12 + DIGIT_GAP)} 0)" d="{DIGITS[d]}"/>' for i, d in enumerate(digits))
+    return (f'<g transform="translate({50 - width * DIGIT_SCALE / 2:.2f} 49) scale({DIGIT_SCALE})" fill="none" '
+            f'stroke-width="{4.6 / DIGIT_SCALE:.2f}">{paths}</g>')
+
+
+def icon_svg(icon, day=None):
+    """The icon on its tile. With [day], the glyph named by the icon's "days" is used, with that number on it."""
+    glyph = (GLYPHS / f"{icon['days' if day else 'glyph']}.svg").read_text()
+    if day:
+        glyph = glyph.replace("@day", day_number(day))
     colours = {
         "@ink": INK,
         "@paper": PAPER,
@@ -137,6 +165,9 @@ def appfilter(icons):
     for icon in icons:
         lines.append("")
         lines += [f'    <item component={quoteattr(c)} drawable="{icon["drawable"]}" />' for c in icon["components"]]
+        if "days" in icon:
+            # Launchers that know this tag show <prefix><day of the month> and change it at midnight.
+            lines += [f'    <calendar component={quoteattr(c)} prefix="{icon["drawable"]}_" />' for c in icon["components"]]
     lines.append("</resources>")
     return "\n".join(lines) + "\n"
 
@@ -158,6 +189,9 @@ def render(args):
     icons = load_catalogue()
     for icon in icons:
         rasterize(icon_svg(icon), pngs / f"{icon['drawable']}.png", CANVAS)
+        if "days" in icon:
+            for day in range(1, 32):
+                rasterize(icon_svg(icon, day), pngs / f"{icon['drawable']}_{day}.png", CANVAS)
     for name, svg in fallback_svgs().items():
         rasterize(svg, pngs / f"{name}.png", CANVAS)
     walls = sorted(WALLPAPERS.glob("*.svg"))
