@@ -1276,6 +1276,30 @@
     <item component="ComponentInfo{com.google.android.calendar/com.android.calendar.HtcCalendarProvider}" drawable="ic_calendar" />
     <item component="ComponentInfo{com.google.android.calendar/com.android.calendar.LaunchActivity}" drawable="ic_calendar" />
     <item component="ComponentInfo{com.google.android.calendar/com.google.android.archive.ReactivateActivity}" drawable="ic_calendar" />
+    <calendar component="ComponentInfo{com.google.android.calendar/com.android.calendar.AllInOneActivity}" prefix="ic_calendar_" />
+    <calendar component="ComponentInfo{com.samsung.android.calendar/com.android.calendar.AllInOneActivity}" prefix="ic_calendar_" />
+    <calendar component="ComponentInfo{com.samsung.android.calendar/com.samsung.android.app.calendar.activity.MainActivity}" prefix="ic_calendar_" />
+    <calendar component="ComponentInfo{com.oplus.calendar/com.android.calendar.AllInOneActivity}" prefix="ic_calendar_" />
+    <calendar component="ComponentInfo{com.android.calendar/com.android.calendar.AllInOneActivity}" prefix="ic_calendar_" />
+    <calendar component="ComponentInfo{com.android.calendar/com.android.calendar.AgendaActivity}" prefix="ic_calendar_" />
+    <calendar component="ComponentInfo{com.android.calendar/com.android.calendar.CalendarTabActivity}" prefix="ic_calendar_" />
+    <calendar component="ComponentInfo{com.android.calendar/com.android.calendar.ChooserActivity}" prefix="ic_calendar_" />
+    <calendar component="ComponentInfo{com.android.calendar/com.android.calendar.EditEventActivity}" prefix="ic_calendar_" />
+    <calendar component="ComponentInfo{com.android.calendar/com.android.calendar.EventInfoActivity}" prefix="ic_calendar_" />
+    <calendar component="ComponentInfo{com.android.calendar/com.android.calendar.JumpActivity}" prefix="ic_calendar_" />
+    <calendar component="ComponentInfo{com.android.calendar/com.android.calendar.LaunchActivity}" prefix="ic_calendar_" />
+    <calendar component="ComponentInfo{com.android.calendar/com.android.calendar.LaunchTasksActivity}" prefix="ic_calendar_" />
+    <calendar component="ComponentInfo{com.android.calendar/com.android.calendar.MonthActivity}" prefix="ic_calendar_" />
+    <calendar component="ComponentInfo{com.android.calendar/com.android.calendar.homepage.AllInOneActivity}" prefix="ic_calendar_" />
+    <calendar component="ComponentInfo{com.android.calendar/com.android.calendar.timeline.EventListWithStartTime}" prefix="ic_calendar_" />
+    <calendar component="ComponentInfo{com.android.calendar/com.hmct.calendar.activity.FirstAdvertActivity}" prefix="ic_calendar_" />
+    <calendar component="ComponentInfo{com.android.calendar/com.meizu.flyme.calendar.AllInOneActivity}" prefix="ic_calendar_" />
+    <calendar component="ComponentInfo{com.android.calendar/com.meizu.flyme.calendar.module.main.AllInOneActivity}" prefix="ic_calendar_" />
+    <calendar component="ComponentInfo{com.android.calendar/com.meizu.flyme.calendar.module.main.MainActivity}" prefix="ic_calendar_" />
+    <calendar component="ComponentInfo{com.android.calendar/com.simplemobiletools.calendar.pro.activities.SplashActivity.Primary}" prefix="ic_calendar_" />
+    <calendar component="ComponentInfo{com.google.android.calendar/com.android.calendar.HtcCalendarProvider}" prefix="ic_calendar_" />
+    <calendar component="ComponentInfo{com.google.android.calendar/com.android.calendar.LaunchActivity}" prefix="ic_calendar_" />
+    <calendar component="ComponentInfo{com.google.android.calendar/com.google.android.archive.ReactivateActivity}" prefix="ic_calendar_" />
 
     <item component="ComponentInfo{com.android.calculator2/.Calculator}" drawable="ic_calculator" />
     <item component="ComponentInfo{com.android.calculator2/com.android.calculator2.Calculator}" drawable="ic_calculator" />

@@ -1,0 +1,4 @@
+<rect x="22" y="24" width="56" height="56" rx="11" fill="@paper"/>
+<path d="M22 42v-7a11 11 0 0 1 11-11h34a11 11 0 0 1 11 11v7z" fill="@accent"/>
+<path d="M36 15v15M64 15v15" fill="none"/>
+@day
