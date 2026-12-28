@@ -5,8 +5,8 @@ thick ink outlines and hard shadows. Work in progress.
 
 ## Making icons
 
-Icons are drawn as SVG glyphs in `art/glyphs` and listed with their colours
-and the apps they theme in `art/catalogue.json`. `scripts/brutify.py` puts
+Icons are drawn as SVG glyphs in `art/glyphs` and listed with their colours,
+category and the apps they theme in `art/catalogue.json`. `scripts/brutify.py` puts
 each glyph on the shared tile, renders the PNGs into the app and writes
 `appfilter.xml` and `drawable.xml` from the same catalogue (needs `resvg`
 and, for the contact sheet, Pillow):

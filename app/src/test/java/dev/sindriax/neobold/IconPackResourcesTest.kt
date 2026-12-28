@@ -53,6 +53,15 @@ class IconPackResourcesTest {
     }
 
     @Test
+    fun `drawable list categories are ones the app can name`() {
+        val doc = DocumentBuilderFactory.newInstance().newDocumentBuilder().parse(File(resDir, "xml/drawable.xml"))
+        val nodes = doc.getElementsByTagName("category")
+        val titles = (0 until nodes.length).map { (nodes.item(it) as Element).getAttribute("title") }
+        val unknown = titles - IconCategory.entries.map { it.title }.toSet()
+        assertTrue("drawable.xml has categories the app doesn't know: $unknown", titles.isNotEmpty() && unknown.isEmpty())
+    }
+
+    @Test
     fun `every pack icon themes at least one app`() {
         val mapped = items("appfilter.xml").map { it.getAttribute("drawable") }.toSet()
         val unmapped = items("drawable.xml").map { it.getAttribute("drawable") }.filterNot { it in mapped }

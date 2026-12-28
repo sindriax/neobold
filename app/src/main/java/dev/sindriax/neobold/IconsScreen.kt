@@ -14,11 +14,14 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyRow
+import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.GridItemSpan
 import androidx.compose.foundation.lazy.grid.LazyGridScope
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
+import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicText
 import androidx.compose.runtime.Composable
@@ -30,6 +33,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.layout
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
@@ -42,6 +46,7 @@ import androidx.compose.ui.unit.dp
 @Composable
 fun IconsScreen(catalog: Catalog?, onRequest: (InstalledApp) -> Unit) {
     var query by rememberSaveable { mutableStateOf("") }
+    var category by rememberSaveable { mutableStateOf<IconCategory?>(null) }
     var opened by remember { mutableStateOf<PackIcon?>(null) }
     val q = query.trim()
     Column(Modifier.fillMaxSize().padding(horizontal = 20.dp)) {
@@ -59,14 +64,34 @@ fun IconsScreen(catalog: Catalog?, onRequest: (InstalledApp) -> Unit) {
             catalog.icons.filter { it.drawable !in mine }
         }
         val matches = remember(catalog, q) { catalog.icons.filter { it.label.contains(q, ignoreCase = true) } }
+        val categories = remember(catalog) { IconCategory.entries.filter { c -> catalog.icons.any { it.category == c } } }
+        val inCategory = remember(catalog, category) { catalog.icons.filter { it.category == category } }
+        if (q.isEmpty()) {
+            // Bleeds to the screen edges so the row reads as scrollable.
+            LazyRow(
+                Modifier.layout { measurable, constraints ->
+                    val bleed = 20.dp.roundToPx()
+                    val placeable = measurable.measure(constraints.copy(maxWidth = constraints.maxWidth + bleed * 2))
+                    layout(constraints.maxWidth, placeable.height) { placeable.place(-bleed, 0) }
+                }.selectableGroup(),
+                contentPadding = PaddingValues(start = 20.dp, end = 24.dp, top = 14.dp, bottom = 4.dp),
+                horizontalArrangement = Arrangement.spacedBy(10.dp),
+            ) {
+                item(key = "all") { BrutalChip(stringResource(R.string.cat_all), category == null, { category = null }) }
+                items(categories, key = { it.name }) { c -> BrutalChip(stringResource(c.label), category == c, { category = c }) }
+            }
+        }
         val missing = remember(catalog, q) { catalog.unthemed.filter { it.label.contains(q, ignoreCase = true) } }
         LazyVerticalGrid(
             columns = GridCells.Adaptive(minSize = 80.dp),
-            contentPadding = PaddingValues(top = 16.dp, bottom = 24.dp),
+            contentPadding = PaddingValues(top = 12.dp, bottom = 24.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
             horizontalArrangement = Arrangement.spacedBy(8.dp),
         ) {
-            if (q.isEmpty()) {
+            if (q.isEmpty() && category != null) {
+                sectionTitle(category!!.label, inCategory.size)
+                items(inCategory, key = { "c" + it.drawable }) { IconCell(it) { opened = it } }
+            } else if (q.isEmpty()) {
                 sectionTitle(R.string.on_this_phone, catalog.onThisPhone.size)
                 items(catalog.onThisPhone, key = { "m" + it.drawable }) { IconCell(it) { opened = it } }
                 sectionTitle(R.string.all_icons, others.size)
