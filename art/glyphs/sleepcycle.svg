@@ -1,2 +1,5 @@
-<path d="M58 18a32 32 0 1 0 24 44A26 26 0 0 1 58 18z" fill="@accent"/>
-<path d="M64 20h14L64 36h14" fill="none" stroke-width="4.500"/>
+<path d="M12 32v52M88 70v14" fill="none"/>
+<rect x="12" y="62" width="76" height="12" rx="4" fill="@paper"/>
+<rect x="34" y="44" width="54" height="20" rx="9" fill="@accent"/>
+<rect x="16" y="50" width="17" height="13" rx="6" fill="@paper"/>
+<path d="M62 14h14L62 30h14" fill="none" stroke-width="4.500"/>

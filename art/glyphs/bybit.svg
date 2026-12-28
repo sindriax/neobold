@@ -1,2 +1,2 @@
-<g fill="@accent"><ellipse cx="50" cy="70" rx="30" ry="11"/><path d="M20 56v14a30 11 0 0 0 60 0V56z"/><ellipse cx="50" cy="56" rx="30" ry="11"/><path d="M20 42v14a30 11 0 0 0 60 0V42z"/><ellipse cx="50" cy="42" rx="30" ry="11"/><path d="M20 28v14a30 11 0 0 0 60 0V28z"/></g>
-<ellipse cx="50" cy="28" rx="30" ry="11" fill="@paper"/>
+<g fill="@accent"><path d="M14 84l7-23h24l7 23z"/><path d="M48 84l7-23h24l7 23z"/><path d="M31 61l7-23h24l7 23z"/></g>
+<path d="M40 45h20M24 68h18M58 68h18" fill="none" stroke="@paper" stroke-width="3.500"/>

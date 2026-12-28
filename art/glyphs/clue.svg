@@ -1,2 +1,4 @@
-<path d="M50 12c-13 19-26 31-26 46a26 26 0 0 0 52 0c0-15-13-27-26-46z" fill="@accent"/>
-<path d="M38 60a12 12 0 0 0 10 12" fill="none" stroke="@paper" stroke-width="4.500"/>
+<circle cx="22" cy="50" r="13" fill="@paper"/>
+<circle cx="50" cy="50" r="13" fill="@paper"/>
+<path d="M50 37a13 13 0 0 1 0 26z" fill="@accent" stroke-width="4"/>
+<circle cx="78" cy="50" r="13" fill="@accent"/>

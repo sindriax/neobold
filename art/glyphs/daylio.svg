@@ -1,3 +1,4 @@
-<circle cx="50" cy="50" r="32" fill="@accent"/>
-<g fill="@ink" stroke="none"><circle cx="39" cy="42" r="4.500"/><circle cx="61" cy="42" r="4.500"/></g>
-<path d="M34 56a17 14 0 0 0 32 0" fill="none" stroke-width="5"/>
+<rect x="21" y="13" width="58" height="74" rx="10" fill="@accent"/>
+<path d="M33 13v74" fill="none"/>
+<g fill="@ink" stroke="none"><circle cx="50" cy="42" r="3.500"/><circle cx="66" cy="42" r="3.500"/></g>
+<path d="M47 55a12 9 0 0 0 22 0" fill="none" stroke-width="4.500"/>

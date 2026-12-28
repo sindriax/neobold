@@ -1,6 +1,5 @@
-<path d="M34 72v12M64 72v12" fill="none" stroke-width="8"/>
-<path d="M62 30l10-10v16" fill="@accent"/>
-<ellipse cx="48" cy="54" rx="31" ry="24" fill="@accent"/>
-<rect x="72" y="46" width="16" height="16" rx="6" fill="@paper"/>
-<path d="M38 36h16" fill="none" stroke-width="4.500"/>
-<circle cx="64" cy="48" r="3" fill="@ink" stroke="none"/>
+<rect x="19" y="12" width="62" height="70" rx="10" fill="@accent"/>
+<rect x="29" y="22" width="42" height="24" rx="4" fill="@paper" stroke-width="4"/>
+<g fill="@paper" stroke="none"><circle cx="36" cy="56" r="3"/><circle cx="50" cy="56" r="3"/><circle cx="64" cy="56" r="3"/></g>
+<rect x="39" y="70" width="22" height="18" fill="#9BD67F" stroke-width="3.500"/>
+<rect x="33" y="66" width="34" height="6" rx="2" fill="@ink" stroke="none"/>
